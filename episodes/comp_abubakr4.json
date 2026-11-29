@@ -1,0 +1,91 @@
+{
+ "episode": 4,
+ "slug": "comp_abubakr4",
+ "series": "Les Compagnons",
+ "title": "La grotte de Thawr : « Allah est avec nous »",
+ "sources": [
+  "Hijra en 622 (an 1 de l'Hégire) : fait historique consensuel",
+  "Abou Bakr demande à accompagner le Prophète ﷺ (« الصَّحَابَةَ … ») et la réponse « نَعَمْ » ; trois nuits cachés dans la grotte de Thawr (« فَكَمَنَا فِيهِ ثَلاَثَ لَيَالٍ ») : al-Bukhari n° 3905 ('A'isha, livre 63, n° 130), sahih — lu sur sunnah.com",
+  "« لَوْ أَنَّ أَحَدَهُمْ نَظَرَ تَحْتَ قَدَمَيْهِ لأَبْصَرَنَا. فَقَالَ: مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا » (Anas, d'après Abou Bakr) : al-Bukhari n° 3653 (livre 62, n° 5) et Muslim n° 2381 (livre 44, n° 1), sahih, muttafaq 'alayh — lus sur sunnah.com",
+  "Coran 9:40 : « ثَانِيَ اثْنَيْنِ إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا » — lu sur quran.com (graphie 'uthmani ; affiché ici en graphie courante vocalisée) ; affiché, jamais lu par la voix",
+  "Arrivée à Médine : fait historique consensuel",
+  "Écarté : « Abou Bakr pleura de joie » (Ibn Ishaq / Ibn Hicham, chaîne non sûre) ; l'araignée et les colombes à l'entrée de la grotte (chaînes faibles) ; « il chuchote » (détail inventé)"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "ABOU BAKR · ÉPISODE 4/6",
+   "arabic": "غَارُ ثَوْرٍ",
+   "title": "La grotte de Thawr",
+   "subtitle": "Deux hommes, et Allah est le troisième",
+   "narration": "Les ennemis sont à l'entrée de la grotte. Dedans : le Prophète, paix et salut sur lui, et Abou Bakr, qu'Allah l'agrée.",
+   "tts": "Les ennemis sont à l'entrée de la grotte. Dedans : le Prophète, paix et salut sur lui, et Abou Bakr, qu'Allah l'agrée."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "622 : Allah permet l'émigration vers Médine. C'est la Hijra",
+   "arabic": "الهِجْرَةُ",
+   "narration": "An 622 : Allah permet au Prophète, paix et salut sur lui, d'émigrer vers Médine. C'est la Hijra.",
+   "tts": "An 622 : Allah permet au Prophète, paix et salut sur lui, d'émigrer vers Médine. C'est la Hijra."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "Abou Bakr demande à l'accompagner. La réponse : « Oui » (al-Bukhari 3905)",
+   "arabic": "نَعَمْ",
+   "narration": "Abou Bakr demande à l'accompagner. Réponse : « Oui. » Rapporté par al-Bukhari.",
+   "tts": "Abou Bakr demande à l'accompagner. Réponse : « Oui. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "Trois nuits cachés dans la grotte de Thawr (al-Bukhari 3905)",
+   "arabic": "ثَلَاثَ لَيَالٍ",
+   "narration": "Ils se cachent trois nuits dans la grotte de Thawr. Les poursuivants arrivent tout près.",
+   "tts": "Ils se cachent trois nuits dans la grotte de Thawr. Les poursuivants arrivent tout près."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "« Que penses-tu de deux dont Allah est le troisième ? » (al-Bukhari 3653, Muslim 2381)",
+   "arabic": "مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا",
+   "narration": "Abou Bakr : « Si l'un d'eux regardait sous ses pieds, il nous verrait. » Le Prophète, paix et salut sur lui, répond : « Que penses-tu, Abou Bakr, de deux dont Allah est le troisième ? » Rapporté par al-Bukhari et Muslim.",
+   "tts": "Abou Bakr : « Si l'un d'eux regardait sous ses pieds, il nous verrait. » Le Prophète, paix et salut sur lui, répond : « Que penses-tu, Abou Bakr, de deux dont Allah est le troisième ? » Rapporté par al-Bukhari et Muslim."
+  },
+  {
+   "type": "quote",
+   "intro": "Allah dit dans le Coran :",
+   "arabic": "ثَانِيَ اثْنَيْنِ إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا",
+   "translation": "« … le second de deux, quand ils étaient dans la grotte, quand il disait à son compagnon : “Ne t'afflige pas, Allah est avec nous.” »",
+   "source": "Coran, sourate at-Tawba (9:40)",
+   "narration": "Allah, exalté soit-Il, le rappelle dans le Coran : « le second de deux, quand ils étaient dans la grotte, quand il disait à son compagnon : ne t'afflige pas, Allah est avec nous. »",
+   "tts": "Allah, exalté soit-Il, le rappelle dans le Coran : « le second de deux, quand ils étaient dans la grotte, quand il disait à son compagnon : ne t'afflige pas, Allah est avec nous. »"
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "Les poursuivants repartent. Ils arrivent sains et saufs à Médine",
+   "arabic": "",
+   "narration": "Les poursuivants repartent, et ils arrivent sains et saufs à Médine.",
+   "tts": "Les poursuivants repartent, et ils arrivent sains et saufs à Médine."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Quand tout semble fermé : « Ne t'afflige pas, Allah est avec nous »",
+   "arabic": "",
+   "narration": "Et toi, quand tout semble fermé, souviens-toi de ces mots : ne t'afflige pas, Allah est avec nous.",
+   "tts": "Et toi, quand tout semble fermé, souviens-toi de ces mots : ne t'afflige pas, Allah est avec nous."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Le premier calife",
+   "next_arabic": "أَوَّلُ الخُلَفَاءِ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : le premier calife. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : le premier calife. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

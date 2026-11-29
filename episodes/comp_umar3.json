@@ -1,0 +1,89 @@
+{
+ "episode": 3,
+ "slug": "comp_umar3",
+ "series": "Les Compagnons",
+ "title": "Le chemin que le Shaytan évite",
+ "sources": [
+  "Les femmes de Quraych chez le Prophète ﷺ, leurs voix plus hautes que la sienne, elles se hâtent de se couvrir en entendant 'Umar, le Prophète ﷺ rit (« يَضْحَكُ »), « يَا عَدُوَّاتِ أَنْفُسِهِنَّ », leur réponse « نَعَمْ، أَنْتَ أَفَظُّ وَأَغْلَظُ مِنْ رَسُولِ اللَّهِ », puis « وَالَّذِي نَفْسِي بِيَدِهِ مَا لَقِيَكَ الشَّيْطَانُ سَالِكًا فَجًّا قَطُّ إِلَّا سَلَكَ فَجًّا غَيْرَ فَجِّكَ » : al-Bukhari n° 3683 (d'après Sa'd ibn Abi Waqqas ; aussi n° 3294), Muslim n° 2396 ; sahih, muttafaq 'alayh. Lu sur sunnah.com (résumé + extraits arabes) ; texte complet de la dernière phrase vérifié par la relecture du 22/11 (docs/RELECTURE_COMP1.md)",
+  "« وَافَقْتُ رَبِّي فِي ثَلَاثٍ » : al-Bukhari n° 402 (d'après Anas, de 'Umar : le Maqam Ibrahim « لَوِ اتَّخَذْنَا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى », le voile « لَوْ أَمَرْتَ نِسَاءَكَ أَنْ يَحْتَجِبْنَ », l'avertissement aux épouses, Coran 66:5), lu sur sunnah.com et hadithunlocked.com ; Muslim n° 2399 (d'après Ibn 'Umar : Maqam, voile, captifs de Badr), lu sur sunnah.com. Les deux listes diffèrent : le script suit al-Bukhari 402 et ne les fusionne pas. Sens : c'est 'Umar qui s'est trouvé en accord avec son Seigneur (l'avis de 'Umar a précédé la révélation)",
+  "Coran 2:125 « وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى » : lu sur quran.ksu.edu.sa (affiché, jamais récité par la voix ; seule la traduction est lue)",
+  "« Ce n'est pas une infaillibilité » : principe sunnite (seuls les prophètes sont préservés de l'erreur) ; formulé sans citation"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'UMAR · ÉPISODE 3/6",
+   "arabic": "فَجًّا غَيْرَ فَجِّكَ",
+   "title": "Le chemin que le Shaytan évite",
+   "subtitle": "'Umar et le Shaytan",
+   "narration": "Le Prophète, paix et salut sur lui, a juré que le Shaytan évitait 'Umar, qu'Allah l'agrée. Voici ce jour-là.",
+   "tts": "Le Prophète, paix et salut sur lui, a juré que le Shaytan évitait 'Umar, qu'Allah l'agrée. Voici ce jour-là."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "À Médine, des femmes de Quraych parlent fort au Prophète ﷺ",
+   "arabic": "",
+   "narration": "Des femmes de Quraych demandent davantage au Prophète, paix et salut sur lui, d'une voix plus haute que la sienne.",
+   "tts": "Des femmes de Quraych demandent davantage au Prophète, paix et salut sur lui, d'une voix plus haute que la sienne."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "En entendant 'Umar, elles se hâtent de se couvrir ; le Prophète ﷺ rit",
+   "arabic": "",
+   "narration": "'Umar demande à entrer : elles se hâtent de se couvrir. Le Prophète, paix et salut sur lui, rit.",
+   "tts": "'Umar demande à entrer : elles se hâtent de se couvrir. Le Prophète, paix et salut sur lui, rit."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "« Tu es plus dur et plus sévère que le Messager d'Allah ﷺ »",
+   "arabic": "أَنْتَ أَفَظُّ وَأَغْلَظُ",
+   "narration": "'Umar : « Vous me craignez, et pas le Messager d'Allah, paix et salut sur lui ? » Elles : « Tu es plus dur et plus sévère que lui ! »",
+   "tts": "'Umar : « Vous me craignez, et pas le Messager d'Allah, paix et salut sur lui ? » Elles : « Tu es plus dur et plus sévère que lui ! »"
+  },
+  {
+   "type": "quote",
+   "intro": "Le Prophète ﷺ lui dit alors :",
+   "arabic": "وَالَّذِي نَفْسِي بِيَدِهِ، مَا لَقِيَكَ الشَّيْطَانُ سَالِكًا فَجًّا قَطُّ إِلَّا سَلَكَ فَجًّا غَيْرَ فَجِّكَ",
+   "translation": "« Par Celui qui tient mon âme en Sa main, jamais le Shaytan ne te croise sur un chemin sans en prendre un autre. »",
+   "source": "Rapporté par al-Bukhari (n° 3683) et Muslim (n° 2396)",
+   "narration": "Il lui dit : « Par Celui qui tient mon âme en Sa main, jamais le Shaytan ne te croise sur un chemin sans en prendre un autre. » Rapporté par al-Bukhari et Muslim.",
+   "tts": "Il lui dit : « Par Celui qui tient mon âme en Sa main, jamais le Shaytan ne te croise sur un chemin sans en prendre un autre. » Rapporté par al-Bukhari et Muslim."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "Un honneur, pas une infaillibilité : 'Umar restait un homme",
+   "arabic": "",
+   "narration": "Un honneur d'Allah, pas une infaillibilité.",
+   "tts": "Un honneur d'Allah, pas une infaillibilité."
+  },
+  {
+   "type": "story",
+   "decor": "kaaba_loin",
+   "caption": "« J'ai été en accord avec mon Seigneur sur trois choses » (al-Bukhari 402)",
+   "arabic": "وَافَقْتُ رَبِّي فِي ثَلَاثٍ",
+   "narration": "'Umar dira : « J'ai été en accord avec mon Seigneur sur trois choses. » Comme prier près de la station d'Ibrahim, paix sur lui : le verset est ensuite descendu. Rapporté par al-Bukhari.",
+   "tts": "'Umar dira : « J'ai été en accord avec mon Seigneur sur trois choses. » Comme prier près de la station d'Ibrahim, paix sur lui : le verset est ensuite descendu. Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "Coran 2:125 ; les deux autres : le voile, et un avertissement (Coran 66:5)",
+   "arabic": "وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى",
+   "narration": "Toi aussi, choisis le vrai, même quand c'est difficile.",
+   "tts": "Toi aussi, choisis le vrai, même quand c'est difficile."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Le calife au vêtement rapiécé",
+   "next_arabic": "أَمِيرُ المُؤْمِنِينَ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : le calife au vêtement rapiécé. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : le calife au vêtement rapiécé. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

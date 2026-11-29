@@ -1,0 +1,90 @@
+{
+ "episode": 5,
+ "slug": "comp_ali5",
+ "series": "Les Compagnons",
+ "title": "'Ali et Fatima : mieux qu'un serviteur",
+ "sources": [
+  "Fatima et la meule, demande d'un serviteur, visite du Prophète ﷺ le soir, assis entre eux (« حَتَّى وَجَدْتُ بَرْدَ قَدَمَيْهِ عَلَى صَدْرِي ») : al-Bukhari n° 3705 et 5361, Muslim n° 2727 — sahih (hadeethenc 6076 ; surahquran.com 85244 ; islamqa 439006, lus)",
+  "Texte affiché : « فَسَبِّحَا ثَلَاثًا وَثَلَاثِينَ، وَاحْمَدَا ثَلَاثًا وَثَلَاثِينَ، وَكَبِّرَا أَرْبَعًا وَثَلَاثِينَ » : version d'al-Bukhari 5361 (hadeethenc 6076, lu). Dans al-Bukhari 3705, l'ordre commence par le takbir (34) : l'ordre varie selon les versions, les nombres sont les mêmes",
+  "« فَهُوَ خَيْرٌ لَكُمَا مِنْ خَادِمٍ » : al-Bukhari 3705 (cité par surahquran.com 85244, lu)",
+  "Au coucher : « إِذَا أَخَذْتُمَا مَضْجَعَكُمَا » (lu) — c'est un dhikr du coucher, pas « du soir » au sens des adhkar du soir",
+  "'Ali : « مَا تَرَكْتُهُ مُنْذُ سَمِعْتُهُ مِنَ النَّبِيِّ ﷺ ، قِيلَ لَهُ : وَلَا لَيْلَةَ صِفِّينَ » : Muslim n° 2727c (lu sur hadithunlocked.com) ; aussi al-Bukhari 5362 (non relu)"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'ALI · ÉPISODE 5/6",
+   "arabic": "خَيْرٌ مِنْ خَادِمٍ",
+   "title": "Mieux qu'un serviteur",
+   "subtitle": "Le cadeau d'avant le sommeil",
+   "narration": "Fatima demandait un serviteur. Le Prophète, paix et salut sur lui, lui a offert mieux, à elle et à 'Ali, qu'Allah les agrée. Ce cadeau peut être le tien ce soir.",
+   "tts": "Fatima demandait un serviteur. Le Prophète, paix et salut sur lui, lui a offert mieux, à elle et à 'Ali, qu'Allah les agrée. Ce cadeau peut être le tien ce soir."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "À Médine, Fatima souffre de la meule à moudre le grain (al-Bukhari 3705)",
+   "arabic": "الرَّحَى",
+   "narration": "À Médine, Fatima a les mains marquées par la meule à grain.",
+   "tts": "À Médine, Fatima a les mains marquées par la meule à grain."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "Elle vient demander un serviteur à son père, mais ne le trouve pas",
+   "arabic": "خَادِمٌ",
+   "narration": "Elle va demander un serviteur à son père, mais ne le trouve pas.",
+   "tts": "Elle va demander un serviteur à son père, mais ne le trouve pas."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "Le soir, il vient chez eux et s'assoit entre eux",
+   "arabic": "",
+   "narration": "Le soir, ils sont déjà couchés quand il arrive. Il s'assoit entre eux. 'Ali sent la fraîcheur de ses pieds sur sa poitrine.",
+   "tts": "Le soir, ils sont déjà couchés quand il arrive. Il s'assoit entre eux. 'Ali sent la fraîcheur de ses pieds sur sa poitrine."
+  },
+  {
+   "type": "quote",
+   "intro": "Le Prophète ﷺ leur dit, au moment de dormir :",
+   "arabic": "فَسَبِّحَا ثَلَاثًا وَثَلَاثِينَ، وَاحْمَدَا ثَلَاثًا وَثَلَاثِينَ، وَكَبِّرَا أَرْبَعًا وَثَلَاثِينَ",
+   "translation": "« Glorifiez Allah trente-trois fois, louez-Le trente-trois fois, et proclamez Sa grandeur trente-quatre fois. »",
+   "source": "Rapporté par al-Bukhari (n° 3705, 5361) et Muslim (n° 2727)",
+   "narration": "Il leur apprend : en vous couchant, dites trente-trois fois subhan Allah, trente-trois fois al-hamdu lillah, et trente-quatre fois Allahu akbar. Rapporté par al-Bukhari et Muslim.",
+   "tts": "Il leur apprend : en vous couchant, dites trente-trois fois subhan Allah, trente-trois fois al-hamdu lillah, et trente-quatre fois Allahu akbar. Rapporté par al-Bukhari et Muslim."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "« C'est meilleur pour vous qu'un serviteur » (al-Bukhari 3705, Muslim 2727)",
+   "arabic": "فَهُوَ خَيْرٌ لَكُمَا مِنْ خَادِمٍ",
+   "narration": "Et il ajoute : « C'est meilleur pour vous qu'un serviteur. »",
+   "tts": "Et il ajoute : « C'est meilleur pour vous qu'un serviteur. »"
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "'Ali : « Je ne l'ai jamais délaissé », même la nuit de Siffin (Muslim 2727)",
+   "arabic": "مَا تَرَكْتُهُ مُنْذُ سَمِعْتُهُ",
+   "narration": "'Ali dira : « Je ne l'ai jamais délaissé depuis. » Même la nuit de Siffin, une nuit d'épreuve. Rapporté par Muslim.",
+   "tts": "'Ali dira : « Je ne l'ai jamais délaissé depuis. » Même la nuit de Siffin, une nuit d'épreuve. Rapporté par Muslim."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "Ce soir avant de dormir : 33 subhan Allah, 33 al-hamdu lillah, 34 Allahu akbar",
+   "arabic": "",
+   "narration": "Ce soir, avant de dormir : trente-trois, trente-trois, trente-quatre. Quand la vie te pèse, commence par Allah.",
+   "tts": "Ce soir, avant de dormir : trente-trois, trente-trois, trente-quatre. Quand la vie te pèse, commence par Allah."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Le quatrième calife",
+   "next_arabic": "رَابِعُ الخُلَفَاءِ الرَّاشِدِينَ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode, le dernier de la série : 'Ali, le quatrième calife. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode, le dernier de la série : 'Ali, le quatrième calife. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

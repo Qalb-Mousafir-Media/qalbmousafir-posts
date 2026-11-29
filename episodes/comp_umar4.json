@@ -1,0 +1,89 @@
+{
+ "episode": 4,
+ "slug": "comp_umar4",
+ "series": "Les Compagnons",
+ "title": "Le calife au vêtement rapiécé",
+ "sources": [
+  "Désignation par Abou Bakr et début du califat en l'an 13 de l'Hégire (634) : fait historique consensuel. Titre « أَمِيرُ المُؤْمِنِينَ » porté par 'Umar : attesté dans al-Bukhari n° 3700 (« وَلَا تَقُلْ أَمِيرُ الْمُؤْمِنِينَ »), lu sur prophetmuhammad.com",
+  "Anas : « رَأَيْتُ عُمَرَ… وَهُوَ يَوْمَئِذٍ أَمِيرُ الْمَدِينَةِ… قَدْ رَقَعَ بَيْنَ كَتِفَيْهِ بِرُقَعٍ ثَلَاثٍ لَبَّدَ بَعْضَهَا فَوْقَ بَعْضٍ » : Malik, al-Muwatta (Kitab al-libas, sunnah.com malik 48/20 ; n° 1673 de l'édition arabe), chaîne Malik → Ishaq ibn 'Abdallah ibn Abi Talha → Anas : narrateurs tous fiables (chaîne sahih selon l'usage) ; sunnah.com n'affiche pas de jugement. Lu sur sunnah.com (extrait « قَدْ رَقَعَ بَيْنَ كَتِفَيْهِ بِرُقَعٍ ثَلَاثٍ »)",
+  "Hunayy et le pâturage protégé : « يَا هُنَيُّ اضْمُمْ جَنَاحَكَ عَنِ الْمُسْلِمِينَ وَاتَّقِ دَعْوَةَ الْمَظْلُومِ » (… « فَإِنَّ دَعْوَةَ الْمَظْلُومِ مُسْتَجَابَةٌ »), « رَبَّ الصُّرَيْمَةِ وَرَبَّ الْغُنَيْمَةِ », « نَعَمَ ابْنِ عَوْفٍ وَنَعَمَ ابْنِ عَفَّانَ », « فَإِنَّهُمَا إِنْ تَهْلِكْ مَاشِيَتُهُمَا يَرْجِعَا إِلَى نَخْلٍ وَزَرْعٍ » : al-Bukhari n° 3059 (Zayd ibn Aslam, de son père Aslam, affranchi de 'Umar), lu sur hadithunlocked.com",
+  "Calendrier : al-Bukhari n° 3934 (Sahl ibn Sa'd : « مَا عَدُّوا إِلَّا مِنْ مَقْدَمِهِ الْمَدِينَةَ »), lu sur en.tohed.com ; décision des Compagnons sous 'Umar en l'an 16 (ou 17, 18) : Ibn Kathir, al-Bidaya wa an-Nihaya (lu sur ar.wikisource), islamqa 176819 (lu)",
+  "Écartés : la marmite de pierres et le sac de farine (rapporté par at-Tabari via Aslam selon le brouillon ; chaîne non vérifiée par moi, donc non racontée) ; « si une mule trébuche en Irak… » (sans chaîne fiable connue) ; « tu as gouverné avec justice, donc tu dors en paix » d'al-Hurmuzan (formulation célèbre non établie, islamqa 361211, lu) ; la femme qui contredit 'Umar sur la dot (voir COMPAGNONS_UMAR_RECHERCHE.md)"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'UMAR · ÉPISODE 4/6",
+   "arabic": "أَمِيرُ المُؤْمِنِينَ",
+   "title": "Le calife au vêtement rapiécé",
+   "subtitle": "Sa justice et sa simplicité",
+   "narration": "Il dirigeait un État immense, avec trois pièces cousues sur son vêtement. Voici 'Umar calife, qu'Allah l'agrée.",
+   "tts": "Il dirigeait un État immense, avec trois pièces cousues sur son vêtement. Voici 'Umar calife, qu'Allah l'agrée."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "An 13 de l'Hégire (634) : 'Umar succède à Abou Bakr",
+   "arabic": "خَلِيفَةٌ",
+   "narration": "An treize de l'Hégire : Abou Bakr, qu'Allah l'agrée, le désigne pour lui succéder. On l'appelle Amir al-Mu'minin, le chef des croyants.",
+   "tts": "An treize de l'Hégire : Abou Bakr, qu'Allah l'agrée, le désigne pour lui succéder. On l'appelle Amir al-Mu'minin, le chef des croyants."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "Trois pièces cousues entre ses épaules (Malik, al-Muwatta, d'après Anas)",
+   "arabic": "رَقَعَ بَيْنَ كَتِفَيْهِ بِرُقَعٍ ثَلَاثٍ",
+   "narration": "Anas, qu'Allah l'agrée, l'a vu, alors qu'il gouvernait, avec trois pièces cousues entre les épaules, l'une sur l'autre. Rapporté par Malik.",
+   "tts": "Anas, qu'Allah l'agrée, l'a vu, alors qu'il gouvernait, avec trois pièces cousues entre les épaules, l'une sur l'autre. Rapporté par Malik."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Les petits troupeaux d'abord, pas ceux d'Ibn 'Awf et d'Ibn 'Affan (al-Bukhari 3059)",
+   "arabic": "رَبَّ الصُّرَيْمَةِ وَرَبَّ الغُنَيْمَةِ",
+   "narration": "Il confie un pâturage à Hunayy : « Laisse entrer ceux qui ont peu de bêtes, mais pas les troupeaux d'Ibn 'Awf et d'Ibn 'Affan », qu'Allah les agrée.",
+   "tts": "Il confie un pâturage à Hunayy : « Laisse entrer ceux qui ont peu de bêtes, mais pas les troupeaux d'Ibn 'Awf et d'Ibn 'Affan », qu'Allah les agrée."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "Les riches ont des palmiers et des champs ; les autres, leurs seules bêtes",
+   "arabic": "",
+   "narration": "S'ils perdent leurs bêtes, ces deux riches ont des palmiers et des champs. Les autres n'ont que leurs bêtes.",
+   "tts": "S'ils perdent leurs bêtes, ces deux riches ont des palmiers et des champs. Les autres n'ont que leurs bêtes."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "« Crains l'invocation de l'opprimé : elle est exaucée » (al-Bukhari 3059)",
+   "arabic": "وَاتَّقِ دَعْوَةَ المَظْلُومِ",
+   "narration": "Et il ajoute : « Crains l'invocation de celui qui subit une injustice : elle est exaucée. » Rapporté par al-Bukhari.",
+   "tts": "Et il ajoute : « Crains l'invocation de celui qui subit une injustice : elle est exaucée. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "Le calendrier de l'Hégire, fixé sous son califat (Ibn Kathir ; al-Bukhari 3934)",
+   "arabic": "التَّأْرِيخُ الهِجْرِيُّ",
+   "narration": "Sous son califat, vers l'an seize, les Compagnons font aussi partir le calendrier musulman de l'Hégire.",
+   "tts": "Sous son califat, vers l'an seize, les Compagnons font aussi partir le calendrier musulman de l'Hégire."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "Le pouvoir l'a rendu plus attentif aux faibles",
+   "arabic": "",
+   "narration": "Le pouvoir l'a rendu plus attentif aux faibles. Et toi, là où tu as un peu d'autorité, pense d'abord aux plus fragiles.",
+   "tts": "Le pouvoir l'a rendu plus attentif aux faibles. Et toi, là où tu as un peu d'autorité, pense d'abord aux plus fragiles."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Jérusalem et l'honneur de l'islam",
+   "next_arabic": "أَعَزَّنَا اللهُ بِالإِسْلَامِ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : le calife traverse l'eau à pied, ses chaussures sur l'épaule. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : le calife traverse l'eau à pied, ses chaussures sur l'épaule. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

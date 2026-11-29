@@ -1,0 +1,93 @@
+{
+ "episode": 1,
+ "slug": "comp_abubakr1",
+ "series": "Les Compagnons",
+ "title": "Abou Bakr avant l'islam : l'homme que La Mecque respectait",
+ "sources": [
+  "Nom 'Abdallah ibn 'Uthman, père surnommé Abu Quhafa, de Quraych, commerçant : faits historiques consensuels (biographies classiques ; vérifié sur aljazeera.net/encyclopedia et fiqh.islamonline.net)",
+  "Naissance environ deux ans après le Prophète ﷺ : consensuel (« بعد ميلاد النبي ﷺ بسنتين ونصف », fiqh.islamonline.net ; cohérent avec sa mort à 63 ans en 13 H)",
+  "« لَقَدْ عَلِمَ قَوْمِي أَنَّ حِرْفَتِي لَمْ تَكُنْ تَعْجِزُ عَنْ مَئُونَةِ أَهْلِي » ('A'isha, dit par Abou Bakr devenu calife) : al-Bukhari n° 2070 (livre 34, n° 23), sahih — lu sur sunnah.com",
+  "« فَإِنَّ أَبَا بَكْرٍ أَعْلَمُ قُرَيْشٍ بِأَنْسَابِهَا » (le Prophète ﷺ à Hassan ibn Thabit, d'après 'A'isha) : Muslim n° 2490, sahih — lu sur hadithunlocked.com (sunnah.com bloqué)",
+  "Paroles d'Ibn ad-Dughunna, chef d'al-Qara : « إِنَّكَ تَكْسِبُ الْمَعْدُومَ، وَتَصِلُ الرَّحِمَ وَتَحْمِلُ الْكَلَّ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ » : al-Bukhari n° 3905 (livre 63, n° 130), sahih — lu sur sunnah.com (dites quand Abou Bakr partait vers l'Abyssinie, après son islam)",
+  "Mêmes qualités dites par Khadija du Prophète ﷺ : « إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ » : al-Bukhari n° 3 — lu sur sunnah.com ; rapprochement noté par al-Halabi (as-Sira al-Halabiyya 1/427 : « المساوية لما وصفت به خديجة النبي ﷺ »)",
+  "Le Prophète ﷺ venait chez eux chaque jour « طَرَفَيِ النَّهَارِ بُكْرَةً وَعَشِيَّةً » : al-Bukhari n° 3905 ('A'isha) — lu sur sunnah.com",
+  "Écarté : « il ne s'est jamais prosterné devant une idole / n'a jamais bu d'alcool » (récits d'Ibn 'Asakir, Abu Nu'aym : chaînes discutées) ; changement de nom « 'Abd al-Ka'ba » (rapport non vérifié)"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "ABOU BAKR · ÉPISODE 1/6",
+   "arabic": "أَبُو بَكْرٍ الصِّدِّيقُ رَضِيَ اللهُ عَنْهُ",
+   "title": "Abou Bakr avant l'islam",
+   "subtitle": "L'homme que La Mecque respectait",
+   "narration": "Avant l'islam, La Mecque respectait déjà cet homme. Voici Abou Bakr, qu'Allah l'agrée.",
+   "tts": "Avant l'islam, La Mecque respectait déjà cet homme. Voici Abou Bakr, qu'Allah l'agrée."
+  },
+  {
+   "type": "story",
+   "decor": "kaaba_loin",
+   "caption": "Son nom : 'Abdallah ibn 'Uthman. Son père est surnommé Abu Quhafa",
+   "arabic": "عَبْدُ اللهِ بْنُ عُثْمَانَ",
+   "narration": "Son nom : 'Abdallah ibn 'Uthman, fils d'Abu Quhafa, de Quraych, né environ deux ans après le Prophète, paix et salut sur lui.",
+   "tts": "Son nom : 'Abdallah ibn 'Uthman, fils d'Abu Quhafa, de Quraych, né environ deux ans après le Prophète, paix et salut sur lui."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "Commerçant : « Mon métier suffisait à nourrir ma famille » (al-Bukhari 2070)",
+   "arabic": "حِرْفَتِي",
+   "narration": "Il est commerçant. Calife, il dira : « Mon peuple sait que mon métier suffisait à nourrir ma famille. » Rapporté par al-Bukhari.",
+   "tts": "Il est commerçant. Calife, il dira : « Mon peuple sait que mon métier suffisait à nourrir ma famille. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "« Abou Bakr est celui de Quraych qui connaît le mieux ses lignées » (Muslim 2490)",
+   "arabic": "أَعْلَمُ قُرَيْشٍ بِأَنْسَابِهَا",
+   "narration": "Le Prophète, paix et salut sur lui, dira : « Abou Bakr est celui de Quraych qui connaît le mieux ses lignées. » Rapporté par Muslim.",
+   "tts": "Le Prophète, paix et salut sur lui, dira : « Abou Bakr est celui de Quraych qui connaît le mieux ses lignées. » Rapporté par Muslim."
+  },
+  {
+   "type": "quote",
+   "intro": "Ibn ad-Dughunna, chef de la tribu d'al-Qara, lui dit :",
+   "arabic": "إِنَّكَ تَكْسِبُ الْمَعْدُومَ، وَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ",
+   "translation": "« Tu donnes à celui qui n'a rien, tu maintiens les liens de parenté, tu portes le faible, tu honores l'invité, tu aides face aux malheurs. »",
+   "source": "Rapporté par al-Bukhari (n° 3905)",
+   "narration": "Ibn ad-Dughunna lui dira : « Tu donnes à celui qui n'a rien, tu maintiens les liens de parenté, tu portes le faible, tu honores l'invité, tu aides face aux malheurs. » Rapporté par al-Bukhari.",
+   "tts": "Ibn ad-Dughunna lui dira : « Tu donnes à celui qui n'a rien, tu maintiens les liens de parenté, tu portes le faible, tu honores l'invité, tu aides face aux malheurs. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "Les mêmes qualités que Khadija voyait chez le Prophète ﷺ (al-Bukhari 3)",
+   "arabic": "",
+   "narration": "Les mêmes qualités que Khadija, qu'Allah l'agrée, voyait chez le Prophète, paix et salut sur lui.",
+   "tts": "Les mêmes qualités que Khadija, qu'Allah l'agrée, voyait chez le Prophète, paix et salut sur lui."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "'A'isha : le Prophète ﷺ venait chez eux chaque jour, matin et soir (al-Bukhari 3905)",
+   "arabic": "بُكْرَةً وَعَشِيَّةً",
+   "narration": "Sa fille 'A'isha, qu'Allah l'agrée, raconte que le Prophète, paix et salut sur lui, venait chez eux chaque jour, matin et soir. Rapporté par al-Bukhari.",
+   "tts": "Sa fille 'A'isha, qu'Allah l'agrée, raconte que le Prophète, paix et salut sur lui, venait chez eux chaque jour, matin et soir. Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Avant d'être le premier à croire, il était déjà celui qui donne",
+   "arabic": "",
+   "narration": "Avant de croire, il donnait déjà. Et toi, quelles qualités voit-on en toi ?",
+   "tts": "Avant de croire, il donnait déjà. Et toi, quelles qualités voit-on en toi ?"
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Le premier homme à croire",
+   "next_arabic": "صَدَقَ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : le premier homme à croire. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : le premier homme à croire. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

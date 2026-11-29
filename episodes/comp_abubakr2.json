@@ -1,0 +1,91 @@
+{
+ "episode": 2,
+ "slug": "comp_abubakr2",
+ "series": "Les Compagnons",
+ "title": "« Il dit vrai » : le premier homme à croire",
+ "sources": [
+  "Khadija première à croire ; Abou Bakr premier homme libre adulte : avis le plus répandu chez les historiens (harmonisation classique : Khadija parmi les femmes, Abou Bakr parmi les hommes libres, 'Ali parmi les enfants, Zayd parmi les affranchis) ; « أول رجل حر أسلم » (aljazeera.net/encyclopedia)",
+  "'Ammar : « رَأَيْتُ رَسُولَ اللَّهِ ﷺ وَمَا مَعَهُ إِلاَّ خَمْسَةُ أَعْبُدٍ وَامْرَأَتَانِ وَأَبُو بَكْرٍ » : al-Bukhari n° 3660 (livre 62, n° 12), sahih — lu sur sunnah.com",
+  "« إِنَّ اللَّهَ بَعَثَنِي إِلَيْكُمْ فَقُلْتُمْ كَذَبْتَ، وَقَالَ أَبُو بَكْرٍ صَدَقَ. وَوَاسَانِي بِنَفْسِهِ وَمَالِهِ، فَهَلْ أَنْتُمْ تَارِكُو لِي صَاحِبِي » (Abu ad-Darda') : al-Bukhari n° 3661 (livre 62, n° 13), sahih — lu sur sunnah.com",
+  "Bilal torturé répète « أَحَدٌ أَحَدٌ » ; « هَانَتْ عَلَيْهِ نَفْسُهُ فِي اللَّهِ » ; premiers à montrer leur islam : le Prophète ﷺ, Abou Bakr, 'Ammar, Sumayya, Suhayb, Bilal, al-Miqdad (Ibn Mas'ud) : Ibn Majah n° 150, hasan (Darussalam, sunnah.com) — lu sur sunnah.com",
+  "'Umar : « أَبُو بَكْرٍ سَيِّدُنَا وَأَعْتَقَ سَيِّدَنَا » (يعني بلالا) (Jabir) : al-Bukhari n° 3754 (livre 62, n° 99), sahih — lu sur sunnah.com",
+  "Écarté : la pierre brûlante sur la poitrine de Bilal et le prix d'achat (Sira d'Ibn Ishaq, sans chaîne vérifiée) ; « Abou Bakr répond sans hésiter une seconde » (formule non sourcée)"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "ABOU BAKR · ÉPISODE 2/6",
+   "arabic": "صَدَقَ",
+   "title": "« Il dit vrai »",
+   "subtitle": "Le premier homme à croire",
+   "narration": "« Tu mens », disait-on au Prophète, paix et salut sur lui. Abou Bakr, qu'Allah l'agrée, disait : « Il dit vrai. »",
+   "tts": "« Tu mens », disait-on au Prophète, paix et salut sur lui. Abou Bakr, qu'Allah l'agrée, disait : « Il dit vrai. »"
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "Khadija la première ; parmi les hommes libres, Abou Bakr (avis le plus répandu)",
+   "arabic": "",
+   "narration": "Après Khadija, qu'Allah l'agrée, il est le premier homme libre à croire, selon l'avis le plus répandu.",
+   "tts": "Après Khadija, qu'Allah l'agrée, il est le premier homme libre à croire, selon l'avis le plus répandu."
+  },
+  {
+   "type": "story",
+   "decor": "kaaba_loin",
+   "caption": "« Il n'avait avec lui que cinq esclaves, deux femmes et Abou Bakr » (al-Bukhari 3660)",
+   "arabic": "وَمَا مَعَهُ إِلَّا خَمْسَةُ أَعْبُدٍ وَامْرَأَتَانِ وَأَبُو بَكْرٍ",
+   "narration": "'Ammar, qu'Allah l'agrée, raconte : « J'ai vu le Messager d'Allah, paix et salut sur lui, avec seulement cinq esclaves, deux femmes et Abou Bakr. » Rapporté par al-Bukhari.",
+   "tts": "'Ammar, qu'Allah l'agrée, raconte : « J'ai vu le Messager d'Allah, paix et salut sur lui, avec seulement cinq esclaves, deux femmes et Abou Bakr. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "quote",
+   "intro": "Le Prophète ﷺ a dit :",
+   "arabic": "إِنَّ اللَّهَ بَعَثَنِي إِلَيْكُمْ فَقُلْتُمْ: كَذَبْتَ، وَقَالَ أَبُو بَكْرٍ: صَدَقَ، وَوَاسَانِي بِنَفْسِهِ وَمَالِهِ",
+   "translation": "« Allah m'a envoyé vers vous, et vous avez dit : tu mens. Abou Bakr a dit : il dit vrai. Et il m'a soutenu de sa personne et de ses biens. »",
+   "source": "Rapporté par al-Bukhari (n° 3661)",
+   "narration": "Le Prophète, paix et salut sur lui, dira : « Allah m'a envoyé vers vous, vous avez dit : tu mens, et Abou Bakr a dit : il dit vrai. Et il m'a soutenu de sa personne et de ses biens. » Rapporté par al-Bukhari.",
+   "tts": "Le Prophète, paix et salut sur lui, dira : « Allah m'a envoyé vers vous, vous avez dit : tu mens, et Abou Bakr a dit : il dit vrai. Et il m'a soutenu de sa personne et de ses biens. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "Torturé, Bilal répète « Ahad, Ahad » : Un, Un (Ibn Majah 150, hasan)",
+   "arabic": "أَحَدٌ أَحَدٌ",
+   "narration": "Bilal, qu'Allah l'agrée, est torturé pour sa foi. Il répète : « Ahad, Ahad ! » Rapporté par Ibn Majah.",
+   "tts": "Bilal, qu'Allah l'agrée, est torturé pour sa foi. Il répète : « Ahad, Ahad ! » Rapporté par Ibn Majah."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "Abou Bakr affranchit Bilal",
+   "arabic": "أَعْتَقَ",
+   "narration": "Abou Bakr l'affranchit.",
+   "tts": "Abou Bakr l'affranchit."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "'Umar : « Abou Bakr est notre maître, et il a affranchi notre maître » (al-Bukhari 3754)",
+   "arabic": "أَبُو بَكْرٍ سَيِّدُنَا وَأَعْتَقَ سَيِّدَنَا",
+   "narration": "'Umar, qu'Allah l'agrée, disait : « Abou Bakr est notre maître, et il a affranchi notre maître. » Rapporté par al-Bukhari.",
+   "tts": "'Umar, qu'Allah l'agrée, disait : « Abou Bakr est notre maître, et il a affranchi notre maître. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Croire quand tous doutent, et donner ce qu'on a pour Allah",
+   "arabic": "",
+   "narration": "Croire quand tous doutent, donner quand tous gardent. Et toi, que fais-tu de tes biens ?",
+   "tts": "Croire quand tous doutent, donner quand tous gardent. Et toi, que fais-tu de tes biens ?"
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Pourquoi on l'appelle as-Siddiq",
+   "next_arabic": "الصِّدِّيقُ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : pourquoi on l'appelle as-Siddiq. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : pourquoi on l'appelle as-Siddiq. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

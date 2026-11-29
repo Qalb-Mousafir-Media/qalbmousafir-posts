@@ -1,0 +1,92 @@
+{
+ "episode": 2,
+ "slug": "comp_ali2",
+ "series": "Les Compagnons",
+ "title": "'Ali et la nuit de la Hijra",
+ "sources": [
+  "Complot de Quraych (l'emprisonner, le tuer ou le chasser) : Coran 8:30 « وَإِذْ يَمْكُرُ بِكَ الَّذِينَ كَفَرُوا لِيُثْبِتُوكَ أَوْ يَقْتُلُوكَ أَوْ يُخْرِجُوكَ » (texte lu sur quran.ksu.edu.sa) ; affiché, jamais lu par la voix",
+  "Départ du Prophète ﷺ avec Abou Bakr vers la grotte : fait consensuel (Coran 9:40 ; récit d'Ibn Ishaq d'après 'Urwa d'après 'A'isha, Sira d'Ibn Hisham, lu)",
+  "« نَمْ عَلَى فِرَاشِي وَتَسَجَّ بِبُرْدِي هَذَا » : Ibn Ishaq, « d'après quelqu'un que je ne soupçonne pas », d'après Ibn Abi Najih, d'après Mujahid et d'autres, d'après Ibn 'Abbas (Sira d'Ibn Hisham, lu sur OpenITI) — chaîne avec un rapporteur non nommé",
+  "Même récit chez Ahmad (via 'Uthman al-Jazari, d'après Miqsam, d'après Ibn 'Abbas ; cité par Ibn Kathir, tafsir de 8:30, lu) : 'Uthman al-Jazari jugé faible par plusieurs ; Shu'ayb al-Arna'ut : chaîne faible (cité par al-Ghamidi, alyaum.com, lu)",
+  "Al-Hakim, al-Mustadrak n° 4309 (Abu Balj, d'après 'Amr ibn Maymun, d'après Ibn 'Abbas : « شَرَى عَلِيٌّ نَفْسَهُ… ثُمَّ نَامَ مَكَانَهُ ») : « sahih al-isnad » selon al-Hakim, « sahih » selon adh-Dhahabi (lu sur en.tohed.com) ; « hasan par ses témoins » selon as-Suwayani (as-Sira an-nabawiyya fi daw' al-masadir al-asliyya, lu sur usul.ai)",
+  "Avis opposés : récit jugé non établi par L. 'Abd as-Salam (islamonline.net) et A. al-Ghamidi (alyaum.com) ; la version avec Jibril et Mika'il est « mensongère » selon Ibn Taymiyya (Minhaj as-Sunna 7/110) — non racontée",
+  "Dépôts : Ibn Ishaq « فِيمَا بَلَغَنِي » (sans chaîne) : 'Ali reste « ثَلَاثَ لَيَالٍ وَأَيَّامَهَا » pour rendre « الوَدَائِعَ الَّتِي كَانَتْ عِنْدَهُ لِلنَّاسِ », car on lui confiait tout « لِمَا يَعْلَمُ مِنْ صِدْقِهِ وَأَمَانَتِهِ » (Sira d'Ibn Hisham, lu) — présenté comme rapport des historiens",
+  "Rejoint le Prophète ﷺ à Quba' (Sira d'Ibn Hisham, lu)"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'ALI · ÉPISODE 2/6",
+   "arabic": "لَيْلَةُ الهِجْرَةِ",
+   "title": "La nuit de la Hijra",
+   "subtitle": "Une place dangereuse, une mission de confiance",
+   "narration": "Une nuit, à La Mecque, des hommes guettent une porte. Derrière, selon la sira, dort 'Ali, qu'Allah l'agrée.",
+   "tts": "Une nuit, à La Mecque, des hommes guettent une porte. Derrière, selon la sira, dort 'Ali, qu'Allah l'agrée."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "Quraych complote : l'emprisonner, le tuer ou le chasser (Coran 8:30)",
+   "arabic": "لِيُثْبِتُوكَ أَوْ يَقْتُلُوكَ أَوْ يُخْرِجُوكَ",
+   "narration": "Quraych se réunit contre le Prophète, paix et salut sur lui : l'emprisonner, le tuer, ou le chasser.",
+   "tts": "Quraych se réunit contre le Prophète, paix et salut sur lui : l'emprisonner, le tuer, ou le chasser."
+  },
+  {
+   "type": "story",
+   "decor": "kaaba_loin",
+   "caption": "Le Prophète ﷺ part de nuit avec Abou Bakr vers une grotte",
+   "arabic": "الهِجْرَةُ",
+   "narration": "Allah lui permet d'émigrer. Il part avec Abou Bakr, qu'Allah l'agrée, vers une grotte.",
+   "tts": "Allah lui permet d'émigrer. Il part avec Abou Bakr, qu'Allah l'agrée, vers une grotte."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "« Dors sur mon lit et couvre-toi de mon manteau » (Sira d'Ibn Ishaq)",
+   "arabic": "نَمْ عَلَى فِرَاشِي",
+   "narration": "L'historien Ibn Ishaq rapporte que le Prophète, paix et salut sur lui, dit à 'Ali : « Dors sur mon lit, et couvre-toi de mon manteau. »",
+   "tts": "L'historien Ibn Ishaq rapporte que le Prophète, paix et salut sur lui, dit à 'Ali : « Dors sur mon lit, et couvre-toi de mon manteau. »"
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "Au matin, les guetteurs trouvent 'Ali à sa place (Ahmad ; al-Hakim)",
+   "arabic": "",
+   "narration": "Au matin, les guetteurs découvrent 'Ali à sa place. L'imam Ahmad rapporte aussi ce récit, d'après Ibn 'Abbas, qu'Allah l'agrée.",
+   "tts": "Au matin, les guetteurs découvrent 'Ali à sa place. L'imam Ahmad rapporte aussi ce récit, d'après Ibn 'Abbas, qu'Allah l'agrée."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "Chaîne discutée : authentique pour al-Hakim et adh-Dhahabi, faible pour d'autres",
+   "arabic": "",
+   "narration": "Sa chaîne est discutée : al-Hakim et adh-Dhahabi l'ont jugée authentique, d'autres savants l'ont jugée faible. On le rapporte donc avec prudence.",
+   "tts": "Sa chaîne est discutée : al-Hakim et adh-Dhahabi l'ont jugée authentique, d'autres savants l'ont jugée faible. On le rapporte donc avec prudence."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "'Ali reste trois jours pour rendre les dépôts confiés au Prophète ﷺ (Ibn Ishaq)",
+   "arabic": "الوَدَائِعُ",
+   "narration": "Ibn Ishaq rapporte aussi que 'Ali resta trois jours, pour rendre aux Mecquois les biens qu'ils avaient confiés au Prophète, paix et salut sur lui, tant il était digne de confiance.",
+   "tts": "Ibn Ishaq rapporte aussi que 'Ali resta trois jours, pour rendre aux Mecquois les biens qu'ils avaient confiés au Prophète, paix et salut sur lui, tant il était digne de confiance."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Rends ce qu'on t'a confié, même à ceux qui ne t'aiment pas",
+   "arabic": "الأَمَانَةُ",
+   "narration": "Puis 'Ali le rejoint près de Médine. Rends toujours ce qu'on t'a confié, même à ceux qui ne t'aiment pas.",
+   "tts": "Puis 'Ali le rejoint près de Médine. Rends toujours ce qu'on t'a confié, même à ceux qui ne t'aiment pas."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Khaybar : l'étendard",
+   "next_arabic": "لَأُعْطِيَنَّ الرَّايَةَ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : à Khaybar, l'étendard que tout le monde espérait. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : à Khaybar, l'étendard que tout le monde espérait. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

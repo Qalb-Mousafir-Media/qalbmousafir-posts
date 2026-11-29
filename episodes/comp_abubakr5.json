@@ -1,0 +1,90 @@
+{
+ "episode": 5,
+ "slug": "comp_abubakr5",
+ "series": "Les Compagnons",
+ "title": "Le premier calife : le jour le plus dur",
+ "sources": [
+  "Mort du Prophète ﷺ en 632 (11 H) : fait historique consensuel",
+  "Abou Bakr découvre le visage du Prophète ﷺ et l'embrasse : « فَكَشَفَ عَنْ رَسُولِ اللَّهِ ﷺ فَقَبَّلَهُ » ; « طِبْتَ حَيًّا وَمَيِّتًا » ; à 'Umar : « أَيُّهَا الْحَالِفُ عَلَى رِسْلِكَ » ('A'isha) : al-Bukhari n° 3667, sahih — lu sur en.tohed.com",
+  "« أَلَا مَنْ كَانَ يَعْبُدُ مُحَمَّدًا ﷺ فَإِنَّ مُحَمَّدًا قَدْ مَاتَ، وَمَنْ كَانَ يَعْبُدُ اللَّهَ فَإِنَّ اللَّهَ حَيٌّ لَا يَمُوتُ » ; il récite Coran 39:30 et 3:144 ; « فَبَايَعَهُ عُمَرُ وَبَايَعَهُ النَّاسُ » : al-Bukhari n° 3668, sahih — lu sur en.tohed.com",
+  "Compilation du Coran : « إِنَّ الْقَتْلَ قَدِ اسْتَحَرَّ يَوْمَ الْيَمَامَةِ بِقُرَّاءِ الْقُرْآنِ » ; conseil de 'Umar ; « إِنَّكَ رَجُلٌ شَابٌّ عَاقِلٌ لاَ نَتَّهِمُكَ » ; « لَوْ كَلَّفُونِي نَقْلَ جَبَلٍ مِنَ الْجِبَالِ » ; les feuillets chez Abou Bakr puis 'Umar puis Hafsa (Zayd ibn Thabit) : al-Bukhari n° 4986 (livre 66, n° 8), sahih — lu sur sunnah.com",
+  "Versets 39:30 et 3:144 : seulement cités en légende, ni affichés ni lus"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "ABOU BAKR · ÉPISODE 5/6",
+   "arabic": "أَبُو بَكْرٍ الصِّدِّيقُ رَضِيَ اللهُ عَنْهُ",
+   "title": "Le premier calife",
+   "subtitle": "Le jour le plus dur de Médine",
+   "narration": "Le Prophète, paix et salut sur lui, vient de mourir. Médine est sous le choc. Abou Bakr, qu'Allah l'agrée, prend la parole.",
+   "tts": "Le Prophète, paix et salut sur lui, vient de mourir. Médine est sous le choc. Abou Bakr, qu'Allah l'agrée, prend la parole."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "Il l'embrasse : « Tu as été bon, vivant et mort » (al-Bukhari 3667)",
+   "arabic": "طِبْتَ حَيًّا وَمَيِّتًا",
+   "narration": "Abou Bakr découvre le visage du Prophète, paix et salut sur lui, l'embrasse et dit : « Tu as été bon, vivant et mort. » Rapporté par al-Bukhari.",
+   "tts": "Abou Bakr découvre le visage du Prophète, paix et salut sur lui, l'embrasse et dit : « Tu as été bon, vivant et mort. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "'Umar refuse d'y croire. Abou Bakr : « Doucement, toi qui jures ! » (al-Bukhari 3667)",
+   "arabic": "أَيُّهَا الحَالِفُ عَلَى رِسْلِكَ",
+   "narration": "'Umar, qu'Allah l'agrée, bouleversé, refuse d'y croire. Abou Bakr lui dit : « Doucement, toi qui jures ! »",
+   "tts": "'Umar, qu'Allah l'agrée, bouleversé, refuse d'y croire. Abou Bakr lui dit : « Doucement, toi qui jures ! »"
+  },
+  {
+   "type": "quote",
+   "intro": "Abou Bakr dit aux gens :",
+   "arabic": "أَلَا مَنْ كَانَ يَعْبُدُ مُحَمَّدًا ﷺ فَإِنَّ مُحَمَّدًا قَدْ مَاتَ، وَمَنْ كَانَ يَعْبُدُ اللَّهَ فَإِنَّ اللَّهَ حَيٌّ لَا يَمُوتُ",
+   "translation": "« Celui qui adorait Muhammad : Muhammad est mort. Et celui qui adore Allah : Allah est Vivant, Il ne meurt pas. »",
+   "source": "Rapporté par al-Bukhari (n° 3668) ; puis il récite Coran 39:30 et 3:144",
+   "narration": "Puis il dit aux gens : « Celui qui adorait Muhammad, paix et salut sur lui, Muhammad est mort. Et celui qui adore Allah, Allah est Vivant, Il ne meurt pas. » Rapporté par al-Bukhari.",
+   "tts": "Puis il dit aux gens : « Celui qui adorait Muhammad, paix et salut sur lui, Muhammad est mort. Et celui qui adore Allah, Allah est Vivant, Il ne meurt pas. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "« 'Umar lui prêta allégeance, et les gens aussi » (al-Bukhari 3668)",
+   "arabic": "فَبَايَعَهُ عُمَرُ وَبَايَعَهُ النَّاسُ",
+   "narration": "'Umar lui prête allégeance, et les gens après lui. Abou Bakr devient le premier calife.",
+   "tts": "'Umar lui prête allégeance, et les gens après lui. Abou Bakr devient le premier calife."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "Après al-Yamama, 'Umar conseille de rassembler le Coran (al-Bukhari 4986)",
+   "arabic": "جَمْعُ القُرْآنِ",
+   "narration": "Après la bataille d'al-Yamama, où tombent beaucoup de récitateurs, 'Umar conseille de rassembler le Coran. La tâche revient à Zayd ibn Thabit, qu'Allah l'agrée.",
+   "tts": "Après la bataille d'al-Yamama, où tombent beaucoup de récitateurs, 'Umar conseille de rassembler le Coran. La tâche revient à Zayd ibn Thabit, qu'Allah l'agrée."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "Zayd : « Déplacer une montagne m'aurait été moins lourd » (al-Bukhari 4986)",
+   "arabic": "لَوْ كَلَّفُونِي نَقْلَ جَبَلٍ",
+   "narration": "Il dira : « Déplacer une montagne m'aurait été moins lourd. » Rapporté par al-Bukhari.",
+   "tts": "Il dira : « Déplacer une montagne m'aurait été moins lourd. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Les hommes passent. Allah est le Vivant",
+   "arabic": "",
+   "narration": "Les hommes passent, même les meilleurs. Allah est le Vivant : attache ton cœur à Lui.",
+   "tts": "Les hommes passent, même les meilleurs. Allah est le Vivant : attache ton cœur à Lui."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Il a tout donné",
+   "next_arabic": "أَبْقَيْتُ لَهُمُ اللهَ وَرَسُولَهُ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : il a tout donné. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : il a tout donné. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

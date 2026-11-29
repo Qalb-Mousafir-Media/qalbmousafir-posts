@@ -1,0 +1,91 @@
+{
+ "episode": 4,
+ "slug": "comp_ali4",
+ "series": "Les Compagnons",
+ "title": "'Ali : comme Harun pour Moussa",
+ "sources": [
+  "Tabouk (an 9) : 'Ali laissé à Médine ; « أَتُخَلِّفُنِي فِي الصِّبْيَانِ وَالنِّسَاءِ » ; « أَلَا تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى، إِلَّا أَنَّهُ لَيْسَ نَبِيٌّ بَعْدِي » (Sa'd ibn Abi Waqqas) : al-Bukhari n° 4416 (lu sur en.tohed.com et surahquran.com 17651), Muslim n° 2404 (« غَيْرَ أَنَّهُ لَا نَبِيَّ بَعْدِي », hadeethenc 65843, lu) — sahih, muttafaq 'alayh",
+  "al-Bukhari n° 3706 : version courte sans l'exception « pas de prophète après moi » (lu sur sunnah.com/bukhari:3706) ; Muslim 2404e idem (sunnah.com/muslim/44/51, lu)",
+  "Sens : vertu et rang élevé de 'Ali, sans prophétie après le Prophète ﷺ (explication de hadeethenc 65843, lu)",
+  "Harun remplaçant Moussa auprès de son peuple : Coran 7:142 « اخْلُفْنِي فِي قَوْمِي » (de mémoire, non relu en ligne ; seulement en légende)",
+  "Mariage avec Fatima après Badr, an 2 : fait consensuel (aljazeera.net, encyclopédie, lu)",
+  "« الحَسَنُ وَالحُسَيْنُ سَيِّدَا شَبَابِ أَهْلِ الجَنَّةِ » (Abu Sa'id al-Khudri) : at-Tirmidhi n° 3768, Ahmad n° 10999 — sahih (hadeethenc 11169, lu)"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'ALI · ÉPISODE 4/6",
+   "arabic": "بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى",
+   "title": "Comme Harun pour Moussa",
+   "subtitle": "Une parole qui console pour toujours",
+   "narration": "'Ali, qu'Allah l'agrée, a eu de la peine d'être laissé derrière. La réponse qu'il a reçue est un honneur éternel.",
+   "tts": "'Ali, qu'Allah l'agrée, a eu de la peine d'être laissé derrière. La réponse qu'il a reçue est un honneur éternel."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "An 9 : en partant pour Tabouk, le Prophète ﷺ laisse 'Ali à Médine (al-Bukhari 4416)",
+   "arabic": "تَبُوكُ",
+   "narration": "An neuf de l'Hégire : l'expédition de Tabouk. Le Prophète, paix et salut sur lui, laisse 'Ali à Médine.",
+   "tts": "An neuf de l'Hégire : l'expédition de Tabouk. Le Prophète, paix et salut sur lui, laisse 'Ali à Médine."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "« Tu me laisses avec les enfants et les femmes ? »",
+   "arabic": "أَتُخَلِّفُنِي فِي الصِّبْيَانِ وَالنِّسَاءِ",
+   "narration": "'Ali demande : « Tu me laisses avec les enfants et les femmes ? »",
+   "tts": "'Ali demande : « Tu me laisses avec les enfants et les femmes ? »"
+  },
+  {
+   "type": "quote",
+   "intro": "Le Prophète ﷺ a dit à 'Ali :",
+   "arabic": "أَلَا تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى، إِلَّا أَنَّهُ لَيْسَ نَبِيٌّ بَعْدِي",
+   "translation": "« N'es-tu pas satisfait d'être pour moi ce qu'était Harun pour Moussa, sauf qu'il n'y a pas de prophète après moi ? »",
+   "source": "Rapporté par al-Bukhari (n° 4416) et Muslim (n° 2404)",
+   "narration": "« N'es-tu pas satisfait d'être pour moi ce qu'était Harun pour Moussa, sauf qu'il n'y a pas de prophète après moi ? » Rapporté par al-Bukhari et Muslim.",
+   "tts": "« N'es-tu pas satisfait d'être pour moi ce qu'était Harun pour Moussa, sauf qu'il n'y a pas de prophète après moi ? » Rapporté par al-Bukhari et Muslim."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "Harun, frère et soutien de Moussa : un rang de proximité, sans prophétie",
+   "arabic": "",
+   "narration": "Harun et Moussa, paix sur eux, étaient frères. Les savants y voient un immense honneur : proximité et confiance, sans prophétie après lui.",
+   "tts": "Harun et Moussa, paix sur eux, étaient frères. Les savants y voient un immense honneur : proximité et confiance, sans prophétie après lui."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "'Ali épouse Fatima, fille du Prophète ﷺ : naissent al-Hasan et al-Husayn",
+   "arabic": "",
+   "narration": "'Ali épouse Fatima, qu'Allah l'agrée, la fille du Prophète, paix et salut sur lui. Ils ont al-Hasan et al-Husayn, qu'Allah les agrée.",
+   "tts": "'Ali épouse Fatima, qu'Allah l'agrée, la fille du Prophète, paix et salut sur lui. Ils ont al-Hasan et al-Husayn, qu'Allah les agrée."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "« Al-Hasan et al-Husayn sont les maîtres des jeunes du Paradis » (at-Tirmidhi 3768)",
+   "arabic": "الحَسَنُ وَالحُسَيْنُ سَيِّدَا شَبَابِ أَهْلِ الجَنَّةِ",
+   "narration": "Le Prophète, paix et salut sur lui, a dit : « Al-Hasan et al-Husayn sont les maîtres des jeunes du Paradis. » Rapporté par at-Tirmidhi.",
+   "tts": "Le Prophète, paix et salut sur lui, a dit : « Al-Hasan et al-Husayn sont les maîtres des jeunes du Paradis. » Rapporté par at-Tirmidhi."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "Être laissé derrière n'est pas être oublié",
+   "arabic": "",
+   "narration": "Être laissé derrière, ce n'est pas être oublié. Fais ta part là où Allah te place.",
+   "tts": "Être laissé derrière, ce n'est pas être oublié. Fais ta part là où Allah te place."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Mieux qu'un serviteur",
+   "next_arabic": "سُبْحَانَ اللهِ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : un cadeau pour 'Ali et Fatima, que tu peux recevoir ce soir. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : un cadeau pour 'Ali et Fatima, que tu peux recevoir ce soir. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

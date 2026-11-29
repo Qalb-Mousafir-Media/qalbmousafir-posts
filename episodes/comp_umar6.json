@@ -1,0 +1,97 @@
+{
+ "episode": 6,
+ "slug": "comp_umar6",
+ "series": "Les Compagnons",
+ "title": "Sa mort : l'invocation exaucée",
+ "sources": [
+  "Invocation « اللَّهُمَّ ارْزُقْنِي شَهَادَةً فِي سَبِيلِكَ، وَاجْعَلْ مَوْتِي فِي بَلَدِ رَسُولِكَ » : al-Bukhari n° 1890 (Zayd ibn Aslam, de son père, de 'Umar), lu sur prophetmuhammad.com",
+  "Récit de sa mort, suivi dans l'ordre d'al-Bukhari n° 3700 (d'après 'Amr ibn Maymun), lu en entier en anglais sur sounah.com et par extraits arabes sur prophetmuhammad.com : (1) quelques jours avant, il interroge Hudhayfa et 'Uthman ibn Hunayf sur l'impôt de l'Irak et veut que les veuves d'Irak n'aient plus besoin de personne ; « quatre jours » après, il est frappé ; (2) la prière (il récite Yusuf ou an-Nahl dans la première rak'a), « فَمَا هُوَ إِلَّا أَنْ كَبَّرَ فَسَمِعْتُهُ يَقُولُ: قَتَلَنِي… » ; l'agresseur frappe treize hommes, sept meurent ; un musulman jette sur lui un manteau, il se tue ; (3) 'Umar prend la main de 'Abd ar-Rahman ibn 'Awf et le fait avancer : « فَصَلَّى بِهِمْ عَبْدُ الرَّحْمَنِ صَلَاةً خَفِيفَةً » ; (4) il demande à Ibn 'Abbas qui l'a frappé : l'esclave d'al-Mughira ; « الْحَمْدُ لِلَّهِ الَّذِي لَمْ يَجْعَلْ مَنِيَّتِي بِيَدِ رَجُلٍ يَدَّعِي الإِسْلَامَ » ; (5) ses dettes (86 000) ; il envoie 'Abdallah chez 'A'isha : « وَلَا تَقُلْ أَمِيرُ الْمُؤْمِنِينَ… وَقُلْ: يَسْتَأْذِنُ عُمَرُ بْنُ الْخَطَّابِ أَنْ يُدْفَنَ مَعَ صَاحِبَيْهِ » ; 'A'isha : « كُنْتُ أُرِيدُهُ لِنَفْسِي، وَلَأُوثِرَنَّ بِهِ الْيَوْمَ عَلَى نَفْسِي » ; « مَا كَانَ مِنْ شَيْءٍ أَهَمُّ إِلَيَّ مِنْ ذَلِكَ » ; (6) « مَا أَجِدُ أَحَقَّ بِهَذَا الأَمْرِ مِنْ هَؤُلَاءِ النَّفَرِ » dont le Prophète ﷺ était satisfait à sa mort : 'Ali, 'Uthman, az-Zubayr, Talha, Sa'd, 'Abd ar-Rahman ; (7) après sa mort, nouvelle demande à 'A'isha (« أَدْخِلُوهُ »), enterrement auprès de ses deux compagnons ; puis la choura et le choix de 'Uthman",
+  "An 23 de l'Hégire (644) : fait historique consensuel",
+  "Écartés : « Les gens ont-ils prié ? » (récit d'al-Miswar ibn Makhrama, chez Malik ou Ibn Sa'd selon le brouillon : non vérifié, non raconté) ; le nom de l'agresseur (Abu Lu'lu'a, historique mais inutile ici) ; son suicide (dans le hadith, omis par sobriété, l'ordre des faits racontés n'en est pas changé)"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'UMAR · ÉPISODE 6/6",
+   "arabic": "اللَّهُمَّ ارْزُقْنِي شَهَادَةً فِي سَبِيلِكَ، وَاجْعَلْ مَوْتِي فِي بَلَدِ رَسُولِكَ",
+   "title": "La mort de 'Umar",
+   "subtitle": "L'invocation exaucée",
+   "narration": "'Umar, qu'Allah l'agrée, demandait le martyre, et la mort dans la ville du Prophète, paix et salut sur lui. Rapporté par al-Bukhari.",
+   "tts": "'Umar, qu'Allah l'agrée, demandait le martyre, et la mort dans la ville du Prophète, paix et salut sur lui. Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "Quatre jours avant : l'impôt de l'Irak est-il trop lourd ? (al-Bukhari 3700)",
+   "arabic": "",
+   "narration": "An vingt-trois de l'Hégire. Quatre jours avant, il s'inquiète : l'impôt de l'Irak est-il trop lourd ?",
+   "tts": "An vingt-trois de l'Hégire. Quatre jours avant, il s'inquiète : l'impôt de l'Irak est-il trop lourd ?"
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "À la prière, juste après le takbir, il est poignardé",
+   "arabic": "",
+   "narration": "À la prière de l'aube, après son takbir, un homme le poignarde, et frappe treize personnes.",
+   "tts": "À la prière de l'aube, après son takbir, un homme le poignarde, et frappe treize personnes."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "'Abd ar-Rahman ibn 'Awf termine la prière, une prière courte",
+   "arabic": "صَلَاةً خَفِيفَةً",
+   "narration": "Il prend la main de 'Abd ar-Rahman ibn 'Awf, qu'Allah l'agrée, qui termine par une prière courte.",
+   "tts": "Il prend la main de 'Abd ar-Rahman ibn 'Awf, qu'Allah l'agrée, qui termine par une prière courte."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "« Louange à Allah : ma mort n'est pas de la main d'un homme qui se dit musulman »",
+   "arabic": "الحَمْدُ لِلَّهِ",
+   "narration": "Il apprend qui l'a frappé et dit : « Louange à Allah, qui n'a pas mis ma mort dans la main d'un homme se disant musulman. »",
+   "tts": "Il apprend qui l'a frappé et dit : « Louange à Allah, qui n'a pas mis ma mort dans la main d'un homme se disant musulman. »"
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Il demande à être enterré avec ses deux compagnons",
+   "arabic": "أَنْ يُدْفَنَ مَعَ صَاحِبَيْهِ",
+   "narration": "Il fait demander à 'Aïcha, qu'Allah l'agrée, d'être enterré avec ses deux compagnons.",
+   "tts": "Il fait demander à 'Aïcha, qu'Allah l'agrée, d'être enterré avec ses deux compagnons."
+  },
+  {
+   "type": "quote",
+   "intro": "'Aïcha répond :",
+   "arabic": "كُنْتُ أُرِيدُهُ لِنَفْسِي، وَلَأُوثِرَنَّ بِهِ اليَوْمَ عَلَى نَفْسِي",
+   "translation": "« Je voulais cette place pour moi-même, mais aujourd'hui, je la lui donne avant moi. »",
+   "source": "Rapporté par al-Bukhari (n° 3700)",
+   "narration": "Elle répond : « Je voulais cette place pour moi-même, mais aujourd'hui, je la lui donne avant moi. » Rapporté par al-Bukhari.",
+   "tts": "Elle répond : « Je voulais cette place pour moi-même, mais aujourd'hui, je la lui donne avant moi. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "Le conseil des six : 'Ali, 'Uthman, az-Zubayr, Talha, Sa'd, 'Abd ar-Rahman",
+   "arabic": "",
+   "narration": "Il confie le choix du calife à six Compagnons : 'Ali, 'Uthman, az-Zubayr, Talha, Sa'd et 'Abd ar-Rahman, qu'Allah les agrée.",
+   "tts": "Il confie le choix du calife à six Compagnons : 'Ali, 'Uthman, az-Zubayr, Talha, Sa'd et 'Abd ar-Rahman, qu'Allah les agrée."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "Enterré près du Prophète ﷺ et d'Abou Bakr",
+   "arabic": "",
+   "narration": "Il est enterré près du Prophète, paix et salut sur lui, et d'Abou Bakr, qu'Allah l'agrée. Demande, toi aussi, une belle fin.",
+   "tts": "Il est enterré près du Prophète, paix et salut sur lui, et d'Abou Bakr, qu'Allah l'agrée. Demande, toi aussi, une belle fin."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "'Uthman ibn 'Affan",
+   "next_arabic": "عُثْمَانُ بْنُ عَفَّانَ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : 'Uthman ibn 'Affan. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : 'Uthman ibn 'Affan. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}
