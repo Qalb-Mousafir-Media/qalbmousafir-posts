@@ -1,0 +1,12 @@
+# Voix off - comp_uthman5 - Le calife et le Mushaf
+# numero|texte ; [ar:ARABE|francais] = mot dit en arabe (mode ar) ou en francais (mode fr)
+01|Le [ar:مُصْحَف|Mushaf] que tu ouvres aujourd'hui remonte à une décision de [ar:عُثْمَان|'Uthman], qu'Allah l'agrée. Voici son histoire.
+02|En l'an vingt-trois de l'Hégire, [ar:عُمَر|'Umar], qu'Allah l'agrée, est mortellement blessé. Il confie le choix du calife à six Compagnons.
+03|L'un d'eux, [ar:عَبْدُ الرَّحْمٰنِ بْنُ عَوْف|'Abd ar-Rahman ibn 'Awf], qu'Allah l'agrée, consulte les gens pendant plusieurs nuits.
+04|Il conclut : « Je ne les ai vus mettre personne au même rang que [ar:عُثْمَان|'Uthman]. » Et les musulmans lui prêtent allégeance. Rapporté par [ar:البُخَارِي|al-Bukhari].
+05|Sous son califat, l'islam s'étend jusqu'en Arménie et en Azerbaïdjan.
+06|Là-bas, [ar:حُذَيْفَة|Hudhayfa], qu'Allah l'agrée, s'inquiète : les musulmans divergent dans la récitation. Il dit à [ar:عُثْمَان|'Uthman] : « Viens au secours de cette communauté ! »
+07|[ar:عُثْمَان|'Uthman] demande à [ar:حَفْصَة|Hafsa], qu'Allah l'agrée, les feuillets du Coran qu'elle garde. [ar:زَيْدُ بْنُ ثَابِت|Zayd ibn Thabit] et trois hommes de [ar:قُرَيْش|Quraych], qu'Allah les agrée, les recopient.
+08|Puis il envoie une copie dans chaque région. Rapporté par [ar:البُخَارِي|al-Bukhari].
+09|C'est Allah qui préserve Son Livre. Chaque fois que tu ouvres ton [ar:مُصْحَف|Mushaf], fais une invocation pour ceux qui l'ont transmis jusqu'à toi.
+10|Prochain épisode : le Paradis annoncé à [ar:عُثْمَان|'Uthman], avec une épreuve. Abonne-toi pour ne pas le rater !

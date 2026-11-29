@@ -1,0 +1,11 @@
+# Voix off - comp_ali6 - 'Ali, le quatrième calife
+# numero|texte ; [ar:ARABE|francais] = mot dit en arabe (mode ar) ou en francais (mode fr)
+01|Quatrième calife, martyr à l'heure de la prière : voici la fin de l'histoire de [ar:عَلِيّ|'Ali], qu'Allah l'agrée.
+02|An trente-cinq de l'Hégire : après le meurtre injuste de [ar:عُثْمَان|'Uthman], qu'Allah l'agrée, Médine prête allégeance à [ar:عَلِيّ|'Ali].
+03|Viennent des années d'épreuves et de divergences.
+04|Les savants sunnites enseignent : chaque Compagnon a fait un [ar:اجْتِهَاد|ijtihad], un effort sincère. On les respecte tous.
+05|Le Prophète, paix et salut sur lui, avait dit d'al-Hasan, qu'Allah l'agrée : peut-être Allah réconciliera par lui deux grands groupes de musulmans. Rapporté par [ar:البُخَارِي|al-Bukhari]. Ce sera fait.
+06|Ramadan de l'an quarante, à [ar:الكُوفَة|Kufa]. [ar:عَلِيّ|'Ali] sort à l'aube pour la prière. Un homme le frappe. Il meurt en martyr.
+07|Sur le mont [ar:حِرَاء|Hira], la roche trembla sous le Prophète, paix et salut sur lui, avec [ar:أَبُو بَكْر|Abou Bakr], [ar:عُمَر|'Umar], [ar:عُثْمَان|'Uthman], [ar:عَلِيّ|'Ali] et d'autres, qu'Allah les agrée. Il dit : « Calme-toi : il n'y a sur toi qu'un prophète, un véridique ou un martyr. » Rapporté par [ar:مُسْلِم|Muslim].
+08|Aime-les tous, et tous les Compagnons : l'islam t'est parvenu par eux.
+09|La série des Compagnons se termine : merci de l'avoir suivie ! Une nouvelle série arrive bientôt, abonne-toi !

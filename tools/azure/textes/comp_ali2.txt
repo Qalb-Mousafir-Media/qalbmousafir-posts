@@ -1,0 +1,11 @@
+# Voix off - comp_ali2 - 'Ali et la nuit de la Hijra
+# numero|texte ; [ar:ARABE|francais] = mot dit en arabe (mode ar) ou en francais (mode fr)
+01|Une nuit, à La Mecque, des hommes guettent une porte. Derrière, selon la sira, dort [ar:عَلِيّ|'Ali], qu'Allah l'agrée.
+02|[ar:قُرَيْش|Quraych] complote contre le Prophète, paix et salut sur lui : l'emprisonner, le tuer, ou le chasser.
+03|Allah lui permet d'émigrer. Il part avec [ar:أَبُو بَكْر|Abou Bakr], qu'Allah l'agrée, vers une grotte.
+04|L'historien [ar:ابْنُ إِسْحَاق|Ibn Ishaq] rapporte que le Prophète, paix et salut sur lui, dit à [ar:عَلِيّ|'Ali] : « Dors sur mon lit, et couvre-toi de mon manteau. »
+05|Au matin, selon ce récit, les guetteurs trouvent [ar:عَلِيّ|'Ali] à sa place. L'imam Ahmad le rapporte aussi, d'après [ar:ابْنُ عَبَّاس|Ibn 'Abbas], qu'Allah l'agrée.
+06|Ses chaînes sont discutées : [ar:الحَاكِم|al-Hakim] et [ar:الذَّهَبِي|adh-Dhahabi] en ont jugé une authentique, d'autres savants les jugent faibles. On le rapporte avec prudence.
+07|[ar:ابْنُ إِسْحَاق|Ibn Ishaq] rapporte aussi que [ar:عَلِيّ|'Ali] resta trois jours, pour rendre aux Mecquois les biens qu'ils avaient confiés au Prophète, paix et salut sur lui, car ils le savaient digne de confiance.
+08|Puis [ar:عَلِيّ|'Ali] le rejoint près de Médine. Rends ce qu'on t'a confié, même à ceux qui ne t'aiment pas.
+09|Prochain épisode : à [ar:خَيْبَر|Khaybar], l'étendard que tout le monde espérait. Abonne-toi pour ne pas le rater !

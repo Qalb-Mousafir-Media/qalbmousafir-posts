@@ -1,0 +1,11 @@
+# Voix off - comp_ali4 - 'Ali : comme Harun pour Moussa
+# numero|texte ; [ar:ARABE|francais] = mot dit en arabe (mode ar) ou en francais (mode fr)
+01|[ar:عَلِيّ|'Ali], qu'Allah l'agrée, a eu de la peine d'être laissé derrière. La réponse qu'il a reçue est un honneur éternel.
+02|An neuf de l'Hégire : l'expédition de [ar:تَبُوك|Tabouk]. Le Prophète, paix et salut sur lui, laisse [ar:عَلِيّ|'Ali] à Médine.
+03|[ar:عَلِيّ|'Ali] demande : « Tu me laisses avec les enfants et les femmes ? »
+04|« N'es-tu pas satisfait d'être pour moi ce qu'était [ar:هَارُون|Harun] pour [ar:مُوسَى|Moussa], sauf qu'il n'y a pas de prophète après moi ? » Rapporté par [ar:البُخَارِي|al-Bukhari] et [ar:مُسْلِم|Muslim].
+05|[ar:هَارُون|Harun] et [ar:مُوسَى|Moussa], paix sur eux, étaient frères. Les savants y voient un immense honneur : proximité et confiance, mais sans être prophète.
+06|[ar:عَلِيّ|'Ali] épouse [ar:فَاطِمَة|Fatima], qu'Allah l'agrée, la fille du Prophète, paix et salut sur lui. Ils ont [ar:الحَسَن|al-Hasan] et [ar:الحُسَيْن|al-Husayn], qu'Allah les agrée.
+07|Le Prophète, paix et salut sur lui, a dit : « Al-Hasan et [ar:الحُسَيْن|al-Husayn] sont les maîtres des jeunes du Paradis. » Rapporté par [ar:التِّرْمِذِي|at-Tirmidhi].
+08|Être laissé derrière, ce n'est pas être oublié. Fais ta part là où Allah te place.
+09|Prochain épisode : un cadeau pour [ar:عَلِيّ|'Ali] et [ar:فَاطِمَة|Fatima], que tu peux recevoir ce soir. Abonne-toi pour ne pas le rater !
