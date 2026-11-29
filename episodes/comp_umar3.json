@@ -16,8 +16,8 @@
    "arabic": "فَجًّا غَيْرَ فَجِّكَ",
    "title": "Le chemin que le Shaytan évite",
    "subtitle": "'Umar et le Shaytan",
-   "narration": "Le Prophète, paix et salut sur lui, a juré que le Shaytan évitait 'Umar, qu'Allah l'agrée. Voici ce jour-là.",
-   "tts": "Le Prophète, paix et salut sur lui, a juré que le Shaytan évitait 'Umar, qu'Allah l'agrée. Voici ce jour-là."
+   "narration": "Le Prophète, paix et salut sur lui, a juré que le Shaytan évitait 'Umar, qu'Allah l'agrée.",
+   "tts": "Le Prophète, paix et salut sur lui, a juré que le Shaytan évitait 'Umar, qu'Allah l'agrée."
   },
   {
    "type": "story",
@@ -55,7 +55,7 @@
   {
    "type": "story",
    "decor": "kaaba_loin",
-   "caption": "« En accord avec mon Seigneur sur trois choses » : Maqam, voile, avertissement (al-Bukhari 402)",
+   "caption": "« En accord avec mon Seigneur sur trois choses » (al-Bukhari 402)",
    "arabic": "وَافَقْتُ رَبِّي فِي ثَلَاثٍ",
    "narration": "'Umar dira : « J'ai été en accord avec mon Seigneur sur trois choses. » Rapporté par al-Bukhari.",
    "tts": "'Umar dira : « J'ai été en accord avec mon Seigneur sur trois choses. » Rapporté par al-Bukhari."
@@ -73,8 +73,8 @@
    "decor": "palmeraie",
    "caption": "Un honneur d'Allah, pas une infaillibilité",
    "arabic": "",
-   "narration": "Un honneur d'Allah, pas une infaillibilité. Choisis le vrai, même quand c'est difficile.",
-   "tts": "Un honneur d'Allah, pas une infaillibilité. Choisis le vrai, même quand c'est difficile."
+   "narration": "Un honneur d'Allah, pas une infaillibilité. Choisis le vrai, même difficile.",
+   "tts": "Un honneur d'Allah, pas une infaillibilité. Choisis le vrai, même difficile."
   },
   {
    "type": "outro",

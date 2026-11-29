@@ -21,7 +21,7 @@ Publication prévue : du 29 décembre au 3 janvier (un épisode par jour). Le 6e
 | 6 | comp_ali6 | 'Ali, le quatrième calife | Allégeance en 35 H. L'épreuve en deux phrases sobres (ijtihad, respect de tous). La prophétie de la réconciliation par al-Hasan. Martyre en Ramadan 40 H à Kufa. Hira : « un prophète, un véridique ou un martyr ». Clôture de la série. | 190 | Sahih + faits consensuels |
 
 Mots comptés séparés par des espaces, ponctuation isolée comprise (« : » et « » comptent), comme dans RELECTURE_EP18-19. Fourchette : 150 à 190.
-Contrôles passés (script `check_ali.py`, dans le scratchpad de la session) : JSON valide ; `tts` = `narration` partout ; légendes de 90 caractères au plus (max 83) ; aucun champ `text` ; aucun ﷺ dans `narration`, `tts` ou `subtitle` ; aucun ﷺ collé à une ponctuation ; décors valides ; 6 ou 7 scènes story et au plus une citation ; pill « 'ALI · ÉPISODE n/6 » ; « paix et salut sur lui » après chaque mot « Prophète » de la narration.
+Contrôles passés (script `scratchpad/ali_work/check_ali.py`) : JSON valide ; `tts` = `narration` partout ; légendes de 90 caractères au plus (max 83) ; aucun champ `text` ; aucun ﷺ dans `narration`, `tts` ou `subtitle` ; aucun ﷺ collé à une ponctuation ; décors valides ; 6 ou 7 scènes story et au plus une citation ; pill « 'ALI · ÉPISODE n/6 » ; « paix et salut sur lui » après chaque mot « Prophète » de la narration.
 
 ---
 

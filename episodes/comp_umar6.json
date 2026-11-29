@@ -22,10 +22,10 @@
   {
    "type": "story",
    "decor": "medine_nuit",
-   "caption": "Quelques jours avant : l'impôt de l'Irak est-il trop lourd ? (al-Bukhari 3700)",
+   "caption": "An 23, quelques jours avant : l'impôt de l'Irak est-il trop lourd ? (al-Bukhari 3700)",
    "arabic": "",
-   "narration": "An vingt-trois de l'Hégire. Quelques jours avant le drame, il s'inquiète : l'impôt de l'Irak est-il trop lourd ?",
-   "tts": "An vingt-trois de l'Hégire. Quelques jours avant le drame, il s'inquiète : l'impôt de l'Irak est-il trop lourd ?"
+   "narration": "En l'an vingt-trois, il s'inquiète : l'impôt de l'Irak est-il trop lourd ?",
+   "tts": "En l'an vingt-trois, il s'inquiète : l'impôt de l'Irak est-il trop lourd ?"
   },
   {
    "type": "story",
@@ -48,8 +48,8 @@
    "decor": "desert_aube",
    "caption": "« Louange à Allah : ma mort n'est pas de la main d'un homme qui se dit musulman »",
    "arabic": "الحَمْدُ لِلَّهِ",
-   "narration": "Il apprend qui l'a frappé et dit : « Louange à Allah, qui n'a pas mis ma mort dans la main d'un homme se disant musulman. »",
-   "tts": "Il apprend qui l'a frappé et dit : « Louange à Allah, qui n'a pas mis ma mort dans la main d'un homme se disant musulman. »"
+   "narration": "Apprenant qui l'a frappé, il dit : « Louange à Allah, qui n'a pas mis ma mort dans la main d'un homme se disant musulman. »",
+   "tts": "Apprenant qui l'a frappé, il dit : « Louange à Allah, qui n'a pas mis ma mort dans la main d'un homme se disant musulman. »"
   },
   {
    "type": "story",
@@ -81,17 +81,17 @@
    "decor": "desert_nuit",
    "caption": "Enterré près du Prophète ﷺ et d'Abou Bakr",
    "arabic": "",
-   "narration": "Il est enterré près du Prophète, paix et salut sur lui, et d'Abou Bakr, qu'Allah l'agrée. Demande, toi aussi, une belle fin.",
-   "tts": "Il est enterré près du Prophète, paix et salut sur lui, et d'Abou Bakr, qu'Allah l'agrée. Demande, toi aussi, une belle fin."
+   "narration": "Il est enterré près du Prophète, paix et salut sur lui, et d'Abou Bakr, qu'Allah l'agrée. Demande une belle fin.",
+   "tts": "Il est enterré près du Prophète, paix et salut sur lui, et d'Abou Bakr, qu'Allah l'agrée. Demande une belle fin."
   },
   {
    "type": "outro",
    "next_label": "Prochain épisode",
-   "next_title": "'Uthman ibn 'Affan",
+   "next_title": "'Uthman ibn 'Affan : le riche qui a répondu à l'appel",
    "next_arabic": "عُثْمَانُ بْنُ عَفَّانَ",
    "cta": "Abonne-toi pour ne pas le rater",
-   "narration": "Prochain épisode : 'Uthman ibn 'Affan. Abonne-toi pour ne pas le rater !",
-   "tts": "Prochain épisode : 'Uthman ibn 'Affan. Abonne-toi pour ne pas le rater !"
+   "narration": "Prochain épisode : 'Uthman ibn 'Affan, le riche qui a répondu à l'appel. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : 'Uthman ibn 'Affan, le riche qui a répondu à l'appel. Abonne-toi pour ne pas le rater !"
   }
  ]
 }
