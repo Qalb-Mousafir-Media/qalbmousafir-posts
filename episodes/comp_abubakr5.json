@@ -7,7 +7,7 @@
   "Mort du Prophète ﷺ en 632 (11 H) : fait historique consensuel",
   "Abou Bakr découvre le visage du Prophète ﷺ et l'embrasse : « فَكَشَفَ عَنْ رَسُولِ اللَّهِ ﷺ فَقَبَّلَهُ » ; « طِبْتَ حَيًّا وَمَيِّتًا » ; à 'Umar : « أَيُّهَا الْحَالِفُ عَلَى رِسْلِكَ » ('A'isha) : al-Bukhari n° 3667, sahih — lu sur en.tohed.com",
   "« أَلَا مَنْ كَانَ يَعْبُدُ مُحَمَّدًا ﷺ فَإِنَّ مُحَمَّدًا قَدْ مَاتَ، وَمَنْ كَانَ يَعْبُدُ اللَّهَ فَإِنَّ اللَّهَ حَيٌّ لَا يَمُوتُ » ; il récite Coran 39:30 et 3:144 ; « فَبَايَعَهُ عُمَرُ وَبَايَعَهُ النَّاسُ » : al-Bukhari n° 3668, sahih — lu sur en.tohed.com",
-  "Compilation du Coran : « إِنَّ الْقَتْلَ قَدِ اسْتَحَرَّ يَوْمَ الْيَمَامَةِ بِقُرَّاءِ الْقُرْآنِ » ; conseil de 'Umar ; « إِنَّكَ رَجُلٌ شَابٌّ عَاقِلٌ لاَ نَتَّهِمُكَ » ; « لَوْ كَلَّفُونِي نَقْلَ جَبَلٍ مِنَ الْجِبَالِ » ; les feuillets chez Abou Bakr puis 'Umar puis Hafsa (Zayd ibn Thabit) : al-Bukhari n° 4986 (livre 66, n° 8), sahih — lu sur sunnah.com",
+  "Compilation du Coran : « إِنَّ الْقَتْلَ قَدِ اسْتَحَرَّ يَوْمَ الْيَمَامَةِ بِقُرَّاءِ الْقُرْآنِ » ; conseil de 'Umar ; Abou Bakr envoie chercher Zayd (« أَرْسَلَ إِلَيَّ أَبُو بَكْرٍ ») et lui ordonne « فَتَتَبَّعِ الْقُرْآنَ فَاجْمَعْهُ » ; « إِنَّكَ رَجُلٌ شَابٌّ عَاقِلٌ لاَ نَتَّهِمُكَ » ; « لَوْ كَلَّفُونِي نَقْلَ جَبَلٍ مِنَ الْجِبَالِ » ; les feuillets chez Abou Bakr puis 'Umar puis Hafsa (Zayd ibn Thabit) : al-Bukhari n° 4986 (livre 66, n° 8), sahih — lu sur sunnah.com",
   "Versets 39:30 et 3:144 : seulement cités en légende, ni affichés ni lus"
  ],
  "scenes": [
@@ -40,10 +40,10 @@
    "type": "quote",
    "intro": "Abou Bakr dit aux gens :",
    "arabic": "أَلَا مَنْ كَانَ يَعْبُدُ مُحَمَّدًا ﷺ فَإِنَّ مُحَمَّدًا قَدْ مَاتَ، وَمَنْ كَانَ يَعْبُدُ اللَّهَ فَإِنَّ اللَّهَ حَيٌّ لَا يَمُوتُ",
-   "translation": "« Celui qui adorait Muhammad : Muhammad est mort. Et celui qui adore Allah : Allah est Vivant, Il ne meurt pas. »",
+   "translation": "« Celui qui adorait Muhammad ﷺ : il est mort. Et celui qui adore Allah : Allah est Vivant, Il ne meurt pas. »",
    "source": "Rapporté par al-Bukhari (n° 3668) ; puis il récite Coran 39:30 et 3:144",
-   "narration": "Puis il dit aux gens : « Celui qui adorait Muhammad, paix et salut sur lui, Muhammad est mort. Et celui qui adore Allah, Allah est Vivant, Il ne meurt pas. » Rapporté par al-Bukhari.",
-   "tts": "Puis il dit aux gens : « Celui qui adorait Muhammad, paix et salut sur lui, Muhammad est mort. Et celui qui adore Allah, Allah est Vivant, Il ne meurt pas. » Rapporté par al-Bukhari."
+   "narration": "Puis il dit aux gens : « Celui qui adorait Muhammad, paix et salut sur lui : il est mort. Et celui qui adore Allah, Allah est Vivant, Il ne meurt pas. » Rapporté par al-Bukhari.",
+   "tts": "Puis il dit aux gens : « Celui qui adorait Muhammad, paix et salut sur lui : il est mort. Et celui qui adore Allah, Allah est Vivant, Il ne meurt pas. » Rapporté par al-Bukhari."
   },
   {
    "type": "story",
@@ -56,10 +56,10 @@
   {
    "type": "story",
    "decor": "parchemin",
-   "caption": "Après al-Yamama, 'Umar conseille de rassembler le Coran (al-Bukhari 4986)",
+   "caption": "Après al-Yamama, Abou Bakr fait rassembler le Coran sur conseil de 'Umar (al-Bukhari 4986)",
    "arabic": "جَمْعُ القُرْآنِ",
-   "narration": "Après la bataille d'al-Yamama, où tombent beaucoup de récitateurs, 'Umar conseille de rassembler le Coran. La tâche revient à Zayd ibn Thabit, qu'Allah l'agrée.",
-   "tts": "Après la bataille d'al-Yamama, où tombent beaucoup de récitateurs, 'Umar conseille de rassembler le Coran. La tâche revient à Zayd ibn Thabit, qu'Allah l'agrée."
+   "narration": "Après la bataille d'al-Yamama, où tombent beaucoup de récitateurs, 'Umar conseille de rassembler le Coran. Abou Bakr en charge Zayd ibn Thabit, qu'Allah l'agrée.",
+   "tts": "Après la bataille d'al-Yamama, où tombent beaucoup de récitateurs, 'Umar conseille de rassembler le Coran. Abou Bakr en charge Zayd ibn Thabit, qu'Allah l'agrée."
   },
   {
    "type": "story",

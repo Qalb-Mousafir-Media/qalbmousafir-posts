@@ -8,9 +8,9 @@
   "Départ du Prophète ﷺ avec Abou Bakr vers la grotte : fait consensuel (Coran 9:40 ; récit d'Ibn Ishaq d'après 'Urwa d'après 'A'isha, Sira d'Ibn Hisham, lu)",
   "« نَمْ عَلَى فِرَاشِي وَتَسَجَّ بِبُرْدِي هَذَا » : Ibn Ishaq, « d'après quelqu'un que je ne soupçonne pas », d'après Ibn Abi Najih, d'après Mujahid et d'autres, d'après Ibn 'Abbas (Sira d'Ibn Hisham, lu sur OpenITI) — chaîne avec un rapporteur non nommé",
   "Même récit chez Ahmad (via 'Uthman al-Jazari, d'après Miqsam, d'après Ibn 'Abbas ; cité par Ibn Kathir, tafsir de 8:30, lu) : 'Uthman al-Jazari jugé faible par plusieurs ; Shu'ayb al-Arna'ut : chaîne faible (cité par al-Ghamidi, alyaum.com, lu)",
-  "Al-Hakim, al-Mustadrak n° 4309 (Abu Balj, d'après 'Amr ibn Maymun, d'après Ibn 'Abbas : « شَرَى عَلِيٌّ نَفْسَهُ… ثُمَّ نَامَ مَكَانَهُ ») : « sahih al-isnad » selon al-Hakim, « sahih » selon adh-Dhahabi (lu sur en.tohed.com) ; « hasan par ses témoins » selon as-Suwayani (as-Sira an-nabawiyya fi daw' al-masadir al-asliyya, lu sur usul.ai)",
+  "Al-Hakim, al-Mustadrak n° 4309 (Abu Balj, d'après 'Amr ibn Maymun, d'après Ibn 'Abbas : « شَرَى عَلِيٌّ نَفْسَهُ… ثُمَّ نَامَ مَكَانَهُ ») : « sahih al-isnad » selon al-Hakim, « sahih » selon adh-Dhahabi (lu sur en.tohed.com) ; « hasan par ses témoins » selon as-Suwayani (as-Sira an-nabawiyya fi daw' al-masadir al-asliyya, lu sur usul.ai) ; relu par le relecteur sur en.tohed.com : al-Hakim « هذا حديث صحيح الإسناد، ولم يخرجاه », adh-Dhahabi « صحيح » ; note des éditeurs : « إسناده فيه مقال من أجل أبي بَلْج »",
   "Avis opposés : récit jugé non établi par L. 'Abd as-Salam (islamonline.net) et A. al-Ghamidi (alyaum.com) ; la version avec Jibril et Mika'il est « mensongère » selon Ibn Taymiyya (Minhaj as-Sunna 7/110) — non racontée",
-  "Dépôts : Ibn Ishaq « فِيمَا بَلَغَنِي » (sans chaîne) : 'Ali reste « ثَلَاثَ لَيَالٍ وَأَيَّامَهَا » pour rendre « الوَدَائِعَ الَّتِي كَانَتْ عِنْدَهُ لِلنَّاسِ », car on lui confiait tout « لِمَا يَعْلَمُ مِنْ صِدْقِهِ وَأَمَانَتِهِ » (Sira d'Ibn Hisham, lu) — présenté comme rapport des historiens",
+  "Dépôts : Ibn Ishaq « فِيمَا بَلَغَنِي » (sans chaîne) : 'Ali reste « ثَلَاثَ لَيَالٍ وَأَيَّامَهَا » pour rendre « الوَدَائِعَ الَّتِي كَانَتْ عِنْدَهُ لِلنَّاسِ », car on lui confiait tout « لِمَا يَعْلَمُ مِنْ صِدْقِهِ وَأَمَانَتِهِ » (Sira d'Ibn Hisham, lu) — présenté à l'oral comme rapport d'Ibn Ishaq, sans chaîne : la leçon sur la amana repose aussi sur le principe général du dépôt à rendre, pas sur ce seul rapport",
   "Rejoint le Prophète ﷺ à Quba' (Sira d'Ibn Hisham, lu)"
  ],
  "scenes": [
@@ -28,8 +28,8 @@
    "decor": "desert_nuit",
    "caption": "Quraych complote : l'emprisonner, le tuer ou le chasser (Coran 8:30)",
    "arabic": "لِيُثْبِتُوكَ أَوْ يَقْتُلُوكَ أَوْ يُخْرِجُوكَ",
-   "narration": "Quraych se réunit contre le Prophète, paix et salut sur lui : l'emprisonner, le tuer, ou le chasser.",
-   "tts": "Quraych se réunit contre le Prophète, paix et salut sur lui : l'emprisonner, le tuer, ou le chasser."
+   "narration": "Quraych complote contre le Prophète, paix et salut sur lui : l'emprisonner, le tuer, ou le chasser.",
+   "tts": "Quraych complote contre le Prophète, paix et salut sur lui : l'emprisonner, le tuer, ou le chasser."
   },
   {
    "type": "story",
@@ -50,34 +50,34 @@
   {
    "type": "story",
    "decor": "traces_sable",
-   "caption": "Au matin, les guetteurs trouvent 'Ali à sa place (Ahmad ; al-Hakim)",
+   "caption": "Selon ce récit, au matin, les guetteurs trouvent 'Ali à sa place (Ahmad ; al-Hakim)",
    "arabic": "",
-   "narration": "Au matin, les guetteurs découvrent 'Ali à sa place. L'imam Ahmad rapporte aussi ce récit, d'après Ibn 'Abbas, qu'Allah l'agrée.",
-   "tts": "Au matin, les guetteurs découvrent 'Ali à sa place. L'imam Ahmad rapporte aussi ce récit, d'après Ibn 'Abbas, qu'Allah l'agrée."
+   "narration": "Au matin, selon ce récit, les guetteurs trouvent 'Ali à sa place. L'imam Ahmad le rapporte aussi, d'après Ibn 'Abbas, qu'Allah l'agrée.",
+   "tts": "Au matin, selon ce récit, les guetteurs trouvent 'Ali à sa place. L'imam Ahmad le rapporte aussi, d'après Ibn 'Abbas, qu'Allah l'agrée."
   },
   {
    "type": "story",
    "decor": "parchemin",
-   "caption": "Chaîne discutée : authentique pour al-Hakim et adh-Dhahabi, faible pour d'autres",
+   "caption": "Chaînes discutées : l'une authentique pour al-Hakim et adh-Dhahabi, faibles pour d'autres",
    "arabic": "",
-   "narration": "Sa chaîne est discutée : al-Hakim et adh-Dhahabi l'ont jugée authentique, d'autres savants l'ont jugée faible. On le rapporte donc avec prudence.",
-   "tts": "Sa chaîne est discutée : al-Hakim et adh-Dhahabi l'ont jugée authentique, d'autres savants l'ont jugée faible. On le rapporte donc avec prudence."
+   "narration": "Ses chaînes sont discutées : al-Hakim et adh-Dhahabi en ont jugé une authentique, d'autres savants les jugent faibles. On le rapporte avec prudence.",
+   "tts": "Ses chaînes sont discutées : al-Hakim et adh-Dhahabi en ont jugé une authentique, d'autres savants les jugent faibles. On le rapporte avec prudence."
   },
   {
    "type": "story",
    "decor": "desert_aube",
    "caption": "'Ali reste trois jours pour rendre les dépôts confiés au Prophète ﷺ (Ibn Ishaq)",
    "arabic": "الوَدَائِعُ",
-   "narration": "Ibn Ishaq rapporte aussi que 'Ali resta trois jours, pour rendre aux Mecquois les biens qu'ils avaient confiés au Prophète, paix et salut sur lui, tant il était digne de confiance.",
-   "tts": "Ibn Ishaq rapporte aussi que 'Ali resta trois jours, pour rendre aux Mecquois les biens qu'ils avaient confiés au Prophète, paix et salut sur lui, tant il était digne de confiance."
+   "narration": "Ibn Ishaq rapporte aussi que 'Ali resta trois jours, pour rendre aux Mecquois les biens qu'ils avaient confiés au Prophète, paix et salut sur lui, car ils le savaient digne de confiance.",
+   "tts": "Ibn Ishaq rapporte aussi que 'Ali resta trois jours, pour rendre aux Mecquois les biens qu'ils avaient confiés au Prophète, paix et salut sur lui, car ils le savaient digne de confiance."
   },
   {
    "type": "story",
    "decor": "palmeraie",
    "caption": "Rends ce qu'on t'a confié, même à ceux qui ne t'aiment pas",
    "arabic": "الأَمَانَةُ",
-   "narration": "Puis 'Ali le rejoint près de Médine. Rends toujours ce qu'on t'a confié, même à ceux qui ne t'aiment pas.",
-   "tts": "Puis 'Ali le rejoint près de Médine. Rends toujours ce qu'on t'a confié, même à ceux qui ne t'aiment pas."
+   "narration": "Puis 'Ali le rejoint près de Médine. Rends ce qu'on t'a confié, même à ceux qui ne t'aiment pas.",
+   "tts": "Puis 'Ali le rejoint près de Médine. Rends ce qu'on t'a confié, même à ceux qui ne t'aiment pas."
   },
   {
    "type": "outro",

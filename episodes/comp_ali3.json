@@ -4,7 +4,7 @@
  "series": "Les Compagnons",
  "title": "'Ali à Khaybar : l'étendard",
  "sources": [
-  "« لَأُعْطِيَنَّ الرَّايَةَ غَدًا رَجُلًا يُحِبُّ اللَّهَ وَرَسُولَهُ، وَيُحِبُّهُ اللَّهُ وَرَسُولُهُ، يَفْتَحُ اللَّهُ عَلَى يَدَيْهِ » (Sahl ibn Sa'd) : al-Bukhari n° 4210, Muslim n° 2406 — sahih, muttafaq 'alayh (lu : sunnah.com/muslim:2406 ; surahquran.com 14403 et 14405 ; hadeethenc 3409)",
+  "« لَأُعْطِيَنَّ هَذِهِ الرَّايَةَ غَدًا رَجُلًا يَفْتَحُ اللَّهُ عَلَى يَدَيْهِ، يُحِبُّ اللَّهَ وَرَسُولَهُ، وَيُحِبُّهُ اللَّهُ وَرَسُولُهُ » (Sahl ibn Sa'd) : al-Bukhari n° 4210 (ordre des mots relu sur en.tohed.com/hadith/bukhari/4210 : « يفتح الله على يديه » vient AVANT « يحب الله ورسوله »), Muslim n° 2406 (même ordre, sans « غدا » : « لأُعْطِيَنَّ هَذِهِ الرَّايَةَ رَجُلاً يَفْتَحُ اللَّهُ عَلَى يَدَيْهِ », relu sur sunnah.com/muslim:2406) — sahih, muttafaq 'alayh",
   "Attention : al-Bukhari n° 3701 (même hadith de Sahl, Fada'il as-Sahaba) n'a PAS la phrase « يُحِبُّ اللَّهَ وَرَسُولَهُ » (vérifié sur sunnah.com/bukhari:3701) ; elle est dans al-Bukhari 4210 (Sahl) et 3702 (Salama ibn al-Akwa' : « يُحِبُّهُ اللَّهُ وَرَسُولُهُ », lu sur en.tohed.com)",
   "« فَبَاتَ النَّاسُ يَدُوكُونَ لَيْلَتَهُمْ أَيُّهُمْ يُعْطَاهَا » : Muslim 2406 (lu sur surahquran.com 14403)",
   "'Ali souffre des yeux (« يَشْتَكِي عَيْنَيْهِ » ; « وَكَانَ بِهِ رَمَدٌ », al-Bukhari 3702), le Prophète ﷺ met de sa salive dans ses yeux et invoque, guérison complète : al-Bukhari 3701, Muslim 2406 (lu)",
@@ -33,11 +33,11 @@
   {
    "type": "quote",
    "intro": "Le Prophète ﷺ a dit :",
-   "arabic": "لَأُعْطِيَنَّ الرَّايَةَ غَدًا رَجُلًا يُحِبُّ اللَّهَ وَرَسُولَهُ، وَيُحِبُّهُ اللَّهُ وَرَسُولُهُ، يَفْتَحُ اللَّهُ عَلَى يَدَيْهِ",
-   "translation": "« Demain, je donnerai l'étendard à un homme qui aime Allah et Son Messager, et qu'Allah et Son Messager aiment. Allah donnera la victoire par ses mains. »",
+   "arabic": "لَأُعْطِيَنَّ هَذِهِ الرَّايَةَ غَدًا رَجُلًا يَفْتَحُ اللَّهُ عَلَى يَدَيْهِ، يُحِبُّ اللَّهَ وَرَسُولَهُ، وَيُحِبُّهُ اللَّهُ وَرَسُولُهُ",
+   "translation": "« Demain, je donnerai cet étendard à un homme par les mains de qui Allah donnera la victoire. Il aime Allah et Son Messager, et Allah et Son Messager l'aiment. »",
    "source": "Rapporté par al-Bukhari (n° 4210) et Muslim (n° 2406)",
-   "narration": "« Demain, je donnerai l'étendard à un homme qui aime Allah et Son Messager, et qu'Allah et Son Messager aiment. Allah donnera la victoire par ses mains. » Rapporté par al-Bukhari et Muslim.",
-   "tts": "« Demain, je donnerai l'étendard à un homme qui aime Allah et Son Messager, et qu'Allah et Son Messager aiment. Allah donnera la victoire par ses mains. » Rapporté par al-Bukhari et Muslim."
+   "narration": "« Demain, je donnerai cet étendard à un homme par les mains de qui Allah donnera la victoire. Il aime Allah et Son Messager, et Allah et Son Messager l'aiment. » Rapporté par al-Bukhari et Muslim.",
+   "tts": "« Demain, je donnerai cet étendard à un homme par les mains de qui Allah donnera la victoire. Il aime Allah et Son Messager, et Allah et Son Messager l'aiment. » Rapporté par al-Bukhari et Muslim."
   },
   {
    "type": "story",

@@ -1,0 +1,91 @@
+{
+ "episode": 6,
+ "slug": "comp_uthman6",
+ "series": "Les Compagnons",
+ "title": "Le Paradis, avec une épreuve",
+ "sources": [
+  "Le jardin, Abou Musa à la porte, Abou Bakr puis 'Umar reçoivent l'annonce du Paradis, puis « ائْذَنْ لَهُ وَبَشِّرْهُ بِالْجَنَّةِ عَلَى بَلْوَى سَتُصِيبُهُ » : al-Bukhari n° 3695 (Abou Musa al-Ash'ari), sahih (lu sur sunnah.com/bukhari:3695 et en.tohed.com/hadith/bukhari/3695 pour l'arabe)",
+  "Réponse de 'Uthman « فَحَمِدَ اللَّهَ ثُمَّ قَالَ: اللَّهُ الْمُسْتَعَانُ » : al-Bukhari n° 3693 (même récit), sahih (lu sur en.tohed.com/hadith/bukhari/3693) ; aussi Muslim n° 2403 (cité par islamqa 239015)",
+  "Uhud tremble sous le Prophète ﷺ, Abou Bakr, 'Umar et 'Uthman : « اثْبُتْ أُحُدُ فَإِنَّمَا عَلَيْكَ نَبِيٌّ وَصِدِّيقٌ وَشَهِيدَانِ » : al-Bukhari n° 3675 (Anas), sahih (lu sur hadithprophet.com/hadith-34352.html et surahquran.com/Hadith-50286.html)",
+  "« إِنَّ رَسُولَ اللَّهِ ﷺ قَدْ عَهِدَ إِلَيَّ عَهْدًا فَأَنَا صَابِرٌ عَلَيْهِ » (paroles de 'Uthman le jour du siège, d'après Abou Sahla) : at-Tirmidhi n° 3711 : « hasan sahih » selon at-Tirmidhi ; sahih selon al-Albani et Ahmad Shakir (lu sur islamtics.com/hadith/tirmidhi/3711)",
+  "Siège par des rebelles et martyre en l'an 35 H, chez lui, à Médine : fait historique consensuel (islamqa 239015 : vendredi 12 dhu al-hijja 35 H, après environ 40 jours de siège ; d'autres sources disent le 18). Aucun Compagnon n'a pris part au meurtre (conclusion d'islamqa 239015, d'après Ibn Kathir, an-Nawawi, Ibn Taymiyya)",
+  "Le Mushaf sur ses genoux (« وَهُوَ فِي حِجْرِهِ ») et la première goutte de sang sur 2:137 : récit de 'Amra bint Arta'a, Ahmad, Fada'il as-Sahaba 1/501, isnad sahih selon islamqa 239015 (jugement lu sur islamqa, ouvrage non consulté directement). Seul le Mushaf sur ses genoux est dit ; le verset n'est pas cité"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'UTHMAN · ÉPISODE 6/6",
+   "arabic": "بَشِّرْهُ بِالْجَنَّةِ",
+   "title": "Le Paradis, avec une épreuve",
+   "subtitle": "Une promesse, et une patience",
+   "narration": "On lui annonce le Paradis, et une épreuve. Comment 'Uthman, qu'Allah l'agrée, l'a-t-il reçue ?",
+   "tts": "On lui annonce le Paradis, et une épreuve. Comment 'Uthman, qu'Allah l'agrée, l'a-t-il reçue ?"
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Un jardin de Médine : Abou Musa garde la porte (al-Bukhari 3695)",
+   "arabic": "",
+   "narration": "Dans un jardin, Abou Musa, qu'Allah l'agrée, garde la porte. Abou Bakr puis 'Umar, qu'Allah les agrée, reçoivent l'annonce du Paradis.",
+   "tts": "Dans un jardin, Abou Musa, qu'Allah l'agrée, garde la porte. Abou Bakr puis 'Umar, qu'Allah les agrée, reçoivent l'annonce du Paradis."
+  },
+  {
+   "type": "quote",
+   "intro": "Puis 'Uthman arrive. Le Prophète ﷺ dit :",
+   "arabic": "ائْذَنْ لَهُ وَبَشِّرْهُ بِالْجَنَّةِ عَلَى بَلْوَى سَتُصِيبُهُ",
+   "translation": "« Laisse-le entrer, et annonce-lui le Paradis, avec une épreuve qui l'atteindra. »",
+   "source": "Rapporté par al-Bukhari (n° 3695), d'après Abou Musa al-Ash'ari",
+   "narration": "Arrive 'Uthman. Le Prophète, paix et salut sur lui, dit : « Laisse-le entrer, et annonce-lui le Paradis, avec une épreuve qui l'atteindra. » Rapporté par al-Bukhari.",
+   "tts": "Arrive 'Uthman. Le Prophète, paix et salut sur lui, dit : « Laisse-le entrer, et annonce-lui le Paradis, avec une épreuve qui l'atteindra. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "Il loue Allah et dit : « Allah est Celui dont on implore l'aide » (al-Bukhari 3693)",
+   "arabic": "اللَّهُ الْمُسْتَعَانُ",
+   "narration": "'Uthman loue Allah, puis dit : « Allah est Celui dont on implore l'aide. »",
+   "tts": "'Uthman loue Allah, puis dit : « Allah est Celui dont on implore l'aide. »"
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "Uhud tremble : « un prophète, un véridique et deux martyrs » (al-Bukhari 3675)",
+   "arabic": "نَبِيٌّ وَصِدِّيقٌ وَشَهِيدَانِ",
+   "narration": "Sur le mont Uhud qui tremble, le Prophète, paix et salut sur lui, dit : « Il n'y a sur toi qu'un prophète, un véridique et deux martyrs. » Rapporté par al-Bukhari.",
+   "tts": "Sur le mont Uhud qui tremble, le Prophète, paix et salut sur lui, dit : « Il n'y a sur toi qu'un prophète, un véridique et deux martyrs. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "Assiégé, il reste fidèle à l'engagement pris avec le Messager ﷺ (at-Tirmidhi 3711)",
+   "arabic": "فَأَنَا صَابِرٌ عَلَيْهِ",
+   "narration": "En l'an trente-cinq, assiégé par des rebelles, il dit : « Le Messager d'Allah, paix et salut sur lui, m'a confié un engagement, et je m'y tiens avec patience. » Rapporté par at-Tirmidhi.",
+   "tts": "En l'an trente-cinq, assiégé par des rebelles, il dit : « Le Messager d'Allah, paix et salut sur lui, m'a confié un engagement, et je m'y tiens avec patience. » Rapporté par at-Tirmidhi."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "Il est tué chez lui, le Mushaf sur les genoux (Ahmad, Fada'il as-Sahaba)",
+   "arabic": "",
+   "narration": "Il est tué chez lui, le Mushaf sur les genoux, selon un récit authentique : l'épreuve annoncée.",
+   "tts": "Il est tué chez lui, le Mushaf sur les genoux, selon un récit authentique : l'épreuve annoncée."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "Dans l'épreuve : « Allah est Celui dont on implore l'aide »",
+   "arabic": "",
+   "narration": "Dans tes épreuves, dis comme lui : Allah est Celui dont on implore l'aide.",
+   "tts": "Dans tes épreuves, dis comme lui : Allah est Celui dont on implore l'aide."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "'Ali ibn Abi Talib",
+   "next_arabic": "عَلِيُّ بْنُ أَبِي طَالِبٍ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : 'Ali ibn Abi Talib, qu'Allah l'agrée. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : 'Ali ibn Abi Talib, qu'Allah l'agrée. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

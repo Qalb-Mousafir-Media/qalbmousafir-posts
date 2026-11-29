@@ -1,0 +1,95 @@
+{
+ "episode": 5,
+ "slug": "comp_uthman5",
+ "series": "Les Compagnons",
+ "title": "Le calife et le Mushaf",
+ "sources": [
+  "Choura des six désignés par 'Umar ; 'Abd ar-Rahman ibn 'Awf consulte les gens plusieurs nuits ; « إِنِّي قَدْ نَظَرْتُ فِي أَمْرِ النَّاسِ فَلَمْ أَرَهُمْ يَعْدِلُونَ بِعُثْمَانَ » ; « فَبَايَعَهُ عَبْدُ الرَّحْمَنِ وَبَايَعَهُ النَّاسُ » : al-Bukhari n° 7207 (al-Miswar ibn Makhrama), sahih (lu sur en.tohed.com/hadith/bukhari/7207). Mort de 'Umar et califat de 'Uthman (fin 23 H / début 24 H, environ 12 ans) : faits historiques consensuels",
+  "Expédition d'Arménie et d'Azerbaïdjan (« فِي فَتْحِ إِرْمِينِيَةَ وَأَذْرَبِيجَانَ »), Hudhayfa effrayé par leurs divergences de récitation (« فَأَفْزَعَ حُذَيْفَةَ اخْتِلَافُهُمْ فِي الْقِرَاءَةِ »), « يَا أَمِيرَ الْمُؤْمِنِينَ أَدْرِكْ هَذِهِ الْأُمَّةَ », les feuillets (الصُّحُف) demandés à Hafsa et rendus ensuite, copie par Zayd ibn Thabit, 'Abdallah ibn az-Zubayr, Sa'id ibn al-'As et 'Abd ar-Rahman ibn al-Harith ibn Hisham, envoi « إِلَى كُلِّ أُفُقٍ بِمُصْحَفٍ » : al-Bukhari n° 4987 (Anas ibn Malik), sahih (lu sur en.tohed.com/hadith/bukhari/4987 et hadithunlocked.com/bukhari:4987 ; sunnah.com/bukhari:4987 en erreur)",
+  "Le détail de l'ordre de brûler les autres copies (même hadith) n'est pas raconté, faute de place et pour éviter une lecture hors contexte"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'UTHMAN · ÉPISODE 5/6",
+   "arabic": "المُصْحَفُ",
+   "title": "Le calife et le Mushaf",
+   "subtitle": "Une seule copie pour toute la communauté",
+   "narration": "Le Mushaf que tu ouvres aujourd'hui remonte à une décision de 'Uthman, qu'Allah l'agrée. Voici son histoire.",
+   "tts": "Le Mushaf que tu ouvres aujourd'hui remonte à une décision de 'Uthman, qu'Allah l'agrée. Voici son histoire."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "Avant de mourir, 'Umar confie le choix du calife à six Compagnons (al-Bukhari 7207)",
+   "arabic": "الشُّورَى",
+   "narration": "En l'an vingt-trois de l'Hégire, 'Umar, qu'Allah l'agrée, est mortellement blessé. Il confie le choix du calife à six Compagnons.",
+   "tts": "En l'an vingt-trois de l'Hégire, 'Umar, qu'Allah l'agrée, est mortellement blessé. Il confie le choix du calife à six Compagnons."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "'Abd ar-Rahman ibn 'Awf consulte les gens pendant plusieurs nuits (al-Bukhari 7207)",
+   "arabic": "",
+   "narration": "L'un d'eux, 'Abd ar-Rahman ibn 'Awf, qu'Allah l'agrée, consulte les gens pendant plusieurs nuits.",
+   "tts": "L'un d'eux, 'Abd ar-Rahman ibn 'Awf, qu'Allah l'agrée, consulte les gens pendant plusieurs nuits."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "« Je ne les ai vus mettre personne au même rang que 'Uthman » (al-Bukhari 7207)",
+   "arabic": "فَلَمْ أَرَهُمْ يَعْدِلُونَ بِعُثْمَانَ",
+   "narration": "Il conclut : « Je ne les ai vus mettre personne au même rang que 'Uthman. » Et les musulmans lui prêtent allégeance. Rapporté par al-Bukhari.",
+   "tts": "Il conclut : « Je ne les ai vus mettre personne au même rang que 'Uthman. » Et les musulmans lui prêtent allégeance. Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "Sous son califat, l'islam atteint l'Arménie et l'Azerbaïdjan (al-Bukhari 4987)",
+   "arabic": "إِرْمِينِيَةُ وَأَذْرَبِيجَانُ",
+   "narration": "Sous son califat, l'islam s'étend loin, jusqu'en Arménie et en Azerbaïdjan.",
+   "tts": "Sous son califat, l'islam s'étend loin, jusqu'en Arménie et en Azerbaïdjan."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "Hudhayfa : « Viens au secours de cette communauté ! » (al-Bukhari 4987)",
+   "arabic": "أَدْرِكْ هَذِهِ الأُمَّةَ",
+   "narration": "Là-bas, Hudhayfa, qu'Allah l'agrée, s'inquiète : les musulmans divergent dans la récitation. Il dit à 'Uthman : « Viens au secours de cette communauté ! »",
+   "tts": "Là-bas, Hudhayfa, qu'Allah l'agrée, s'inquiète : les musulmans divergent dans la récitation. Il dit à 'Uthman : « Viens au secours de cette communauté ! »"
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "Les feuillets de Hafsa, recopiés par Zayd ibn Thabit et trois autres (al-Bukhari 4987)",
+   "arabic": "الصُّحُفُ",
+   "narration": "'Uthman demande à Hafsa, qu'Allah l'agrée, les feuillets du Coran qu'elle garde. Zayd ibn Thabit et trois autres Compagnons, qu'Allah les agrée, les recopient.",
+   "tts": "'Uthman demande à Hafsa, qu'Allah l'agrée, les feuillets du Coran qu'elle garde. Zayd ibn Thabit et trois autres Compagnons, qu'Allah les agrée, les recopient."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "Une copie est envoyée dans chaque région (al-Bukhari 4987)",
+   "arabic": "وَأَرْسَلَ إِلَى كُلِّ أُفُقٍ بِمُصْحَفٍ",
+   "narration": "Puis il envoie une copie dans chaque région. Rapporté par al-Bukhari.",
+   "tts": "Puis il envoie une copie dans chaque région. Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Quand tu ouvres ton Mushaf, invoque pour ceux qui l'ont transmis",
+   "arabic": "",
+   "narration": "C'est Allah qui préserve Son Livre. Chaque fois que tu ouvres ton Mushaf, fais une invocation pour ceux qui l'ont transmis jusqu'à toi.",
+   "tts": "C'est Allah qui préserve Son Livre. Chaque fois que tu ouvres ton Mushaf, fais une invocation pour ceux qui l'ont transmis jusqu'à toi."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Le Paradis, avec une épreuve",
+   "next_arabic": "عَلَى بَلْوَى تُصِيبُهُ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : le Paradis annoncé à 'Uthman, avec une épreuve. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : le Paradis annoncé à 'Uthman, avec une épreuve. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

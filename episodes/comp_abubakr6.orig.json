@@ -1,0 +1,89 @@
+{
+ "episode": 6,
+ "slug": "comp_abubakr6",
+ "series": "Les Compagnons",
+ "title": "Il a tout donné : Abou Bakr, jusqu'au bout",
+ "sources": [
+  "« الْيَوْمَ أَسْبِقُ أَبَا بَكْرٍ » ; « فَجِئْتُ بِنِصْفِ مَالِي » ; « مَا أَبْقَيْتَ لِأَهْلِكَ » ; « أَبْقَيْتُ لَهُمُ اللَّهَ وَرَسُولَهُ » ; « لاَ أَسْبِقُهُ إِلَى شَيْءٍ أَبَدًا » ('Umar) : at-Tirmidhi n° 3675 : « حَسَنٌ صَحِيحٌ » selon at-Tirmidhi ; hasan selon al-Albani et Zubayr 'Ali Za'i ; sahih selon Ibn al-Mulaqqin et al-Hakim ; Ibn Hazm l'a critiqué (Hisham ibn Sa'd) — lu sur hadithunlocked.com (sunnah.com en erreur). Aussi Abu Dawud n° 1678",
+  "Califat d'un peu plus de deux ans (11-13 H), désignation de 'Umar, mort en 13 H (Joumada al-Akhira, 634) : faits historiques consensuels (« ووصى أبو بكر بالخلافة لعمر بن الخطاب », aljazeera.net ; « توفى أبو بكر ... جمادى الآخرة في السنة الثالثة عشرة من الهجرة », fiqh.islamonline.net)",
+  "Mort à 63 ans comme le Prophète ﷺ (et 'Umar) (Anas) : Muslim n° 2348 (livre 43, n° 149), sahih — lu sur sunnah.com (traduction ; arabe non affiché par la page)",
+  "Enterré auprès du Prophète ﷺ : consensuel ; 'Umar demande « أَنْ أُدْفَنَ مَعَ صَاحِبَيَّ » : al-Bukhari n° 1392 (livre 23, n° 146), sahih — lu sur sunnah.com"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "ABOU BAKR · ÉPISODE 6/6",
+   "arabic": "أَبُو بَكْرٍ الصِّدِّيقُ رَضِيَ اللهُ عَنْهُ",
+   "title": "Il a tout donné",
+   "subtitle": "Abou Bakr, jusqu'au bout",
+   "narration": "'Umar, qu'Allah l'agrée, a voulu le dépasser. Il n'y est jamais arrivé : Abou Bakr, qu'Allah l'agrée, avait tout donné.",
+   "tts": "'Umar, qu'Allah l'agrée, a voulu le dépasser. Il n'y est jamais arrivé : Abou Bakr, qu'Allah l'agrée, avait tout donné."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "'Umar : « Aujourd'hui, je dépasse Abou Bakr » (at-Tirmidhi 3675)",
+   "arabic": "الْيَوْمَ أَسْبِقُ أَبَا بَكْرٍ",
+   "narration": "Le Prophète, paix et salut sur lui, demande de donner en aumône. 'Umar se dit : « Aujourd'hui, je dépasse Abou Bakr. »",
+   "tts": "Le Prophète, paix et salut sur lui, demande de donner en aumône. 'Umar se dit : « Aujourd'hui, je dépasse Abou Bakr. »"
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "'Umar apporte la moitié de ses biens. Abou Bakr apporte tout",
+   "arabic": "فَجِئْتُ بِنِصْفِ مَالِي",
+   "narration": "Il apporte la moitié de ses biens. Puis Abou Bakr arrive, avec tout ce qu'il possède.",
+   "tts": "Il apporte la moitié de ses biens. Puis Abou Bakr arrive, avec tout ce qu'il possède."
+  },
+  {
+   "type": "quote",
+   "intro": "Le Prophète ﷺ lui demande ce qu'il a laissé aux siens. Il répond :",
+   "arabic": "أَبْقَيْتُ لَهُمُ اللَّهَ وَرَسُولَهُ",
+   "translation": "« Je leur ai laissé Allah et Son Messager. »",
+   "source": "Rapporté par at-Tirmidhi (n° 3675) : « hasan sahih » ; hasan selon al-Albani",
+   "narration": "Le Prophète, paix et salut sur lui, lui demande : « Qu'as-tu laissé à ta famille ? » Il répond : « Je leur ai laissé Allah et Son Messager, paix et salut sur lui. » Rapporté par at-Tirmidhi.",
+   "tts": "Le Prophète, paix et salut sur lui, lui demande : « Qu'as-tu laissé à ta famille ? » Il répond : « Je leur ai laissé Allah et Son Messager, paix et salut sur lui. » Rapporté par at-Tirmidhi."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "'Umar : « Je ne le dépasserai jamais en rien »",
+   "arabic": "لَا أَسْبِقُهُ إِلَى شَيْءٍ أَبَدًا",
+   "narration": "'Umar conclut : « Je ne le dépasserai jamais en rien. »",
+   "tts": "'Umar conclut : « Je ne le dépasserai jamais en rien. »"
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "13 H (634) : après un peu plus de deux ans de califat, il désigne 'Umar",
+   "arabic": "",
+   "narration": "En l'an treize de l'Hégire, après un peu plus de deux ans de califat, il tombe malade et désigne 'Umar pour lui succéder.",
+   "tts": "En l'an treize de l'Hégire, après un peu plus de deux ans de califat, il tombe malade et désigne 'Umar pour lui succéder."
+  },
+  {
+   "type": "story",
+   "decor": "kaaba_loin",
+   "caption": "Mort à 63 ans, comme le Prophète ﷺ (Muslim 2348), enterré à ses côtés",
+   "arabic": "",
+   "narration": "Il meurt à soixante-trois ans, comme le Prophète, paix et salut sur lui. Rapporté par Muslim. Il repose à ses côtés, à Médine.",
+   "tts": "Il meurt à soixante-trois ans, comme le Prophète, paix et salut sur lui. Rapporté par Muslim. Il repose à ses côtés, à Médine."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Il a tout donné. Et toi, que vas-tu donner pour Allah ?",
+   "arabic": "",
+   "narration": "Il a tout donné, jusqu'au bout. Et toi, que donneras-tu pour Allah ?",
+   "tts": "Il a tout donné, jusqu'au bout. Et toi, que donneras-tu pour Allah ?"
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "'Umar ibn al-Khattab : avant l'islam",
+   "next_arabic": "عُمَرُ بْنُ الخَطَّابِ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Fin de l'histoire d'Abou Bakr. Demain : 'Umar ibn al-Khattab, avant l'islam. Abonne-toi pour ne pas le rater !",
+   "tts": "Fin de l'histoire d'Abou Bakr. Demain : 'Umar ibn al-Khattab, avant l'islam. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

@@ -9,7 +9,7 @@
   "Uhud tremble sous le Prophète ﷺ, Abou Bakr, 'Umar et 'Uthman : « اثْبُتْ أُحُدُ فَإِنَّمَا عَلَيْكَ نَبِيٌّ وَصِدِّيقٌ وَشَهِيدَانِ » : al-Bukhari n° 3675 (Anas), sahih (lu sur hadithprophet.com/hadith-34352.html et surahquran.com/Hadith-50286.html)",
   "« إِنَّ رَسُولَ اللَّهِ ﷺ قَدْ عَهِدَ إِلَيَّ عَهْدًا فَأَنَا صَابِرٌ عَلَيْهِ » (paroles de 'Uthman le jour du siège, d'après Abou Sahla) : at-Tirmidhi n° 3711 : « hasan sahih » selon at-Tirmidhi ; sahih selon al-Albani et Ahmad Shakir (lu sur islamtics.com/hadith/tirmidhi/3711)",
   "Siège par des rebelles et martyre en l'an 35 H, chez lui, à Médine : fait historique consensuel (islamqa 239015 : vendredi 12 dhu al-hijja 35 H, après environ 40 jours de siège ; d'autres sources disent le 18). Aucun Compagnon n'a pris part au meurtre (conclusion d'islamqa 239015, d'après Ibn Kathir, an-Nawawi, Ibn Taymiyya)",
-  "Le Mushaf sur ses genoux (« وَهُوَ فِي حِجْرِهِ ») et la première goutte de sang sur 2:137 : récit de 'Amra bint Arta'a, Ahmad, Fada'il as-Sahaba 1/501, isnad sahih selon islamqa 239015 (jugement lu sur islamqa, ouvrage non consulté directement). Seul le Mushaf sur ses genoux est dit ; le verset n'est pas cité"
+  "Non utilisé (relecture) : le Mushaf sur ses genoux (« وَهُوَ فِي حِجْرِهِ ») et la goutte de sang sur 2:137, récit de 'Amra bint Arta'a, Ahmad, Fada'il as-Sahaba 1/501 : islamqa 239015 écrit « بإسناد صحيح » sans nommer le savant qui l'a jugé ; ouvrage et jugement non vérifiés ailleurs (dorar.net en erreur). Le script dit seulement qu'il est tué chez lui, martyr (cf. al-Bukhari 3675 « شَهِيدَانِ »)"
  ],
  "scenes": [
   {
@@ -49,10 +49,10 @@
   {
    "type": "story",
    "decor": "desert_nuit",
-   "caption": "Uhud tremble : « un prophète, un véridique et deux martyrs » (al-Bukhari 3675)",
+   "caption": "Le mont Uhud tremble : « un prophète, un véridique et deux martyrs » (al-Bukhari 3675)",
    "arabic": "نَبِيٌّ وَصِدِّيقٌ وَشَهِيدَانِ",
-   "narration": "Sur le mont Uhud qui tremble, le Prophète, paix et salut sur lui, dit : « Il n'y a sur toi qu'un prophète, un véridique et deux martyrs. » Rapporté par al-Bukhari.",
-   "tts": "Sur le mont Uhud qui tremble, le Prophète, paix et salut sur lui, dit : « Il n'y a sur toi qu'un prophète, un véridique et deux martyrs. » Rapporté par al-Bukhari."
+   "narration": "Uhud tremble sous le Prophète, paix et salut sur lui, Abou Bakr, 'Umar et 'Uthman. Il dit : « Il n'y a sur toi qu'un prophète, un véridique et deux martyrs. » Rapporté par al-Bukhari.",
+   "tts": "Uhud tremble sous le Prophète, paix et salut sur lui, Abou Bakr, 'Umar et 'Uthman. Il dit : « Il n'y a sur toi qu'un prophète, un véridique et deux martyrs. » Rapporté par al-Bukhari."
   },
   {
    "type": "story",
@@ -65,10 +65,10 @@
   {
    "type": "story",
    "decor": "parchemin",
-   "caption": "Il est tué chez lui, le Mushaf sur les genoux (Ahmad, Fada'il as-Sahaba)",
+   "caption": "Il est tué chez lui, à Médine, et meurt martyr : l'épreuve annoncée",
    "arabic": "",
-   "narration": "Il est tué chez lui, le Mushaf sur les genoux, selon un récit authentique : l'épreuve annoncée.",
-   "tts": "Il est tué chez lui, le Mushaf sur les genoux, selon un récit authentique : l'épreuve annoncée."
+   "narration": "Il est tué chez lui, martyr : l'épreuve annoncée.",
+   "tts": "Il est tué chez lui, martyr : l'épreuve annoncée."
   },
   {
    "type": "story",
@@ -81,11 +81,11 @@
   {
    "type": "outro",
    "next_label": "Prochain épisode",
-   "next_title": "'Ali ibn Abi Talib",
+   "next_title": "'Ali : le premier enfant à croire",
    "next_arabic": "عَلِيُّ بْنُ أَبِي طَالِبٍ",
    "cta": "Abonne-toi pour ne pas le rater",
-   "narration": "Prochain épisode : 'Ali ibn Abi Talib, qu'Allah l'agrée. Abonne-toi pour ne pas le rater !",
-   "tts": "Prochain épisode : 'Ali ibn Abi Talib, qu'Allah l'agrée. Abonne-toi pour ne pas le rater !"
+   "narration": "Prochain épisode : 'Ali ibn Abi Talib, qu'Allah l'agrée, le premier enfant à croire. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : 'Ali ibn Abi Talib, qu'Allah l'agrée, le premier enfant à croire. Abonne-toi pour ne pas le rater !"
   }
  ]
 }

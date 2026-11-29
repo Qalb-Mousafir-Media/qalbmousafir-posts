@@ -6,9 +6,9 @@
  "sources": [
   "Allégeance à 'Ali à Médine, dans la mosquée du Prophète ﷺ, en dhu al-hijja 35 H, après le meurtre de 'Uthman : fait consensuel (aljazeera.net, encyclopédie, lu)",
   "Position sunnite : les Compagnons ont fait un ijtihad, on les respecte tous et on se tait sur leurs différends : principe classique d'Ahl as-Sunna (non cité mot à mot à l'écran)",
-  "« إِنَّ ابْنِي هَذَا سَيِّدٌ، وَلَعَلَّ اللَّهَ أَنْ يُصْلِحَ بِهِ بَيْنَ فِئَتَيْنِ عَظِيمَتَيْنِ مِنَ الْمُسْلِمِينَ » (Abu Bakra) : al-Bukhari n° 2704 (lu sur sunnah.com) — accompli par la paix d'al-Hasan",
+  "« إِنَّ ابْنِي هَذَا سَيِّدٌ، وَلَعَلَّ اللَّهَ أَنْ يُصْلِحَ بِهِ بَيْنَ فِئَتَيْنِ عَظِيمَتَيْنِ مِنَ الْمُسْلِمِينَ » (Abu Bakra) : al-Bukhari n° 2704 (lu sur sunnah.com) — accompli par la paix d'al-Hasan ; texte relu par le relecteur sur sunnah.com/bukhari:2704 ; l'arabe affiché reprend la forme exacte « لَعَلَّ اللَّهَ أَنْ يُصْلِحَ بِهِ »",
   "Martyre : Ramadan 40 H, à Kufa, frappé à l'aube en sortant réveiller les gens pour la prière du Fajr, par 'Abd ar-Rahman ibn Muljam (khariji) : fait consensuel (aljazeera.net, lu). Le nom et le groupe du meurtrier ne sont pas dits à l'oral",
-  "Hira : « كَانَ عَلَى حِرَاءٍ هُوَ وَأَبُو بَكْرٍ، وَعُمَرُ، وَعُثْمَانُ، وَعَلِيٌّ، وَطَلْحَةُ، وَالزُّبَيْرُ… اهْدَأْ فَمَا عَلَيْكَ إِلَّا نَبِيٌّ، أَوْ صِدِّيقٌ، أَوْ شَهِيدٌ » (Abu Hurayra) : Muslim n° 2417 — sahih (lu : surahquran.com 15988 ; hadeethenc 65699)"
+  "Hira : « كَانَ عَلَى حِرَاءٍ هُوَ وَأَبُو بَكْرٍ، وَعُمَرُ، وَعُثْمَانُ، وَعَلِيٌّ، وَطَلْحَةُ، وَالزُّبَيْرُ… اهْدَأْ فَمَا عَلَيْكَ إِلَّا نَبِيٌّ، أَوْ صِدِّيقٌ، أَوْ شَهِيدٌ » (Abu Hurayra) : Muslim n° 2417 — sahih (lu : surahquran.com 15988 ; hadeethenc 65699) ; hadeethenc 65699 relu par le relecteur (Abou Bakr, 'Umar, 'Uthman, 'Ali, Talha, az-Zubayr et Sa'd ibn Abi Waqqas selon les versions ; sahih, Muslim)"
  ],
  "scenes": [
   {
@@ -33,8 +33,8 @@
    "decor": "desert_nuit",
    "caption": "Une période d'épreuves et de divergences entre musulmans",
    "arabic": "الفِتْنَةُ",
-   "narration": "Puis viennent des années d'épreuves et de divergences.",
-   "tts": "Puis viennent des années d'épreuves et de divergences."
+   "narration": "Viennent des années d'épreuves et de divergences.",
+   "tts": "Viennent des années d'épreuves et de divergences."
   },
   {
    "type": "story",
@@ -48,9 +48,9 @@
    "type": "story",
    "decor": "palmeraie",
    "caption": "Par al-Hasan, deux grands groupes de musulmans réconciliés (al-Bukhari 2704)",
-   "arabic": "يُصْلِحُ بِهِ بَيْنَ فِئَتَيْنِ عَظِيمَتَيْنِ مِنَ الْمُسْلِمِينَ",
-   "narration": "Le Prophète, paix et salut sur lui, avait dit d'al-Hasan, qu'Allah l'agrée : peut-être Allah réconciliera par lui deux grands groupes de musulmans. Rapporté par al-Bukhari.",
-   "tts": "Le Prophète, paix et salut sur lui, avait dit d'al-Hasan, qu'Allah l'agrée : peut-être Allah réconciliera par lui deux grands groupes de musulmans. Rapporté par al-Bukhari."
+   "arabic": "لَعَلَّ اللَّهَ أَنْ يُصْلِحَ بِهِ بَيْنَ فِئَتَيْنِ عَظِيمَتَيْنِ مِنَ الْمُسْلِمِينَ",
+   "narration": "Le Prophète, paix et salut sur lui, avait dit d'al-Hasan, qu'Allah l'agrée : peut-être Allah réconciliera par lui deux grands groupes de musulmans. Rapporté par al-Bukhari. Ce sera fait.",
+   "tts": "Le Prophète, paix et salut sur lui, avait dit d'al-Hasan, qu'Allah l'agrée : peut-être Allah réconciliera par lui deux grands groupes de musulmans. Rapporté par al-Bukhari. Ce sera fait."
   },
   {
    "type": "story",
@@ -73,10 +73,10 @@
   {
    "type": "story",
    "decor": "desert_aube",
-   "caption": "Abou Bakr, 'Umar, 'Uthman, 'Ali : aime-les tous",
+   "caption": "Abou Bakr, 'Umar, 'Uthman, 'Ali et tous les Compagnons : aime-les",
    "arabic": "",
-   "narration": "Quatre califes : aime-les tous. C'est par eux que l'islam est arrivé jusqu'à toi.",
-   "tts": "Quatre califes : aime-les tous. C'est par eux que l'islam est arrivé jusqu'à toi."
+   "narration": "Aime-les tous, et tous les Compagnons : l'islam t'est parvenu par eux.",
+   "tts": "Aime-les tous, et tous les Compagnons : l'islam t'est parvenu par eux."
   },
   {
    "type": "outro",

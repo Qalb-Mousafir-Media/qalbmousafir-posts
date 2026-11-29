@@ -8,7 +8,7 @@
   "'Ali pris chez le Prophète ﷺ lors d'une disette : Ibn Ishaq, d'après 'Abdallah ibn Abi Najih, d'après Mujahid (rapport mursal d'un Successeur) — Sira d'Ibn Hisham (lu sur OpenITI) et Tarikh at-Tabari 2/313 (lu sur shamela.ws). Présenté comme rapport des historiens, pas comme hadith",
   "Âge : « وَهُوَ يَوْمَئِذٍ ابْنُ عَشْرِ سِنِينَ » (Ibn Ishaq, Sira d'Ibn Hisham, lu) ; neuf ans selon al-Kalbi (at-Tabari) : d'où « environ dix ans »",
   "Zayd ibn Arqam : « أَوَّلُ مَنْ أَسْلَمَ عَلِيٌّ » : at-Tirmidhi n° 3735 (« hasan sahih » selon at-Tirmidhi ; isnad sahih selon al-Albani) ; dans le même hadith, Ibrahim an-Nakha'i répond : « le premier à avoir embrassé l'islam est Abou Bakr as-Siddiq » (lu sur en.tohed.com)",
-  "Conciliation : premier homme libre Abou Bakr, premier enfant 'Ali, première femme Khadija, premier affranchi Zayd : Ibn as-Salah ; conciliation semblable chez at-Tabari (lu : dar-alifta.org, article 4421)"
+  "Conciliation : premier homme libre Abou Bakr, premier enfant 'Ali, première femme Khadija, premier affranchi Zayd : Ibn as-Salah ; conciliation semblable chez at-Tabari (lu : dar-alifta.org, article 4421) ; dans le hadith d'at-Tirmidhi 3735, c'est Ibrahim an-Nakha'i (un Successeur) qui répond « Abou Bakr » (relu sur en.tohed.com par le relecteur)"
  ],
  "scenes": [
   {
@@ -25,8 +25,8 @@
    "decor": "desert_nuit",
    "caption": "'Ali, fils d'Abou Talib : l'oncle qui a élevé et protégé le Prophète ﷺ",
    "arabic": "ابْنُ عَمِّ رَسُولِ اللهِ",
-   "narration": "'Ali est le cousin du Prophète, paix et salut sur lui. Son père, Abou Talib, l'avait élevé orphelin, puis protégé.",
-   "tts": "'Ali est le cousin du Prophète, paix et salut sur lui. Son père, Abou Talib, l'avait élevé orphelin, puis protégé."
+   "narration": "'Ali est le cousin du Prophète, paix et salut sur lui. Son père, Abou Talib, avait élevé puis protégé son neveu orphelin.",
+   "tts": "'Ali est le cousin du Prophète, paix et salut sur lui. Son père, Abou Talib, avait élevé puis protégé son neveu orphelin."
   },
   {
    "type": "story",
@@ -41,13 +41,13 @@
    "decor": "lanterne",
    "caption": "'Ali grandit dans la maison du Prophète ﷺ et de Khadija",
    "arabic": "فِي حِجْرِ رَسُولِ اللهِ",
-   "narration": "'Ali grandit donc dans sa maison, auprès de Khadija, qu'Allah l'agrée.",
-   "tts": "'Ali grandit donc dans sa maison, auprès de Khadija, qu'Allah l'agrée."
+   "narration": "'Ali grandit dans sa maison, auprès de Khadija, qu'Allah l'agrée.",
+   "tts": "'Ali grandit dans sa maison, auprès de Khadija, qu'Allah l'agrée."
   },
   {
    "type": "story",
    "decor": "kaaba_loin",
-   "caption": "Vient la révélation : 'Ali, environ dix ans, croit aussitôt (Ibn Ishaq)",
+   "caption": "Vient la révélation : 'Ali, encore enfant, croit et prie avec le Prophète ﷺ (Ibn Ishaq)",
    "arabic": "آمَنَ وَصَدَّقَ",
    "narration": "Puis vient la révélation. 'Ali, encore enfant, croit et prie avec lui.",
    "tts": "Puis vient la révélation. 'Ali, encore enfant, croit et prie avec lui."
@@ -64,7 +64,7 @@
   {
    "type": "story",
    "decor": "parchemin",
-   "caption": "Premier homme : Abou Bakr. Premier enfant : 'Ali. Première femme : Khadija.",
+   "caption": "Premier homme libre : Abou Bakr. Premier enfant : 'Ali. Première femme : Khadija.",
    "arabic": "",
    "narration": "D'autres disaient : c'est Abou Bakr, qu'Allah l'agrée. Les savants concilient : le premier homme, Abou Bakr ; le premier enfant, 'Ali ; la première femme, Khadija.",
    "tts": "D'autres disaient : c'est Abou Bakr, qu'Allah l'agrée. Les savants concilient : le premier homme, Abou Bakr ; le premier enfant, 'Ali ; la première femme, Khadija."

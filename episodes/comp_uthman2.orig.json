@@ -1,0 +1,97 @@
+{
+ "episode": 2,
+ "slug": "comp_uthman2",
+ "series": "Les Compagnons",
+ "title": "Dhu an-Nurayn : l'homme aux deux lumières",
+ "sources": [
+  "Mariage avec Ruqayya puis, après sa mort, avec Umm Kulthum (en l'an 3 ; elle meurt en l'an 9), d'où le surnom Dhu an-Nurayn : faits historiques consensuels (lu sur islamonline.net, notice « عثمان بن عفان ذو النورين »)",
+  "Émigration en Abyssinie puis à Médine : al-Bukhari n° 3927 (« ثُمَّ هَاجَرْتُ هِجْرَتَيْنِ ») ; le départ en Abyssinie avec Ruqayya : fait historique consensuel (sira)",
+  "Badr : « كَانَتْ تَحْتَهُ بِنْتُ رَسُولِ اللَّهِ ﷺ وَكَانَتْ مَرِيضَةً… إِنَّ لَكَ أَجْرَ رَجُلٍ مِمَّنْ شَهِدَ بَدْرًا وَسَهْمَهُ » : al-Bukhari n° 3698 (Ibn 'Umar répondant à un homme d'Égypte), sahih (lu sur sunnah.com/bukhari:3698). Le hadith ne nomme pas la fille ; c'est Ruqayya selon les historiens (consensus). Sa mort au moment de Badr : fait historique",
+  "« نِلْتُ صِهْرَ رَسُولِ اللَّهِ ﷺ » (paroles de 'Uthman) : al-Bukhari n° 3927, sahih (lu sur hadithprophet.com/hadith-34587.html)"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'UTHMAN · ÉPISODE 2/6",
+   "arabic": "ذُو النُّورَيْنِ",
+   "title": "Dhu an-Nurayn",
+   "subtitle": "L'homme aux deux lumières",
+   "narration": "Un homme a épousé, l'une après l'autre, deux filles du Prophète, paix et salut sur lui. Cet homme, c'est 'Uthman, qu'Allah l'agrée.",
+   "tts": "Un homme a épousé, l'une après l'autre, deux filles du Prophète, paix et salut sur lui. Cet homme, c'est 'Uthman, qu'Allah l'agrée."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "À La Mecque, 'Uthman épouse Ruqayya, fille du Prophète ﷺ",
+   "arabic": "رُقَيَّةُ",
+   "narration": "À La Mecque, il épouse Ruqayya, qu'Allah l'agrée, la fille du Prophète, paix et salut sur lui.",
+   "tts": "À La Mecque, il épouse Ruqayya, qu'Allah l'agrée, la fille du Prophète, paix et salut sur lui."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "Ensemble, ils émigrent en Abyssinie, puis à Médine",
+   "arabic": "الحَبَشَةُ",
+   "narration": "Face à la persécution, ils émigrent ensemble en Abyssinie, puis à Médine.",
+   "tts": "Face à la persécution, ils émigrent ensemble en Abyssinie, puis à Médine."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "L'an 2 : l'armée part pour Badr, mais Ruqayya est malade (al-Bukhari 3698)",
+   "arabic": "بَدْرٌ",
+   "narration": "En l'an deux de l'Hégire, l'armée part pour Badr. Mais Ruqayya est malade, et 'Uthman reste auprès d'elle.",
+   "tts": "En l'an deux de l'Hégire, l'armée part pour Badr. Mais Ruqayya est malade, et 'Uthman reste auprès d'elle."
+  },
+  {
+   "type": "quote",
+   "intro": "Le Prophète ﷺ lui a dit :",
+   "arabic": "إِنَّ لَكَ أَجْرَ رَجُلٍ مِمَّنْ شَهِدَ بَدْرًا وَسَهْمَهُ",
+   "translation": "« Tu as la récompense d'un homme présent à Badr, et sa part. »",
+   "source": "Rapporté par al-Bukhari (n° 3698), d'après Ibn 'Umar",
+   "narration": "Le Prophète, paix et salut sur lui, lui dit : « Tu as la récompense d'un homme présent à Badr, et sa part. » Rapporté par al-Bukhari.",
+   "tts": "Le Prophète, paix et salut sur lui, lui dit : « Tu as la récompense d'un homme présent à Badr, et sa part. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "Ruqayya meurt ; 'Uthman épouse ensuite sa sœur, Umm Kulthum",
+   "arabic": "أُمُّ كُلْثُومٍ",
+   "narration": "Ruqayya meurt à ce moment-là. Plus tard, 'Uthman épouse sa sœur, Umm Kulthum, qu'Allah l'agrée.",
+   "tts": "Ruqayya meurt à ce moment-là. Plus tard, 'Uthman épouse sa sœur, Umm Kulthum, qu'Allah l'agrée."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "Deux filles du Prophète ﷺ : d'où son surnom, Dhu an-Nurayn",
+   "arabic": "ذُو النُّورَيْنِ",
+   "narration": "D'où son surnom : Dhu an-Nurayn, l'homme aux deux lumières.",
+   "tts": "D'où son surnom : Dhu an-Nurayn, l'homme aux deux lumières."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "« J'ai obtenu d'être le gendre du Messager d'Allah ﷺ » (al-Bukhari 3927)",
+   "arabic": "نِلْتُ صِهْرَ رَسُولِ اللَّهِ",
+   "narration": "Lui-même dira : « J'ai obtenu d'être le gendre du Messager d'Allah, paix et salut sur lui. » Rapporté par al-Bukhari.",
+   "tts": "Lui-même dira : « J'ai obtenu d'être le gendre du Messager d'Allah, paix et salut sur lui. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "Sois quelqu'un à qui l'on peut confier ce qu'on a de plus cher",
+   "arabic": "",
+   "narration": "Deux fois, on lui a confié ce qu'il y a de plus cher. Sois toi aussi quelqu'un de confiance, dans ta famille comme ailleurs.",
+   "tts": "Deux fois, on lui a confié ce qu'il y a de plus cher. Sois toi aussi quelqu'un de confiance, dans ta famille comme ailleurs."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Le puits de Ruma",
+   "next_arabic": "بِئْرُ رُومَةَ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : le puits qu'il a acheté pour toute une ville. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : le puits qu'il a acheté pour toute une ville. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "episode": 3,
+ "slug": "comp_abubakr3",
+ "series": "Les Compagnons",
+ "title": "As-Siddiq : d'où vient ce surnom ?",
+ "sources": [
+  "Isra' (voyage nocturne vers Jérusalem) : Coran 17:1 (fait certain ; verset non affiché)",
+  "Récit d'Abou Bakr le lendemain de l'Isra' : « لَئِنْ كَانَ قَالَ ذَلِكَ لَقَدْ صَدَقَ » … « فَلِذَلِكَ سُمِّيَ أَبُو بَكْرٍ الصِّدِّيقَ » ('A'isha, par Ma'mar, az-Zuhri, 'Urwa) : al-Hakim, al-Mustadrak n° 4455 (éd. en.tohed ; 4407 dans d'autres éditions). Al-Hakim : « هذا حديث صحيح الإسناد ولم يخرجاه » ; adh-Dhahabi : « صحيح ». L'édition en.tohed juge la version reliée faible à cause de Muhammad ibn Kathir as-San'ani (« لين الحديث ») et tient la version mursal pour la bonne. Al-Albani l'authentifie (as-Silsila as-Sahiha n° 306, via al-Bayhaqi, Dala'il 2/361) — lu seulement sur abuaminaelias.com, non relu dans la Silsila",
+  "« اثْبُتْ أُحُدُ فَإِنَّمَا عَلَيْكَ نَبِيٌّ وَصِدِّيقٌ وَشَهِيدَانِ » ; « صَعِدَ أُحُدًا وَأَبُو بَكْرٍ وَعُمَرُ وَعُثْمَانُ فَرَجَفَ بِهِمْ » (Anas) : al-Bukhari n° 3675 (livre 62, n° 25), sahih — lu sur sunnah.com",
+  "Les deux martyrs = 'Umar et 'Uthman : seuls autres présents dans le hadith ; tous deux morts tués (faits historiques consensuels)",
+  "Écarté : la phrase longue « je le crois pour des choses plus incroyables : les nouvelles du ciel » (non relue dans le texte arabe) ; le récit présenté comme certain"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "ABOU BAKR · ÉPISODE 3/6",
+   "arabic": "الصِّدِّيقُ",
+   "title": "As-Siddiq",
+   "subtitle": "D'où vient ce surnom ?",
+   "narration": "Abou Bakr, qu'Allah l'agrée, porte un surnom unique : as-Siddiq. D'où vient-il ?",
+   "tts": "Abou Bakr, qu'Allah l'agrée, porte un surnom unique : as-Siddiq. D'où vient-il ?"
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "Siddiq : celui qui confirme toujours la vérité, en paroles et en actes",
+   "arabic": "الصِّدْقُ",
+   "narration": "Siddiq vient de sidq, la vérité : celui qui confirme toujours la vérité, en paroles et en actes.",
+   "tts": "Siddiq vient de sidq, la vérité : celui qui confirme toujours la vérité, en paroles et en actes."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "L'Isra' : une nuit, de La Mecque à Jérusalem (Coran 17:1)",
+   "arabic": "الإِسْرَاءُ",
+   "narration": "Une nuit, Allah fait voyager Son Prophète, paix et salut sur lui, de La Mecque à Jérusalem : l'Isra'. Au matin, beaucoup à La Mecque n'y croient pas.",
+   "tts": "Une nuit, Allah fait voyager Son Prophète, paix et salut sur lui, de La Mecque à Jérusalem : l'Isra'. Au matin, beaucoup à La Mecque n'y croient pas."
+  },
+  {
+   "type": "story",
+   "decor": "kaaba_loin",
+   "caption": "Récit d'al-Hakim : « S'il a dit cela, alors il a dit vrai »",
+   "arabic": "لَئِنْ كَانَ قَالَ ذَلِكَ لَقَدْ صَدَقَ",
+   "narration": "Selon un récit d'al-Hakim, on vient voir Abou Bakr. Il répond : « S'il a dit cela, alors il a dit vrai. » D'où, dit le récit, son surnom.",
+   "tts": "Selon un récit d'al-Hakim, on vient voir Abou Bakr. Il répond : « S'il a dit cela, alors il a dit vrai. » D'où, dit le récit, son surnom."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "Al-Hakim et adh-Dhahabi : chaîne authentique. D'autres savants la discutent",
+   "arabic": "",
+   "narration": "Al-Hakim et adh-Dhahabi jugent sa chaîne authentique ; d'autres savants la jugent fragile. Mais le surnom, lui, est certain.",
+   "tts": "Al-Hakim et adh-Dhahabi jugent sa chaîne authentique ; d'autres savants la jugent fragile. Mais le surnom, lui, est certain."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "Le Prophète ﷺ monte sur Uhud avec Abou Bakr, 'Umar et 'Uthman. La montagne tremble",
+   "arabic": "أُحُدٌ",
+   "narration": "Un jour, le Prophète, paix et salut sur lui, monte sur le mont Uhud avec Abou Bakr, 'Umar et 'Uthman, qu'Allah les agrée. La montagne tremble.",
+   "tts": "Un jour, le Prophète, paix et salut sur lui, monte sur le mont Uhud avec Abou Bakr, 'Umar et 'Uthman, qu'Allah les agrée. La montagne tremble."
+  },
+  {
+   "type": "quote",
+   "intro": "Le Prophète ﷺ a dit :",
+   "arabic": "اثْبُتْ أُحُدُ، فَإِنَّمَا عَلَيْكَ نَبِيٌّ وَصِدِّيقٌ وَشَهِيدَانِ",
+   "translation": "« Sois ferme, Uhud ! Sur toi, il n'y a qu'un prophète, un siddiq et deux martyrs. »",
+   "source": "Rapporté par al-Bukhari (n° 3675), d'après Anas",
+   "narration": "Il dit : « Sois ferme, Uhud ! Sur toi, il n'y a qu'un prophète, un siddiq et deux martyrs. » Rapporté par al-Bukhari.",
+   "tts": "Il dit : « Sois ferme, Uhud ! Sur toi, il n'y a qu'un prophète, un siddiq et deux martyrs. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Le siddiq, c'est Abou Bakr. Et toi : confiance, même quand on se moque",
+   "arabic": "",
+   "narration": "Le siddiq, c'est Abou Bakr. Et toi, reste fidèle à la vérité, même quand on se moque.",
+   "tts": "Le siddiq, c'est Abou Bakr. Et toi, reste fidèle à la vérité, même quand on se moque."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Deux hommes dans une grotte",
+   "next_arabic": "غَارُ ثَوْرٍ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : deux hommes dans une grotte. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : deux hommes dans une grotte. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

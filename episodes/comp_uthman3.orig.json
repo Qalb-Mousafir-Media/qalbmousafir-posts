@@ -1,0 +1,90 @@
+{
+ "episode": 3,
+ "slug": "comp_uthman3",
+ "series": "Les Compagnons",
+ "title": "Le puits de Ruma et l'armée de la difficulté",
+ "sources": [
+  "Médine sans autre eau douce que Ruma, appel du Prophète ﷺ « مَنْ يَشْتَرِي بِئْرَ رُومَةَ فَيَجْعَلُ دَلْوَهُ مَعَ دِلَاءِ الْمُسْلِمِينَ بِخَيْرٍ لَهُ مِنْهَا فِي الْجَنَّةِ », « فَاشْتَرَيْتُهَا مِنْ صُلْبِ مَالِي », « جَهَّزْتُ جَيْشَ الْعُسْرَةِ مِنْ مَالِي » : at-Tirmidhi n° 3703 (Thumama ibn Hazn al-Qushayri, discours de 'Uthman pendant le siège) : « hasan » selon at-Tirmidhi ; hasan selon Darussalam (sunnah.com/tirmidhi:3703), al-Albani, Ahmad Shakir, Bashar 'Awwad (islamtics.com/hadith/tirmidhi/3703). An-Nasa'i n° 3608-3610 (même discours) : al-Albani « صحيح دون قصة ثبير » (surahquran.com/Hadith-130724.html) — l'épisode de Thabir n'est pas utilisé",
+  "« مَنْ حَفَرَ رُومَةَ فَلَهُ الْجَنَّةُ… جَهَّزَ جَيْشَ الْعُسْرَةِ… فَجَهَّزْتُهُمْ… فَصَدَّقُوهُ بِمَا قَالَ » : al-Bukhari n° 2778 (Kitab al-Wasaya), introduit par « وَقَالَ عَبْدَانُ » (forme mu'allaq, d'après son propre shaykh 'Abdan ; texte connecté chez at-Tirmidhi et an-Nasa'i) (lu sur sunnah.com/bukhari:2778 et quranx.com)",
+  "Mille dinars versés dans le giron du Prophète ﷺ pour l'armée de la difficulté, « مَا ضَرَّ عُثْمَانَ مَا عَمِلَ بَعْدَ الْيَوْمِ » (deux fois) : at-Tirmidhi n° 3701 ('Abd ar-Rahman ibn Samura) : « hasan gharib » selon at-Tirmidhi ; hasan selon al-Albani (Sahih at-Tirmidhi 3701) (lu sur surahquran.com/Hadith-29393.html et hadithprophet.com/hadith-61912.html)",
+  "Expédition de Tabuk en l'an 9, dans la chaleur et la gêne, appelée « l'armée de la difficulté » (cf. Coran 9:117 « سَاعَةِ الْعُسْرَةِ ») : fait historique consensuel",
+  "Écarté : at-Tirmidhi n° 3700 (100, 200 puis 300 chameaux) : « gharib » selon at-Tirmidhi, da'if selon Darussalam (sunnah.com/tirmidhi:3700)"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'UTHMAN · ÉPISODE 3/6",
+   "arabic": "بِئْرُ رُومَةَ",
+   "title": "Le puits de Ruma",
+   "subtitle": "Et l'armée de la difficulté",
+   "narration": "Un puits pour toute une ville, une armée équipée de ses biens : voici la générosité de 'Uthman, qu'Allah l'agrée.",
+   "tts": "Un puits pour toute une ville, une armée équipée de ses biens : voici la générosité de 'Uthman, qu'Allah l'agrée."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Médine : la seule eau douce est celle du puits de Ruma (at-Tirmidhi 3703, hasan)",
+   "arabic": "مَاءٌ يُسْتَعْذَبُ",
+   "narration": "Quand le Prophète, paix et salut sur lui, arrive à Médine, la seule eau douce est celle du puits de Ruma.",
+   "tts": "Quand le Prophète, paix et salut sur lui, arrive à Médine, la seule eau douce est celle du puits de Ruma."
+  },
+  {
+   "type": "quote",
+   "intro": "Le Prophète ﷺ a dit :",
+   "arabic": "مَنْ يَشْتَرِي بِئْرَ رُومَةَ فَيَجْعَلُ دَلْوَهُ مَعَ دِلَاءِ الْمُسْلِمِينَ بِخَيْرٍ لَهُ مِنْهَا فِي الْجَنَّةِ",
+   "translation": "« Qui achète le puits de Ruma, et met son seau avec les seaux des musulmans, contre mieux au Paradis ? »",
+   "source": "Rapporté par at-Tirmidhi (n° 3703) : hasan selon at-Tirmidhi et al-Albani",
+   "narration": "Il demande : « Qui achète le puits de Ruma, et met son seau avec les seaux des musulmans, contre mieux au Paradis ? » Rapporté par at-Tirmidhi.",
+   "tts": "Il demande : « Qui achète le puits de Ruma, et met son seau avec les seaux des musulmans, contre mieux au Paradis ? » Rapporté par at-Tirmidhi."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "« Je l'ai acheté avec mon propre argent » (at-Tirmidhi 3703 ; al-Bukhari 2778)",
+   "arabic": "فَاشْتَرَيْتُهَا مِنْ صُلْبِ مَالِي",
+   "narration": "'Uthman l'achète avec son propre argent : l'eau est pour tous.",
+   "tts": "'Uthman l'achète avec son propre argent : l'eau est pour tous."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "L'an 9 : l'expédition de Tabuk, « l'armée de la difficulté »",
+   "arabic": "جَيْشُ العُسْرَةِ",
+   "narration": "En l'an neuf, l'armée part vers Tabuk, loin, en pleine chaleur, avec peu de moyens : l'armée de la difficulté.",
+   "tts": "En l'an neuf, l'armée part vers Tabuk, loin, en pleine chaleur, avec peu de moyens : l'armée de la difficulté."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "Le Paradis promis à qui l'équipera : 'Uthman l'équipe (al-Bukhari 2778)",
+   "arabic": "",
+   "narration": "Le Prophète, paix et salut sur lui, promet le Paradis à qui l'équipera. 'Uthman l'équipe avec ses biens. Rapporté par al-Bukhari.",
+   "tts": "Le Prophète, paix et salut sur lui, promet le Paradis à qui l'équipera. 'Uthman l'équipe avec ses biens. Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "« Rien de ce que fera 'Uthman après ce jour ne lui nuira » (at-Tirmidhi 3701, hasan)",
+   "arabic": "مَا ضَرَّ عُثْمَانَ مَا عَمِلَ بَعْدَ الْيَوْمِ",
+   "narration": "Il apporte aussi mille dinars. Le Prophète, paix et salut sur lui, dit alors : « Rien de ce que fera 'Uthman après ce jour ne lui nuira. » Rapporté par at-Tirmidhi.",
+   "tts": "Il apporte aussi mille dinars. Le Prophète, paix et salut sur lui, dit alors : « Rien de ce que fera 'Uthman après ce jour ne lui nuira. » Rapporté par at-Tirmidhi."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "Ce qu'on donne pour Allah ne se perd jamais",
+   "arabic": "",
+   "narration": "Ce qu'on donne pour Allah ne se perd jamais. Laisse, toi aussi, une source de bien derrière toi.",
+   "tts": "Ce qu'on donne pour Allah ne se perd jamais. Laisse, toi aussi, une source de bien derrière toi."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "La pudeur que les anges respectent",
+   "next_arabic": "تَسْتَحِي مِنْهُ المَلَائِكَةُ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : l'homme devant qui les anges ont de la pudeur. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : l'homme devant qui les anges ont de la pudeur. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

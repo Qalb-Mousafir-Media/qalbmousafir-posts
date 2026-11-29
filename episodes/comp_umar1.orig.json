@@ -1,0 +1,81 @@
+{
+ "episode": 1,
+ "slug": "comp_umar1",
+ "series": "Les Compagnons",
+ "title": "'Umar ibn al-Khattab avant l'islam",
+ "sources": [
+  "Nom et lignée : 'Umar ibn al-Khattab ibn Nufayl, al-Qurashi al-'Adawi ; sa lignée rejoint celle du Prophète ﷺ à Ka'b ibn Lu'ayy (Dar al-Ifta égyptienne, article 7640, lu). Le clan Banu 'Adi ibn Ka'b est nommé par 'Umar lui-même dans al-Bukhari n° 3700 (ses dettes : « Banu 'Adi ibn Ka'b, puis Quraych »), lu sur prophetmuhammad.com et sounah.com",
+  "Le vœu fait dans la Jahiliyya (une nuit de retraite à la Mosquée sacrée) et la réponse « فَأَوْفِ بِنَذْرِكَ » : al-Bukhari n° 2032 (d'après Ibn 'Umar), lu sur sunnah.com ; aussi Muslim n° 1656 (non relu)",
+  "Le veau égorgé près des idoles, le cri « يَا جَلِيحْ، أَمْرٌ نَجِيحْ، رَجُلٌ فَصِيحْ، يَقُولُ: لَا إِلَهَ إِلَّا أَنْتَ », les gens qui sursautent, « لَا أَبْرَحُ حَتَّى أَعْلَمَ مَا وَرَاءَ هَذَا », puis « فَمَا نَشِبْنَا أَنْ قِيلَ: هَذَا نَبِيٌّ » : al-Bukhari n° 3866 (Manaqib al-Ansar, bab islam 'Umar), raconté par 'Umar lui-même, transmis par Ibn 'Umar ; lu sur sunnah.com (extraits arabes)",
+  "Son hostilité aux musulmans avant son islam : fait établi (al-Bukhari n° 3862 et 3867, déjà racontés dans l'épisode 2 : ici seulement mentionnée en une phrase, sans détail)",
+  "Écartés : le récit de la fille enterrée vivante (sans aucune source, islamqa 132437) ; le père « dur » et les chameaux de Dajnan, le rôle d'ambassadeur (safir) de Quraych, la lecture et l'écriture : rapportés par les historiens (Ibn Sa'd, Ibn 'Abd al-Barr, al-Baladhuri), chaînes non vérifiées ; le récit de Layla bint Abi Hathma (« صَحِبَكُمُ اللهُ ») : chaîne d'Ibn Ishaq, jugement non vérifié"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'UMAR · ÉPISODE 1/6",
+   "arabic": "عُمَرُ بْنُ الخَطَّابِ رَضِيَ اللهُ عَنْهُ",
+   "title": "'Umar avant l'islam",
+   "subtitle": "Un cri près des idoles",
+   "narration": "Avant son islam, 'Umar, qu'Allah l'agrée, se tenait près des idoles de La Mecque. Et là, il a entendu un cri.",
+   "tts": "Avant son islam, 'Umar, qu'Allah l'agrée, se tenait près des idoles de La Mecque. Et là, il a entendu un cri."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "'Umar ibn al-Khattab, du clan des Banou 'Adi, de Quraych",
+   "arabic": "بَنُو عَدِيِّ بْنِ كَعْبٍ",
+   "narration": "'Umar ibn al-Khattab est du clan des Banou 'Adi, de Quraych. Sa lignée rejoint celle du Prophète, paix et salut sur lui, chez un ancêtre : Ka'b.",
+   "tts": "'Umar ibn al-Khattab est du clan des Banou 'Adi, de Quraych. Sa lignée rejoint celle du Prophète, paix et salut sur lui, chez un ancêtre : Ka'b."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "Son vœu d'avant l'islam : « Accomplis ton vœu » (al-Bukhari 2032)",
+   "arabic": "فَأَوْفِ بِنَذْرِكَ",
+   "narration": "Avant l'islam, il fait le vœu d'une nuit de retraite à la Mosquée sacrée. Musulman, il interroge le Prophète, paix et salut sur lui : « Accomplis ton vœu. » Rapporté par al-Bukhari.",
+   "tts": "Avant l'islam, il fait le vœu d'une nuit de retraite à la Mosquée sacrée. Musulman, il interroge le Prophète, paix et salut sur lui : « Accomplis ton vœu. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "Près des idoles, un veau égorgé, puis un cri (al-Bukhari 3866)",
+   "arabic": "",
+   "narration": "Un jour, près des idoles, un homme égorge un veau. Une voix crie, plus fort que tout ce que 'Umar a entendu :",
+   "tts": "Un jour, près des idoles, un homme égorge un veau. Une voix crie, plus fort que tout ce que 'Umar a entendu :"
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "« Un homme éloquent dit : il n'y a de divinité que Toi »",
+   "arabic": "رَجُلٌ فَصِيحٌ يَقُولُ: لَا إِلَهَ إِلَّا أَنْتَ",
+   "narration": "« Une affaire qui réussit ! Un homme éloquent dit : il n'y a de divinité que Toi. » Les gens sursautent. 'Umar reste pour comprendre. Rapporté par al-Bukhari.",
+   "tts": "« Une affaire qui réussit ! Un homme éloquent dit : il n'y a de divinité que Toi. » Les gens sursautent. 'Umar reste pour comprendre. Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "« Peu après, on dit : voici un prophète » (al-Bukhari 3866)",
+   "arabic": "هَذَا نَبِيٌّ",
+   "narration": "Peu après, on annonce : « Voici un prophète. » Mais 'Umar devient l'un des adversaires les plus durs de l'islam.",
+   "tts": "Peu après, on annonce : « Voici un prophète. » Mais 'Umar devient l'un des adversaires les plus durs de l'islam."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Ne juge personne sur son passé",
+   "arabic": "",
+   "narration": "Ne juge personne sur son passé : celui qui se tenait près des idoles deviendra un pilier de l'islam.",
+   "tts": "Ne juge personne sur son passé : celui qui se tenait près des idoles deviendra un pilier de l'islam."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "'Umar al-Faruq : l'homme par qui Allah a renforcé l'islam",
+   "next_arabic": "عُمَرُ الفَارُوقُ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : comment cet adversaire est devenu musulman. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : comment cet adversaire est devenu musulman. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

@@ -6,7 +6,7 @@
  "sources": [
   "Nom et lignée : 'Umar ibn al-Khattab ibn Nufayl, al-Qurashi al-'Adawi ; sa lignée rejoint celle du Prophète ﷺ à Ka'b ibn Lu'ayy (Dar al-Ifta égyptienne, article 7640, lu). Le clan Banu 'Adi ibn Ka'b est nommé par 'Umar lui-même dans al-Bukhari n° 3700 (ses dettes : « Banu 'Adi ibn Ka'b, puis Quraych »), lu sur prophetmuhammad.com et sounah.com",
   "Le vœu fait dans la Jahiliyya (une nuit de retraite à la Mosquée sacrée) et la réponse « فَأَوْفِ بِنَذْرِكَ » : al-Bukhari n° 2032 (d'après Ibn 'Umar), lu sur sunnah.com ; aussi Muslim n° 1656 (non relu)",
-  "Le veau égorgé près des idoles, le cri « يَا جَلِيحْ، أَمْرٌ نَجِيحْ، رَجُلٌ فَصِيحْ، يَقُولُ: لَا إِلَهَ إِلَّا أَنْتَ », les gens qui sursautent, « لَا أَبْرَحُ حَتَّى أَعْلَمَ مَا وَرَاءَ هَذَا », puis « فَمَا نَشِبْنَا أَنْ قِيلَ: هَذَا نَبِيٌّ » : al-Bukhari n° 3866 (Manaqib al-Ansar, bab islam 'Umar), raconté par 'Umar lui-même, transmis par Ibn 'Umar ; lu sur sunnah.com (extraits arabes)",
+  "Le veau égorgé près des idoles, le cri « يَا جَلِيحْ، أَمْرٌ نَجِيحْ، رَجُلٌ فَصِيحْ، يَقُولُ: لَا إِلَهَ إِلَّا أَنْتَ », les gens qui sursautent, « لَا أَبْرَحُ حَتَّى أَعْلَمَ مَا وَرَاءَ هَذَا », puis « فَمَا نَشِبْنَا أَنْ قِيلَ: هَذَا نَبِيٌّ » : al-Bukhari n° 3866 (Manaqib al-Ansar, bab islam 'Umar), raconté par 'Umar lui-même, transmis par Ibn 'Umar ; lu sur sunnah.com (extraits arabes) et hadithunlocked.com (relecture 28/11) : le premier cri dit « لَا إِلَهَ إِلَّا أَنْتَ » (« لَا إِلَهَ إِلَّا اللهُ » dans la version d'al-Kushmihani, selon Fath al-Bari), le second « لَا إِلَهَ إِلَّا اللهُ » ; c'est bien 'Umar qui a entendu le cri",
   "Son hostilité aux musulmans avant son islam : fait établi (al-Bukhari n° 3862 et 3867, déjà racontés dans l'épisode 2 : ici seulement mentionnée en une phrase, sans détail)",
   "Écartés : le récit de la fille enterrée vivante (sans aucune source, islamqa 132437) ; le père « dur » et les chameaux de Dajnan, le rôle d'ambassadeur (safir) de Quraych, la lecture et l'écriture : rapportés par les historiens (Ibn Sa'd, Ibn 'Abd al-Barr, al-Baladhuri), chaînes non vérifiées ; le récit de Layla bint Abi Hathma (« صَحِبَكُمُ اللهُ ») : chaîne d'Ibn Ishaq, jugement non vérifié"
  ],
@@ -57,8 +57,8 @@
    "decor": "desert_aube",
    "caption": "« Peu après, on dit : voici un prophète » (al-Bukhari 3866)",
    "arabic": "هَذَا نَبِيٌّ",
-   "narration": "Peu après, on annonce : « Voici un prophète. » Mais 'Umar devient l'un des adversaires les plus durs de l'islam.",
-   "tts": "Peu après, on annonce : « Voici un prophète. » Mais 'Umar devient l'un des adversaires les plus durs de l'islam."
+   "narration": "Peu après, on annonce : « Voici un prophète. » Mais 'Umar devient d'abord un adversaire de l'islam.",
+   "tts": "Peu après, on annonce : « Voici un prophète. » Mais 'Umar devient d'abord un adversaire de l'islam."
   },
   {
    "type": "story",
@@ -74,8 +74,8 @@
    "next_title": "'Umar al-Faruq : l'homme par qui Allah a renforcé l'islam",
    "next_arabic": "عُمَرُ الفَارُوقُ",
    "cta": "Abonne-toi pour ne pas le rater",
-   "narration": "Prochain épisode : comment cet adversaire est devenu musulman. Abonne-toi pour ne pas le rater !",
-   "tts": "Prochain épisode : comment cet adversaire est devenu musulman. Abonne-toi pour ne pas le rater !"
+   "narration": "Prochain épisode : cet adversaire devient musulman, et Allah renforce l'islam par lui. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : cet adversaire devient musulman, et Allah renforce l'islam par lui. Abonne-toi pour ne pas le rater !"
   }
  ]
 }

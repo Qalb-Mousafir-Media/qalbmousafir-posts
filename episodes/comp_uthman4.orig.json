@@ -1,0 +1,87 @@
+{
+ "episode": 4,
+ "slug": "comp_uthman4",
+ "series": "Les Compagnons",
+ "title": "Al-Haya' : la pudeur que les anges respectent",
+ "sources": [
+  "Le Prophète ﷺ allongé chez 'A'isha, la cuisse ou la jambe découverte ; Abou Bakr puis 'Umar entrent sans qu'il change de position ; pour 'Uthman, il s'assoit et arrange ses vêtements ; « أَلَا أَسْتَحِي مِنْ رَجُلٍ تَسْتَحِي مِنْهُ الْمَلَائِكَةُ » : Muslim n° 2401 ('A'isha), sahih (lu sur sunnah.com/muslim:2401 ; surahquran.com/Hadith-16013.html : aussi Sahih al-Jami' 2620, sahih selon al-Albani). Le narrateur Muhammad ibn Abi Harmala précise ne pas dire que c'était le même jour",
+  "« إِنَّ عُثْمَانَ رَجُلٌ حَيِيٌّ » : il craignait que 'Uthman n'expose pas son besoin s'il entrait dans cet état : Muslim n° 2402 ('A'isha et 'Uthman), sahih (lu sur en.tohed.com/hadith/muslim/2402 et surahquran.com/Hadith-35073.html)"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'UTHMAN · ÉPISODE 4/6",
+   "arabic": "الحَيَاءُ",
+   "title": "Al-Haya'",
+   "subtitle": "La pudeur que les anges respectent",
+   "narration": "Il existe un homme devant qui même les anges ont de la pudeur. Cet homme, c'est 'Uthman, qu'Allah l'agrée.",
+   "tts": "Il existe un homme devant qui même les anges ont de la pudeur. Cet homme, c'est 'Uthman, qu'Allah l'agrée."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "Le Prophète ﷺ est allongé chez 'A'isha, la jambe en partie découverte (Muslim 2401)",
+   "arabic": "",
+   "narration": "Médine. Le Prophète, paix et salut sur lui, est allongé chez 'A'isha, qu'Allah l'agrée. Une partie de sa jambe est découverte.",
+   "tts": "Médine. Le Prophète, paix et salut sur lui, est allongé chez 'A'isha, qu'Allah l'agrée. Une partie de sa jambe est découverte."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "Abou Bakr entre, puis 'Umar : il les reçoit sans changer de position",
+   "arabic": "",
+   "narration": "Abou Bakr demande à entrer, puis 'Umar, qu'Allah les agrée. Il les reçoit sans changer de position.",
+   "tts": "Abou Bakr demande à entrer, puis 'Umar, qu'Allah les agrée. Il les reçoit sans changer de position."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "Puis 'Uthman demande à entrer : le Prophète ﷺ s'assoit et arrange ses vêtements",
+   "arabic": "",
+   "narration": "Puis 'Uthman demande à entrer. Le Prophète, paix et salut sur lui, s'assoit et arrange ses vêtements.",
+   "tts": "Puis 'Uthman demande à entrer. Le Prophète, paix et salut sur lui, s'assoit et arrange ses vêtements."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "Plus tard, 'A'isha lui demande pourquoi",
+   "arabic": "",
+   "narration": "Plus tard, 'A'isha lui demande pourquoi.",
+   "tts": "Plus tard, 'A'isha lui demande pourquoi."
+  },
+  {
+   "type": "quote",
+   "intro": "Le Prophète ﷺ a répondu :",
+   "arabic": "أَلَا أَسْتَحِي مِنْ رَجُلٍ تَسْتَحِي مِنْهُ الْمَلَائِكَةُ",
+   "translation": "« Comment n'aurais-je pas de pudeur devant un homme devant qui les anges ont de la pudeur ? »",
+   "source": "Rapporté par Muslim (n° 2401), d'après 'A'isha",
+   "narration": "Il répond : « Comment n'aurais-je pas de pudeur devant un homme devant qui les anges ont de la pudeur ? » Rapporté par Muslim.",
+   "tts": "Il répond : « Comment n'aurais-je pas de pudeur devant un homme devant qui les anges ont de la pudeur ? » Rapporté par Muslim."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "« 'Uthman est un homme pudique » (Muslim 2402)",
+   "arabic": "إِنَّ عُثْمَانَ رَجُلٌ حَيِيٌّ",
+   "narration": "Dans un autre récit, il explique : « 'Uthman est un homme pudique. » Il craignait que, gêné, 'Uthman n'ose pas exposer son besoin. Rapporté par Muslim.",
+   "tts": "Dans un autre récit, il explique : « 'Uthman est un homme pudique. » Il craignait que, gêné, 'Uthman n'ose pas exposer son besoin. Rapporté par Muslim."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "La pudeur n'est pas une faiblesse",
+   "arabic": "",
+   "narration": "La pudeur n'est pas une faiblesse. Chez 'Uthman, elle a gagné le respect des anges. Garde la tienne : dans tes paroles, ton regard, et même sur tes écrans.",
+   "tts": "La pudeur n'est pas une faiblesse. Chez 'Uthman, elle a gagné le respect des anges. Garde la tienne : dans tes paroles, ton regard, et même sur tes écrans."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Le calife et le Mushaf",
+   "next_arabic": "المُصْحَفُ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : 'Uthman devient calife, et l'histoire du Mushaf que tu lis aujourd'hui. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : 'Uthman devient calife, et l'histoire du Mushaf que tu lis aujourd'hui. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

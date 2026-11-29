@@ -4,8 +4,8 @@
  "series": "Les Compagnons",
  "title": "Le calife et le Mushaf",
  "sources": [
-  "Choura des six désignés par 'Umar ; 'Abd ar-Rahman ibn 'Awf consulte les gens plusieurs nuits ; « إِنِّي قَدْ نَظَرْتُ فِي أَمْرِ النَّاسِ فَلَمْ أَرَهُمْ يَعْدِلُونَ بِعُثْمَانَ » ; « فَبَايَعَهُ عَبْدُ الرَّحْمَنِ وَبَايَعَهُ النَّاسُ » : al-Bukhari n° 7207 (al-Miswar ibn Makhrama), sahih (lu sur en.tohed.com/hadith/bukhari/7207). Mort de 'Umar et califat de 'Uthman (fin 23 H / début 24 H, environ 12 ans) : faits historiques consensuels",
-  "Expédition d'Arménie et d'Azerbaïdjan (« فِي فَتْحِ إِرْمِينِيَةَ وَأَذْرَبِيجَانَ »), Hudhayfa effrayé par leurs divergences de récitation (« فَأَفْزَعَ حُذَيْفَةَ اخْتِلَافُهُمْ فِي الْقِرَاءَةِ »), « يَا أَمِيرَ الْمُؤْمِنِينَ أَدْرِكْ هَذِهِ الْأُمَّةَ », les feuillets (الصُّحُف) demandés à Hafsa et rendus ensuite, copie par Zayd ibn Thabit, 'Abdallah ibn az-Zubayr, Sa'id ibn al-'As et 'Abd ar-Rahman ibn al-Harith ibn Hisham, envoi « إِلَى كُلِّ أُفُقٍ بِمُصْحَفٍ » : al-Bukhari n° 4987 (Anas ibn Malik), sahih (lu sur en.tohed.com/hadith/bukhari/4987 et hadithunlocked.com/bukhari:4987 ; sunnah.com/bukhari:4987 en erreur)",
+  "Choura des six désignés par 'Umar (nommés dans al-Bukhari n° 3700, 'Amr ibn Maymun ; 7207 parle seulement du groupe « الرَّهْطُ الَّذِينَ وَلَّاهُمْ عُمَرُ ») ; 'Abd ar-Rahman ibn 'Awf consulte les gens plusieurs nuits ; « إِنِّي قَدْ نَظَرْتُ فِي أَمْرِ النَّاسِ فَلَمْ أَرَهُمْ يَعْدِلُونَ بِعُثْمَانَ » ; « فَبَايَعَهُ عَبْدُ الرَّحْمَنِ وَبَايَعَهُ النَّاسُ » : al-Bukhari n° 7207 (al-Miswar ibn Makhrama), sahih (lu sur en.tohed.com/hadith/bukhari/7207). Mort de 'Umar et califat de 'Uthman (fin 23 H / début 24 H, environ 12 ans) : faits historiques consensuels",
+  "Expédition d'Arménie et d'Azerbaïdjan (« فِي فَتْحِ إِرْمِينِيَةَ وَأَذْرَبِيجَانَ »), Hudhayfa effrayé par leurs divergences de récitation (« فَأَفْزَعَ حُذَيْفَةَ اخْتِلَافُهُمْ فِي الْقِرَاءَةِ »), « يَا أَمِيرَ الْمُؤْمِنِينَ أَدْرِكْ هَذِهِ الْأُمَّةَ », les feuillets (الصُّحُف) demandés à Hafsa et rendus ensuite, copie par Zayd ibn Thabit, 'Abdallah ibn az-Zubayr, Sa'id ibn al-'As et 'Abd ar-Rahman ibn al-Harith ibn Hisham, envoi « إِلَى كُلِّ أُفُقٍ بِمُصْحَفٍ » : al-Bukhari n° 4987 (Anas ibn Malik), sahih (lu sur en.tohed.com/hadith/bukhari/4987 et hadithunlocked.com/bukhari:4987 ; sunnah.com/bukhari:4987 en erreur). Les trois copistes avec Zayd sont appelés « الرَّهْطُ الْقُرَشِيِّينَ الثَّلَاثَةُ » : le script dit « trois hommes de Quraych »",
   "Le détail de l'ordre de brûler les autres copies (même hadith) n'est pas raconté, faute de place et pour éviter une lecture hors contexte"
  ],
  "scenes": [
@@ -14,14 +14,14 @@
    "pill": "'UTHMAN · ÉPISODE 5/6",
    "arabic": "المُصْحَفُ",
    "title": "Le calife et le Mushaf",
-   "subtitle": "Une seule copie pour toute la communauté",
+   "subtitle": "Un même Mushaf pour toute la communauté",
    "narration": "Le Mushaf que tu ouvres aujourd'hui remonte à une décision de 'Uthman, qu'Allah l'agrée. Voici son histoire.",
    "tts": "Le Mushaf que tu ouvres aujourd'hui remonte à une décision de 'Uthman, qu'Allah l'agrée. Voici son histoire."
   },
   {
    "type": "story",
    "decor": "lanterne",
-   "caption": "Avant de mourir, 'Umar confie le choix du calife à six Compagnons (al-Bukhari 7207)",
+   "caption": "Avant de mourir, 'Umar confie le choix du calife à six Compagnons (al-Bukhari 3700)",
    "arabic": "الشُّورَى",
    "narration": "En l'an vingt-trois de l'Hégire, 'Umar, qu'Allah l'agrée, est mortellement blessé. Il confie le choix du calife à six Compagnons.",
    "tts": "En l'an vingt-trois de l'Hégire, 'Umar, qu'Allah l'agrée, est mortellement blessé. Il confie le choix du calife à six Compagnons."
@@ -47,8 +47,8 @@
    "decor": "desert_aube",
    "caption": "Sous son califat, l'islam atteint l'Arménie et l'Azerbaïdjan (al-Bukhari 4987)",
    "arabic": "إِرْمِينِيَةُ وَأَذْرَبِيجَانُ",
-   "narration": "Sous son califat, l'islam s'étend loin, jusqu'en Arménie et en Azerbaïdjan.",
-   "tts": "Sous son califat, l'islam s'étend loin, jusqu'en Arménie et en Azerbaïdjan."
+   "narration": "Sous son califat, l'islam s'étend jusqu'en Arménie et en Azerbaïdjan.",
+   "tts": "Sous son califat, l'islam s'étend jusqu'en Arménie et en Azerbaïdjan."
   },
   {
    "type": "story",
@@ -61,10 +61,10 @@
   {
    "type": "story",
    "decor": "parchemin",
-   "caption": "Les feuillets de Hafsa, recopiés par Zayd ibn Thabit et trois autres (al-Bukhari 4987)",
+   "caption": "Les feuillets de Hafsa, recopiés par Zayd et trois Qurayshites (al-Bukhari 4987)",
    "arabic": "الصُّحُفُ",
-   "narration": "'Uthman demande à Hafsa, qu'Allah l'agrée, les feuillets du Coran qu'elle garde. Zayd ibn Thabit et trois autres Compagnons, qu'Allah les agrée, les recopient.",
-   "tts": "'Uthman demande à Hafsa, qu'Allah l'agrée, les feuillets du Coran qu'elle garde. Zayd ibn Thabit et trois autres Compagnons, qu'Allah les agrée, les recopient."
+   "narration": "'Uthman demande à Hafsa, qu'Allah l'agrée, les feuillets du Coran qu'elle garde. Zayd ibn Thabit et trois hommes de Quraych, qu'Allah les agrée, les recopient.",
+   "tts": "'Uthman demande à Hafsa, qu'Allah l'agrée, les feuillets du Coran qu'elle garde. Zayd ibn Thabit et trois hommes de Quraych, qu'Allah les agrée, les recopient."
   },
   {
    "type": "story",

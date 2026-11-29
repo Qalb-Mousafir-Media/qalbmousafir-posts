@@ -16,8 +16,8 @@
    "arabic": "عُثْمَانُ بْنُ عَفَّانَ رَضِيَ اللهُ عَنْهُ",
    "title": "'Uthman ibn 'Affan",
    "subtitle": "Le riche commerçant qui a répondu à l'appel",
-   "narration": "L'un des hommes les plus riches de La Mecque a tout mis au service de l'islam. Voici 'Uthman ibn 'Affan, qu'Allah l'agrée.",
-   "tts": "L'un des hommes les plus riches de La Mecque a tout mis au service de l'islam. Voici 'Uthman ibn 'Affan, qu'Allah l'agrée."
+   "narration": "L'un des hommes les plus riches de La Mecque a mis sa fortune au service de l'islam. Voici 'Uthman ibn 'Affan, qu'Allah l'agrée.",
+   "tts": "L'un des hommes les plus riches de La Mecque a mis sa fortune au service de l'islam. Voici 'Uthman ibn 'Affan, qu'Allah l'agrée."
   },
   {
    "type": "story",
@@ -38,10 +38,10 @@
   {
    "type": "story",
    "decor": "desert_aube",
-   "caption": "Parmi les premiers à répondre à l'appel d'Abou Bakr (Ibn Ishaq, historien)",
+   "caption": "Selon l'historien Ibn Ishaq, il est parmi les premiers à répondre à l'appel d'Abou Bakr",
    "arabic": "أَسْلَمَ عَلَى يَدَيْ أَبِي بَكْرٍ",
-   "narration": "Quand Abou Bakr, qu'Allah l'agrée, appelle ses proches de confiance à l'islam, 'Uthman est parmi les premiers à répondre, rapporte l'historien Ibn Ishaq.",
-   "tts": "Quand Abou Bakr, qu'Allah l'agrée, appelle ses proches de confiance à l'islam, 'Uthman est parmi les premiers à répondre, rapporte l'historien Ibn Ishaq."
+   "narration": "Selon l'historien Ibn Ishaq, quand Abou Bakr, qu'Allah l'agrée, appelle ses proches de confiance à l'islam, 'Uthman est parmi les premiers à répondre.",
+   "tts": "Selon l'historien Ibn Ishaq, quand Abou Bakr, qu'Allah l'agrée, appelle ses proches de confiance à l'islam, 'Uthman est parmi les premiers à répondre."
   },
   {
    "type": "story",

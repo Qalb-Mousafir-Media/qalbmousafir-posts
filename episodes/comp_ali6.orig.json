@@ -1,0 +1,91 @@
+{
+ "episode": 6,
+ "slug": "comp_ali6",
+ "series": "Les Compagnons",
+ "title": "'Ali, le quatrième calife",
+ "sources": [
+  "Allégeance à 'Ali à Médine, dans la mosquée du Prophète ﷺ, en dhu al-hijja 35 H, après le meurtre de 'Uthman : fait consensuel (aljazeera.net, encyclopédie, lu)",
+  "Position sunnite : les Compagnons ont fait un ijtihad, on les respecte tous et on se tait sur leurs différends : principe classique d'Ahl as-Sunna (non cité mot à mot à l'écran)",
+  "« إِنَّ ابْنِي هَذَا سَيِّدٌ، وَلَعَلَّ اللَّهَ أَنْ يُصْلِحَ بِهِ بَيْنَ فِئَتَيْنِ عَظِيمَتَيْنِ مِنَ الْمُسْلِمِينَ » (Abu Bakra) : al-Bukhari n° 2704 (lu sur sunnah.com) — accompli par la paix d'al-Hasan",
+  "Martyre : Ramadan 40 H, à Kufa, frappé à l'aube en sortant réveiller les gens pour la prière du Fajr, par 'Abd ar-Rahman ibn Muljam (khariji) : fait consensuel (aljazeera.net, lu). Le nom et le groupe du meurtrier ne sont pas dits à l'oral",
+  "Hira : « كَانَ عَلَى حِرَاءٍ هُوَ وَأَبُو بَكْرٍ، وَعُمَرُ، وَعُثْمَانُ، وَعَلِيٌّ، وَطَلْحَةُ، وَالزُّبَيْرُ… اهْدَأْ فَمَا عَلَيْكَ إِلَّا نَبِيٌّ، أَوْ صِدِّيقٌ، أَوْ شَهِيدٌ » (Abu Hurayra) : Muslim n° 2417 — sahih (lu : surahquran.com 15988 ; hadeethenc 65699)"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'ALI · ÉPISODE 6/6",
+   "arabic": "عَلِيُّ بْنُ أَبِي طَالِبٍ رَضِيَ اللهُ عَنْهُ",
+   "title": "Le quatrième calife",
+   "subtitle": "Un homme de prière, jusqu'au bout",
+   "narration": "Quatrième calife, martyr à l'heure de la prière : voici la fin de l'histoire de 'Ali, qu'Allah l'agrée.",
+   "tts": "Quatrième calife, martyr à l'heure de la prière : voici la fin de l'histoire de 'Ali, qu'Allah l'agrée."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "35 H : après le meurtre injuste de 'Uthman, on prête allégeance à 'Ali",
+   "arabic": "البَيْعَةُ",
+   "narration": "An trente-cinq de l'Hégire : après le meurtre injuste de 'Uthman, qu'Allah l'agrée, Médine prête allégeance à 'Ali.",
+   "tts": "An trente-cinq de l'Hégire : après le meurtre injuste de 'Uthman, qu'Allah l'agrée, Médine prête allégeance à 'Ali."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "Une période d'épreuves et de divergences entre musulmans",
+   "arabic": "الفِتْنَةُ",
+   "narration": "Puis viennent des années d'épreuves et de divergences.",
+   "tts": "Puis viennent des années d'épreuves et de divergences."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "Les Compagnons ont fait un ijtihad : on les respecte tous",
+   "arabic": "اجْتِهَادٌ",
+   "narration": "Les savants sunnites enseignent : chaque Compagnon a fait un ijtihad, un effort sincère. On les respecte tous.",
+   "tts": "Les savants sunnites enseignent : chaque Compagnon a fait un ijtihad, un effort sincère. On les respecte tous."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Par al-Hasan, deux grands groupes de musulmans réconciliés (al-Bukhari 2704)",
+   "arabic": "يُصْلِحُ بِهِ بَيْنَ فِئَتَيْنِ عَظِيمَتَيْنِ مِنَ الْمُسْلِمِينَ",
+   "narration": "Le Prophète, paix et salut sur lui, avait dit d'al-Hasan, qu'Allah l'agrée : peut-être Allah réconciliera par lui deux grands groupes de musulmans. Rapporté par al-Bukhari.",
+   "tts": "Le Prophète, paix et salut sur lui, avait dit d'al-Hasan, qu'Allah l'agrée : peut-être Allah réconciliera par lui deux grands groupes de musulmans. Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "Ramadan 40 H, à Kufa : frappé en sortant pour la prière de l'aube",
+   "arabic": "شَهِيدٌ",
+   "narration": "Ramadan de l'an quarante, à Kufa. 'Ali sort à l'aube pour la prière. Un homme le frappe. Il meurt en martyr.",
+   "tts": "Ramadan de l'an quarante, à Kufa. 'Ali sort à l'aube pour la prière. Un homme le frappe. Il meurt en martyr."
+  },
+  {
+   "type": "quote",
+   "intro": "Sur le mont Hira, le Prophète ﷺ a dit :",
+   "arabic": "اهْدَأْ فَمَا عَلَيْكَ إِلَّا نَبِيٌّ، أَوْ صِدِّيقٌ، أَوْ شَهِيدٌ",
+   "translation": "« Calme-toi : il n'y a sur toi qu'un prophète, un véridique ou un martyr. »",
+   "source": "Rapporté par Muslim (n° 2417)",
+   "decor": "kaaba_loin",
+   "narration": "Sur le mont Hira, la roche trembla sous le Prophète, paix et salut sur lui, avec Abou Bakr, 'Umar, 'Uthman, 'Ali et d'autres, qu'Allah les agrée. Il dit : « Calme-toi : il n'y a sur toi qu'un prophète, un véridique ou un martyr. » Rapporté par Muslim.",
+   "tts": "Sur le mont Hira, la roche trembla sous le Prophète, paix et salut sur lui, avec Abou Bakr, 'Umar, 'Uthman, 'Ali et d'autres, qu'Allah les agrée. Il dit : « Calme-toi : il n'y a sur toi qu'un prophète, un véridique ou un martyr. » Rapporté par Muslim."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "Abou Bakr, 'Umar, 'Uthman, 'Ali : aime-les tous",
+   "arabic": "",
+   "narration": "Quatre califes : aime-les tous. C'est par eux que l'islam est arrivé jusqu'à toi.",
+   "tts": "Quatre califes : aime-les tous. C'est par eux que l'islam est arrivé jusqu'à toi."
+  },
+  {
+   "type": "outro",
+   "next_label": "Fin de la série",
+   "next_title": "Une nouvelle série arrive bientôt",
+   "next_arabic": "جَزَاكُمُ اللهُ خَيْرًا",
+   "cta": "Abonne-toi pour ne pas la rater",
+   "narration": "La série des Compagnons se termine : merci de l'avoir suivie ! Une nouvelle série arrive bientôt, abonne-toi !",
+   "tts": "La série des Compagnons se termine : merci de l'avoir suivie ! Une nouvelle série arrive bientôt, abonne-toi !"
+  }
+ ]
+}

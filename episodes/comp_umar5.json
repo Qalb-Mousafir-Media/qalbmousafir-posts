@@ -6,8 +6,8 @@
  "sources": [
   "Le rêve du puits : « فَلَمْ أَرَ عَبْقَرِيًّا يَفْرِي فَرِيَّهُ حَتَّى رَوِيَ النَّاسُ وَضَرَبُوا بِعَطَنٍ » : al-Bukhari n° 3682 (d'après 'Abdallah ibn 'Umar) ; aussi Muslim n° 2393 (non relu). Lu sur sunnah.com. Les commentateurs y voient la longueur et l'étendue de son califat (lecture classique, non dite à l'oral)",
   "Expansion (Cham, Irak, Perse, Égypte) sous son califat : faits historiques consensuels. Annonce : « لَتُنْفِقُنَّ كُنُوزَهُمَا فِي سَبِيلِ اللَّهِ » (les trésors de Kisra et de César) : al-Bukhari n° 3618 (Abu Hurayra), lu sur sunnah.com ; non utilisé à l'oral (coupé pour le budget de mots), possible ajout",
-  "Jérusalem : reddition en l'an 15 (Sayf ibn 'Umar, suivi par Ibn Kathir) ou 16 (Abu Ma'shar, Ya'qub ibn Sufyan…), condition de la venue du calife, voyage de 'Umar par al-Jabiya, sécurité (aman) accordée aux habitants : Ibn Kathir, al-Bidaya wa an-Nihaya, « فتح بيت المقدس على يدي عمر » (lu sur ar.wikisource). Récit principal de Sayf ibn 'Umar (faible) : présenté à l'oral comme « selon les historiens », sans détail",
-  "Le gué : « إِنَّا كُنَّا أَذَلَّ قَوْمٍ فَأَعَزَّنَا اللهُ بِالإِسْلَامِ، فَمَهْمَا نَطْلُبِ العِزَّةَ بِغَيْرِ مَا أَعَزَّنَا اللهُ بِهِ أَذَلَّنَا اللهُ » : al-Hakim, al-Mustadrak n° 208 (Tariq ibn Shihab), sahih selon les conditions d'al-Bukhari et Muslim selon al-Hakim, avec l'accord d'adh-Dhahabi (« على شرطهما ») ; « إسناده صحيح » selon les éditeurs ; témoin n° 209 (al-A'mash). Lu sur en.tohed.com et islamicurdubooks.com. Le récit situe la scène en route vers le Cham, pas explicitement à Jérusalem",
+  "Jérusalem : reddition en l'an 15 ou 16 sous le califat de 'Umar, venue de 'Umar et sécurité (aman) accordée aux habitants : faits rapportés par l'ensemble des historiens (Ibn Kathir, al-Bidaya wa an-Nihaya, « فتح بيت المقدس على يدي عمر », lu sur ar.wikisource). Retiré à la relecture du 28/11 : « à condition que le calife vienne », détail du récit de Sayf ibn 'Umar (faible). Aucun détail propre à Sayf n'est dit",
+  "Le gué : « إِنَّا كُنَّا أَذَلَّ قَوْمٍ فَأَعَزَّنَا اللهُ بِالإِسْلَامِ، فَمَهْمَا نَطْلُبِ العِزَّةَ بِغَيْرِ مَا أَعَزَّنَا اللهُ بِهِ أَذَلَّنَا اللهُ » : al-Hakim, al-Mustadrak n° 208 (Tariq ibn Shihab), sahih selon les conditions d'al-Bukhari et Muslim selon al-Hakim, avec l'accord d'adh-Dhahabi (« على شرطهما ») ; « إسناده صحيح » selon les éditeurs ; témoin n° 209 (al-A'mash). Abu 'Ubayda : il n'aimerait pas que les gens du pays le voient ainsi (relu le 28/11 sur en.tohed.com). Lu sur en.tohed.com et islamicurdubooks.com. Le récit situe la scène en route vers le Cham, pas explicitement à Jérusalem",
   "Écartés ou signalés : le chameau à tour de rôle avec le serviteur (absent du récit d'Ibn Kathir, sans chaîne sûre connue) ; le refus de prier dans l'église du Saint-Sépulcre (source tardive, Eutychius, Xe s.) ; la prière de 'Umar et Ka'b près du Rocher (Ahmad n° 261 : da'if selon Darussalam, à cause d'Abu Sinan ; « jayyid » selon Ibn Kathir : contesté, non raconté) ; le texte détaillé de l'« alliance de 'Umar » (al-'Uhda al-'Umariyya, via Sayf : non cité)"
  ],
  "scenes": [
@@ -24,7 +24,7 @@
    "type": "story",
    "decor": "desert_nuit",
    "caption": "Le rêve du puits : 'Umar abreuve tous les gens (al-Bukhari 3682)",
-   "arabic": "فَلَمْ أَرَ عَبْقَرِيًّا يَفْرِي فَرِيَّهُ",
+   "arabic": "حَتَّى رَوِيَ النَّاسُ",
    "narration": "En rêve, le Prophète, paix et salut sur lui, l'avait vu tirer l'eau d'un puits jusqu'à désaltérer tous les gens. Rapporté par al-Bukhari.",
    "tts": "En rêve, le Prophète, paix et salut sur lui, l'avait vu tirer l'eau d'un puits jusqu'à désaltérer tous les gens. Rapporté par al-Bukhari."
   },
@@ -39,10 +39,10 @@
   {
    "type": "story",
    "decor": "desert_aube",
-   "caption": "Jérusalem se rend vers l'an 15 ou 16 ; 'Umar accorde la sécurité (historiens)",
+   "caption": "Jérusalem capitule vers l'an 15 ou 16 ; 'Umar y accorde la sécurité (historiens)",
    "arabic": "",
-   "narration": "Selon les historiens, Jérusalem se rend vers l'an seize, à condition que le calife vienne. 'Umar vient, et accorde la sécurité aux habitants.",
-   "tts": "Selon les historiens, Jérusalem se rend vers l'an seize, à condition que le calife vienne. 'Umar vient, et accorde la sécurité aux habitants."
+   "narration": "Selon les historiens, Jérusalem capitule vers l'an seize. 'Umar s'y rend et accorde la sécurité aux habitants.",
+   "tts": "Selon les historiens, Jérusalem capitule vers l'an seize. 'Umar s'y rend et accorde la sécurité aux habitants."
   },
   {
    "type": "story",
@@ -55,10 +55,10 @@
   {
    "type": "story",
    "decor": "lanterne",
-   "caption": "Abou 'Ubayda : « Les gens du pays te regardent ! »",
+   "caption": "Abou 'Ubayda : « Je n'aimerais pas que les gens du pays te voient ainsi »",
    "arabic": "",
-   "narration": "Abou 'Ubayda, qu'Allah l'agrée, s'inquiète : les gens du pays le regardent !",
-   "tts": "Abou 'Ubayda, qu'Allah l'agrée, s'inquiète : les gens du pays le regardent !"
+   "narration": "Abou 'Ubayda, qu'Allah l'agrée, s'inquiète : les gens du pays vont le voir ainsi !",
+   "tts": "Abou 'Ubayda, qu'Allah l'agrée, s'inquiète : les gens du pays vont le voir ainsi !"
   },
   {
    "type": "quote",

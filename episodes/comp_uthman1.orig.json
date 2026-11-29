@@ -1,0 +1,88 @@
+{
+ "episode": 1,
+ "slug": "comp_uthman1",
+ "series": "Les Compagnons",
+ "title": "'Uthman ibn 'Affan : le riche qui a répondu à l'appel",
+ "sources": [
+  "Lignée : 'Uthman ibn 'Affan ibn Abi al-'As ibn Umayya ibn 'Abd Shams ibn 'Abd Manaf (Banu Umayya, Quraych) ; mère Arwa bint Kurayz, fille d'al-Bayda' (Umm Hakim) bint 'Abd al-Muttalib, tante paternelle du Prophète ﷺ, donc cousine du Prophète ﷺ ; commerçant riche de Quraych : faits généalogiques et historiques consensuels (biographies ; lu sur islamonline.net, notice « عثمان بن عفان ذو النورين »)",
+  "Islam par l'appel d'Abou Bakr : Ibn Ishaq (Sira), « فأسلم على يديه فيما بلغني الزبير بن العوام وعثمان بن عفان وطلحة بن عبيد الله… », cité par Ibn Kathir, al-Bidaya wa an-Nihaya 3/29 (lu sur shamela.ws/book/23708/722). Rapport d'historien, sans isnad (« فيما بلغني ») : présenté comme « ce que rapporte l'historien Ibn Ishaq », pas comme un hadith",
+  "« كُنْتُ مِمَّنِ اسْتَجَابَ لِلَّهِ وَلِرَسُولِهِ… ثُمَّ هَاجَرْتُ هِجْرَتَيْنِ » (paroles de 'Uthman, d'après 'Ubaydullah ibn 'Adi ibn al-Khiyar) : al-Bukhari n° 3927 (Manaqib al-Ansar), sahih (lu sur hadithprophet.com/hadith-34587.html). Les deux hijras = Abyssinie puis Médine : fait historique consensuel",
+  "La pudeur de 'Uthman (annonce de l'épisode 4) : Muslim n° 2401 et 2402, sahih"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'UTHMAN · ÉPISODE 1/6",
+   "arabic": "عُثْمَانُ بْنُ عَفَّانَ رَضِيَ اللهُ عَنْهُ",
+   "title": "'Uthman ibn 'Affan",
+   "subtitle": "Le riche commerçant qui a répondu à l'appel",
+   "narration": "L'un des hommes les plus riches de La Mecque a tout mis au service de l'islam. Voici 'Uthman ibn 'Affan, qu'Allah l'agrée.",
+   "tts": "L'un des hommes les plus riches de La Mecque a tout mis au service de l'islam. Voici 'Uthman ibn 'Affan, qu'Allah l'agrée."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "La Mecque : 'Uthman naît chez les Banu Umayya, un grand clan de Quraych",
+   "arabic": "بَنُو أُمَيَّةَ",
+   "narration": "'Uthman naît à La Mecque, chez les Banu Umayya, un grand clan de Quraych. Sa mère est une cousine du Prophète, paix et salut sur lui.",
+   "tts": "'Uthman naît à La Mecque, chez les Banu Umayya, un grand clan de Quraych. Sa mère est une cousine du Prophète, paix et salut sur lui."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Commerçant, il devient riche et respecté",
+   "arabic": "التِّجَارَةُ",
+   "narration": "Devenu commerçant, il est riche, généreux et respecté.",
+   "tts": "Devenu commerçant, il est riche, généreux et respecté."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "Parmi les premiers à répondre à l'appel d'Abou Bakr (Ibn Ishaq, historien)",
+   "arabic": "أَسْلَمَ عَلَى يَدَيْ أَبِي بَكْرٍ",
+   "narration": "Quand Abou Bakr, qu'Allah l'agrée, appelle ses proches de confiance à l'islam, 'Uthman est parmi les premiers à répondre, rapporte l'historien Ibn Ishaq.",
+   "tts": "Quand Abou Bakr, qu'Allah l'agrée, appelle ses proches de confiance à l'islam, 'Uthman est parmi les premiers à répondre, rapporte l'historien Ibn Ishaq."
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "« J'étais de ceux qui ont répondu à Allah et à Son Messager ﷺ » (al-Bukhari 3927)",
+   "arabic": "كُنْتُ مِمَّنِ اسْتَجَابَ لِلَّهِ وَلِرَسُولِهِ",
+   "narration": "Des années plus tard, il dira : « J'étais de ceux qui ont répondu à Allah et à Son Messager, paix et salut sur lui. » Rapporté par al-Bukhari.",
+   "tts": "Des années plus tard, il dira : « J'étais de ceux qui ont répondu à Allah et à Son Messager, paix et salut sur lui. » Rapporté par al-Bukhari."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "« Puis j'ai émigré deux fois » : en Abyssinie, puis à Médine (al-Bukhari 3927)",
+   "arabic": "ثُمَّ هَاجَرْتُ هِجْرَتَيْنِ",
+   "narration": "Il ajoute : « Puis j'ai émigré deux fois » : en Abyssinie, puis à Médine.",
+   "tts": "Il ajoute : « Puis j'ai émigré deux fois » : en Abyssinie, puis à Médine."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "Sa qualité la plus connue : al-haya', la pudeur",
+   "arabic": "الحَيَاءُ",
+   "narration": "Sa qualité la plus connue : al-haya', la pudeur. Une pudeur que même les anges respectent : nous y reviendrons.",
+   "tts": "Sa qualité la plus connue : al-haya', la pudeur. Une pudeur que même les anges respectent : nous y reviendrons."
+  },
+  {
+   "type": "story",
+   "decor": "medine_nuit",
+   "caption": "Sa fortune ne l'a pas éloigné d'Allah : il l'a mise à Son service",
+   "arabic": "",
+   "narration": "Sa fortune ne l'a pas éloigné d'Allah : il l'a mise à Son service. Et toi, ce que tu possèdes, à quoi le fais-tu servir ?",
+   "tts": "Sa fortune ne l'a pas éloigné d'Allah : il l'a mise à Son service. Et toi, ce que tu possèdes, à quoi le fais-tu servir ?"
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Dhu an-Nurayn, l'homme aux deux lumières",
+   "next_arabic": "ذُو النُّورَيْنِ",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : pourquoi on l'appelle Dhu an-Nurayn, l'homme aux deux lumières. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : pourquoi on l'appelle Dhu an-Nurayn, l'homme aux deux lumières. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}

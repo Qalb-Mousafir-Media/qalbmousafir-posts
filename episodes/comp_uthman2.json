@@ -6,7 +6,7 @@
  "sources": [
   "Mariage avec Ruqayya puis, après sa mort, avec Umm Kulthum (en l'an 3 ; elle meurt en l'an 9), d'où le surnom Dhu an-Nurayn : faits historiques consensuels (lu sur islamonline.net, notice « عثمان بن عفان ذو النورين »)",
   "Émigration en Abyssinie puis à Médine : al-Bukhari n° 3927 (« ثُمَّ هَاجَرْتُ هِجْرَتَيْنِ ») ; le départ en Abyssinie avec Ruqayya : fait historique consensuel (sira)",
-  "Badr : « كَانَتْ تَحْتَهُ بِنْتُ رَسُولِ اللَّهِ ﷺ وَكَانَتْ مَرِيضَةً… إِنَّ لَكَ أَجْرَ رَجُلٍ مِمَّنْ شَهِدَ بَدْرًا وَسَهْمَهُ » : al-Bukhari n° 3698 (Ibn 'Umar répondant à un homme d'Égypte), sahih (lu sur sunnah.com/bukhari:3698). Le hadith ne nomme pas la fille ; c'est Ruqayya selon les historiens (consensus). Sa mort au moment de Badr : fait historique",
+  "Badr : « كَانَتْ تَحْتَهُ بِنْتُ رَسُولِ اللَّهِ ﷺ وَكَانَتْ مَرِيضَةً… إِنَّ لَكَ أَجْرَ رَجُلٍ مِمَّنْ شَهِدَ بَدْرًا وَسَهْمَهُ » : al-Bukhari n° 3698 (Ibn 'Umar répondant à un homme d'Égypte), sahih (lu sur sunnah.com/bukhari:3698). Le hadith ne nomme pas la fille ; c'est Ruqayya selon les historiens (consensus). Sa mort au moment de Badr : fait historique. Dans le script, le nom de Ruqayya et sa mort sont attribués aux historiens (« selon les historiens »), pas au hadith",
   "« نِلْتُ صِهْرَ رَسُولِ اللَّهِ ﷺ » (paroles de 'Uthman) : al-Bukhari n° 3927, sahih (lu sur hadithprophet.com/hadith-34587.html)"
  ],
  "scenes": [
@@ -38,10 +38,10 @@
   {
    "type": "story",
    "decor": "medine_nuit",
-   "caption": "L'an 2 : l'armée part pour Badr, mais Ruqayya est malade (al-Bukhari 3698)",
+   "caption": "L'an 2 : l'armée part pour Badr, mais son épouse est malade (al-Bukhari 3698)",
    "arabic": "بَدْرٌ",
-   "narration": "En l'an deux de l'Hégire, l'armée part pour Badr. Mais Ruqayya est malade, et 'Uthman reste auprès d'elle.",
-   "tts": "En l'an deux de l'Hégire, l'armée part pour Badr. Mais Ruqayya est malade, et 'Uthman reste auprès d'elle."
+   "narration": "En l'an deux de l'Hégire, l'armée part pour Badr. Mais son épouse est malade, et 'Uthman reste auprès d'elle.",
+   "tts": "En l'an deux de l'Hégire, l'armée part pour Badr. Mais son épouse est malade, et 'Uthman reste auprès d'elle."
   },
   {
    "type": "quote",
@@ -55,10 +55,10 @@
   {
    "type": "story",
    "decor": "lanterne",
-   "caption": "Ruqayya meurt ; 'Uthman épouse ensuite sa sœur, Umm Kulthum",
+   "caption": "Ruqayya meurt (selon les historiens) ; 'Uthman épouse ensuite sa sœur, Umm Kulthum",
    "arabic": "أُمُّ كُلْثُومٍ",
-   "narration": "Ruqayya meurt à ce moment-là. Plus tard, 'Uthman épouse sa sœur, Umm Kulthum, qu'Allah l'agrée.",
-   "tts": "Ruqayya meurt à ce moment-là. Plus tard, 'Uthman épouse sa sœur, Umm Kulthum, qu'Allah l'agrée."
+   "narration": "Ruqayya meurt à ce moment-là, selon les historiens. Plus tard, 'Uthman épouse sa sœur, Umm Kulthum, qu'Allah l'agrée.",
+   "tts": "Ruqayya meurt à ce moment-là, selon les historiens. Plus tard, 'Uthman épouse sa sœur, Umm Kulthum, qu'Allah l'agrée."
   },
   {
    "type": "story",

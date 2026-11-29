@@ -38,10 +38,10 @@
   {
    "type": "story",
    "decor": "parchemin",
-   "caption": "'Abd ar-Rahman ibn 'Awf termine la prière, une prière courte",
+   "caption": "'Umar fait avancer 'Abd ar-Rahman ibn 'Awf, qui dirige une prière courte",
    "arabic": "صَلَاةً خَفِيفَةً",
-   "narration": "Il prend la main de 'Abd ar-Rahman ibn 'Awf, qu'Allah l'agrée, qui termine par une prière courte.",
-   "tts": "Il prend la main de 'Abd ar-Rahman ibn 'Awf, qu'Allah l'agrée, qui termine par une prière courte."
+   "narration": "Il fait avancer 'Abd ar-Rahman ibn 'Awf, qu'Allah l'agrée, qui dirige une prière courte.",
+   "tts": "Il fait avancer 'Abd ar-Rahman ibn 'Awf, qu'Allah l'agrée, qui dirige une prière courte."
   },
   {
    "type": "story",
@@ -81,8 +81,8 @@
    "decor": "desert_nuit",
    "caption": "Enterré près du Prophète ﷺ et d'Abou Bakr",
    "arabic": "",
-   "narration": "Il est enterré près du Prophète, paix et salut sur lui, et d'Abou Bakr, qu'Allah l'agrée. Demande une belle fin.",
-   "tts": "Il est enterré près du Prophète, paix et salut sur lui, et d'Abou Bakr, qu'Allah l'agrée. Demande une belle fin."
+   "narration": "Il est enterré près du Prophète, paix et salut sur lui, et d'Abou Bakr, qu'Allah l'agrée. Demande à Allah une belle fin.",
+   "tts": "Il est enterré près du Prophète, paix et salut sur lui, et d'Abou Bakr, qu'Allah l'agrée. Demande à Allah une belle fin."
   },
   {
    "type": "outro",

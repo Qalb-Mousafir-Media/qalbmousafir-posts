@@ -1,0 +1,92 @@
+{
+ "episode": 3,
+ "slug": "comp_ali3",
+ "series": "Les Compagnons",
+ "title": "'Ali à Khaybar : l'étendard",
+ "sources": [
+  "« لَأُعْطِيَنَّ الرَّايَةَ غَدًا رَجُلًا يُحِبُّ اللَّهَ وَرَسُولَهُ، وَيُحِبُّهُ اللَّهُ وَرَسُولُهُ، يَفْتَحُ اللَّهُ عَلَى يَدَيْهِ » (Sahl ibn Sa'd) : al-Bukhari n° 4210, Muslim n° 2406 — sahih, muttafaq 'alayh (lu : sunnah.com/muslim:2406 ; surahquran.com 14403 et 14405 ; hadeethenc 3409)",
+  "Attention : al-Bukhari n° 3701 (même hadith de Sahl, Fada'il as-Sahaba) n'a PAS la phrase « يُحِبُّ اللَّهَ وَرَسُولَهُ » (vérifié sur sunnah.com/bukhari:3701) ; elle est dans al-Bukhari 4210 (Sahl) et 3702 (Salama ibn al-Akwa' : « يُحِبُّهُ اللَّهُ وَرَسُولُهُ », lu sur en.tohed.com)",
+  "« فَبَاتَ النَّاسُ يَدُوكُونَ لَيْلَتَهُمْ أَيُّهُمْ يُعْطَاهَا » : Muslim 2406 (lu sur surahquran.com 14403)",
+  "'Ali souffre des yeux (« يَشْتَكِي عَيْنَيْهِ » ; « وَكَانَ بِهِ رَمَدٌ », al-Bukhari 3702), le Prophète ﷺ met de sa salive dans ses yeux et invoque, guérison complète : al-Bukhari 3701, Muslim 2406 (lu)",
+  "Inviter d'abord à l'islam ; « فَوَاللَّهِ لَأَنْ يَهْدِيَ اللَّهُ بِكَ رَجُلًا وَاحِدًا… حُمْرُ النَّعَمِ » : al-Bukhari 3701, Muslim 2406 (lu sur sunnah.com)",
+  "Victoire par ses mains : al-Bukhari 3702 (lu) ; Khaybar en l'an 7 de l'Hégire : fait consensuel",
+  "Récits non retenus : la porte de Khaybar soulevée par 'Ali (chaînes faibles selon les spécialistes ; non vérifié en ligne, donc non raconté), détails du duel"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "'ALI · ÉPISODE 3/6",
+   "arabic": "لَأُعْطِيَنَّ الرَّايَةَ غَدًا",
+   "title": "L'étendard de Khaybar",
+   "subtitle": "Un homme qui aime Allah et Son Messager",
+   "narration": "Toute une nuit, les Compagnons se demandent : qui recevra l'étendard demain ? Ce sera 'Ali, qu'Allah l'agrée.",
+   "tts": "Toute une nuit, les Compagnons se demandent : qui recevra l'étendard demain ? Ce sera 'Ali, qu'Allah l'agrée."
+  },
+  {
+   "type": "story",
+   "decor": "desert_aube",
+   "caption": "An 7 de l'Hégire : devant les forteresses de Khaybar",
+   "arabic": "خَيْبَرُ",
+   "narration": "An sept de l'Hégire, devant les forteresses de Khaybar. Le Prophète, paix et salut sur lui, annonce :",
+   "tts": "An sept de l'Hégire, devant les forteresses de Khaybar. Le Prophète, paix et salut sur lui, annonce :"
+  },
+  {
+   "type": "quote",
+   "intro": "Le Prophète ﷺ a dit :",
+   "arabic": "لَأُعْطِيَنَّ الرَّايَةَ غَدًا رَجُلًا يُحِبُّ اللَّهَ وَرَسُولَهُ، وَيُحِبُّهُ اللَّهُ وَرَسُولُهُ، يَفْتَحُ اللَّهُ عَلَى يَدَيْهِ",
+   "translation": "« Demain, je donnerai l'étendard à un homme qui aime Allah et Son Messager, et qu'Allah et Son Messager aiment. Allah donnera la victoire par ses mains. »",
+   "source": "Rapporté par al-Bukhari (n° 4210) et Muslim (n° 2406)",
+   "narration": "« Demain, je donnerai l'étendard à un homme qui aime Allah et Son Messager, et qu'Allah et Son Messager aiment. Allah donnera la victoire par ses mains. » Rapporté par al-Bukhari et Muslim.",
+   "tts": "« Demain, je donnerai l'étendard à un homme qui aime Allah et Son Messager, et qu'Allah et Son Messager aiment. Allah donnera la victoire par ses mains. » Rapporté par al-Bukhari et Muslim."
+  },
+  {
+   "type": "story",
+   "decor": "lanterne",
+   "caption": "« Les gens passèrent la nuit à se demander qui la recevrait » (Muslim 2406)",
+   "arabic": "يَدُوكُونَ لَيْلَتَهُمْ",
+   "narration": "Toute la nuit, chacun espère être cet homme.",
+   "tts": "Toute la nuit, chacun espère être cet homme."
+  },
+  {
+   "type": "story",
+   "decor": "traces_sable",
+   "caption": "« Où est 'Ali ? » On répond : il souffre des yeux (al-Bukhari 3701)",
+   "arabic": "يَشْتَكِي عَيْنَيْهِ",
+   "narration": "Au matin, il demande : « Où est 'Ali ? » On lui répond qu'il souffre des yeux.",
+   "tts": "Au matin, il demande : « Où est 'Ali ? » On lui répond qu'il souffre des yeux."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Il met de sa salive dans ses yeux, invoque pour lui : 'Ali guérit",
+   "arabic": "",
+   "narration": "Le Prophète, paix et salut sur lui, met de sa salive dans ses yeux et invoque pour lui. 'Ali guérit, comme s'il n'avait jamais eu mal. Il reçoit l'étendard.",
+   "tts": "Le Prophète, paix et salut sur lui, met de sa salive dans ses yeux et invoque pour lui. 'Ali guérit, comme s'il n'avait jamais eu mal. Il reçoit l'étendard."
+  },
+  {
+   "type": "story",
+   "decor": "desert_nuit",
+   "caption": "« Qu'Allah guide par toi un seul homme vaut mieux pour toi que les chameaux roux »",
+   "arabic": "لَأَنْ يَهْدِيَ اللَّهُ بِكَ رَجُلًا وَاحِدًا",
+   "narration": "Il lui demande d'inviter d'abord à l'islam : « Qu'Allah guide par toi un seul homme vaut mieux pour toi que les chameaux roux. »",
+   "tts": "Il lui demande d'inviter d'abord à l'islam : « Qu'Allah guide par toi un seul homme vaut mieux pour toi que les chameaux roux. »"
+  },
+  {
+   "type": "story",
+   "decor": "parchemin",
+   "caption": "Allah donne la victoire par ses mains (al-Bukhari 3702)",
+   "arabic": "",
+   "narration": "Allah donne la victoire par ses mains. Ta plus belle victoire, c'est un cœur guidé vers Allah.",
+   "tts": "Allah donne la victoire par ses mains. Ta plus belle victoire, c'est un cœur guidé vers Allah."
+  },
+  {
+   "type": "outro",
+   "next_label": "Prochain épisode",
+   "next_title": "Comme Harun pour Moussa",
+   "next_arabic": "بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى",
+   "cta": "Abonne-toi pour ne pas le rater",
+   "narration": "Prochain épisode : la parole qui consola 'Ali pour toujours. Abonne-toi pour ne pas le rater !",
+   "tts": "Prochain épisode : la parole qui consola 'Ali pour toujours. Abonne-toi pour ne pas le rater !"
+  }
+ ]
+}
