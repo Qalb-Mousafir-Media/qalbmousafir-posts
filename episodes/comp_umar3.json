@@ -49,32 +49,32 @@
    "arabic": "وَالَّذِي نَفْسِي بِيَدِهِ، مَا لَقِيَكَ الشَّيْطَانُ سَالِكًا فَجًّا قَطُّ إِلَّا سَلَكَ فَجًّا غَيْرَ فَجِّكَ",
    "translation": "« Par Celui qui tient mon âme en Sa main, jamais le Shaytan ne te croise sur un chemin sans en prendre un autre. »",
    "source": "Rapporté par al-Bukhari (n° 3683) et Muslim (n° 2396)",
-   "narration": "Il lui dit : « Par Celui qui tient mon âme en Sa main, jamais le Shaytan ne te croise sur un chemin sans en prendre un autre. » Rapporté par al-Bukhari et Muslim.",
-   "tts": "Il lui dit : « Par Celui qui tient mon âme en Sa main, jamais le Shaytan ne te croise sur un chemin sans en prendre un autre. » Rapporté par al-Bukhari et Muslim."
-  },
-  {
-   "type": "story",
-   "decor": "traces_sable",
-   "caption": "Un honneur, pas une infaillibilité : 'Umar restait un homme",
-   "arabic": "",
-   "narration": "Un honneur d'Allah, pas une infaillibilité.",
-   "tts": "Un honneur d'Allah, pas une infaillibilité."
+   "narration": "Le Prophète, paix et salut sur lui, répond : « Par Celui qui tient mon âme en Sa main, jamais le Shaytan ne te croise sur un chemin sans en prendre un autre. » Rapporté par al-Bukhari et Muslim.",
+   "tts": "Le Prophète, paix et salut sur lui, répond : « Par Celui qui tient mon âme en Sa main, jamais le Shaytan ne te croise sur un chemin sans en prendre un autre. » Rapporté par al-Bukhari et Muslim."
   },
   {
    "type": "story",
    "decor": "kaaba_loin",
-   "caption": "« J'ai été en accord avec mon Seigneur sur trois choses » (al-Bukhari 402)",
+   "caption": "« En accord avec mon Seigneur sur trois choses » : Maqam, voile, avertissement (al-Bukhari 402)",
    "arabic": "وَافَقْتُ رَبِّي فِي ثَلَاثٍ",
-   "narration": "'Umar dira : « J'ai été en accord avec mon Seigneur sur trois choses. » Comme prier près de la station d'Ibrahim, paix sur lui : le verset est ensuite descendu. Rapporté par al-Bukhari.",
-   "tts": "'Umar dira : « J'ai été en accord avec mon Seigneur sur trois choses. » Comme prier près de la station d'Ibrahim, paix sur lui : le verset est ensuite descendu. Rapporté par al-Bukhari."
+   "narration": "'Umar dira : « J'ai été en accord avec mon Seigneur sur trois choses. » Rapporté par al-Bukhari.",
+   "tts": "'Umar dira : « J'ai été en accord avec mon Seigneur sur trois choses. » Rapporté par al-Bukhari."
   },
   {
    "type": "story",
    "decor": "desert_aube",
-   "caption": "Coran 2:125 ; les deux autres : le voile, et un avertissement (Coran 66:5)",
+   "caption": "Coran 2:125 : « Prenez la station d'Ibrahim comme lieu de prière »",
    "arabic": "وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى",
-   "narration": "Toi aussi, choisis le vrai, même quand c'est difficile.",
-   "tts": "Toi aussi, choisis le vrai, même quand c'est difficile."
+   "narration": "La première : il souhaitait qu'on prie près de la station d'Ibrahim, paix sur lui. Puis le verset est descendu.",
+   "tts": "La première : il souhaitait qu'on prie près de la station d'Ibrahim, paix sur lui. Puis le verset est descendu."
+  },
+  {
+   "type": "story",
+   "decor": "palmeraie",
+   "caption": "Un honneur d'Allah, pas une infaillibilité",
+   "arabic": "",
+   "narration": "Un honneur d'Allah, pas une infaillibilité. Choisis le vrai, même quand c'est difficile.",
+   "tts": "Un honneur d'Allah, pas une infaillibilité. Choisis le vrai, même quand c'est difficile."
   },
   {
    "type": "outro",

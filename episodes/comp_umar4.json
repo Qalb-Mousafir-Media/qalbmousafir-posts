@@ -17,8 +17,8 @@
    "arabic": "أَمِيرُ المُؤْمِنِينَ",
    "title": "Le calife au vêtement rapiécé",
    "subtitle": "Sa justice et sa simplicité",
-   "narration": "Il dirigeait un État immense, avec trois pièces cousues sur son vêtement. Voici 'Umar calife, qu'Allah l'agrée.",
-   "tts": "Il dirigeait un État immense, avec trois pièces cousues sur son vêtement. Voici 'Umar calife, qu'Allah l'agrée."
+   "narration": "Il dirigeait un État immense, avec trois pièces cousues sur son vêtement. Voici 'Umar, qu'Allah l'agrée, devenu calife.",
+   "tts": "Il dirigeait un État immense, avec trois pièces cousues sur son vêtement. Voici 'Umar, qu'Allah l'agrée, devenu calife."
   },
   {
    "type": "story",
@@ -41,8 +41,8 @@
    "decor": "palmeraie",
    "caption": "Les petits troupeaux d'abord, pas ceux d'Ibn 'Awf et d'Ibn 'Affan (al-Bukhari 3059)",
    "arabic": "رَبَّ الصُّرَيْمَةِ وَرَبَّ الغُنَيْمَةِ",
-   "narration": "Il confie un pâturage à Hunayy : « Laisse entrer ceux qui ont peu de bêtes, mais pas les troupeaux d'Ibn 'Awf et d'Ibn 'Affan », qu'Allah les agrée.",
-   "tts": "Il confie un pâturage à Hunayy : « Laisse entrer ceux qui ont peu de bêtes, mais pas les troupeaux d'Ibn 'Awf et d'Ibn 'Affan », qu'Allah les agrée."
+   "narration": "Il confie un pâturage à Hunayy : qu'il laisse entrer ceux qui ont peu de bêtes, mais pas les troupeaux d'Ibn 'Awf et d'Ibn 'Affan, qu'Allah les agrée.",
+   "tts": "Il confie un pâturage à Hunayy : qu'il laisse entrer ceux qui ont peu de bêtes, mais pas les troupeaux d'Ibn 'Awf et d'Ibn 'Affan, qu'Allah les agrée."
   },
   {
    "type": "story",
@@ -65,8 +65,8 @@
    "decor": "traces_sable",
    "caption": "Le calendrier de l'Hégire, fixé sous son califat (Ibn Kathir ; al-Bukhari 3934)",
    "arabic": "التَّأْرِيخُ الهِجْرِيُّ",
-   "narration": "Sous son califat, vers l'an seize, les Compagnons font aussi partir le calendrier musulman de l'Hégire.",
-   "tts": "Sous son califat, vers l'an seize, les Compagnons font aussi partir le calendrier musulman de l'Hégire."
+   "narration": "Sous son califat, vers l'an seize, les Compagnons choisissent l'Hégire comme début du calendrier musulman.",
+   "tts": "Sous son califat, vers l'an seize, les Compagnons choisissent l'Hégire comme début du calendrier musulman."
   },
   {
    "type": "story",
