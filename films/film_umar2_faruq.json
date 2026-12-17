@@ -17,16 +17,15 @@
  "shots": [
   {
    "id": "s01",
-   "ai_video": true,
    "tts": "Il était contre les musulmans de La Mecque. Puis le Prophète, paix et salut sur lui, a fait une invocation… et tout a changé.",
    "on_screen": "",
    "image": "Aerial view at dusk over the valley of ancient Mecca in the 7th century: low mud-brick and stone houses with flat roofs, narrow dusty lanes, barren dark mountains all around, the Kaaba as a simple cube covered with dark cloth at the center of a small open courtyard, smoke from a few hearths, first stars appearing.",
    "camera": "slow aerial glide forward over the rooftops toward the Kaaba",
    "fx": [
-    "dust",
-    "stars"
+    "dust"
    ],
-   "sfx": "wind"
+   "sfx": "wind",
+   "scene": "mecca_aerial"
   },
   {
    "id": "s02",
@@ -38,10 +37,10 @@
    "image": "Wide painted panorama of a desert mountain ridge above ancient Mecca at twilight, a single path climbing a hill, dramatic sky with golden clouds, large empty space in the upper half of the image for a title.",
    "camera": "slow push-in",
    "fx": [
-    "dust",
-    "light_rays"
+    "dust"
    ],
-   "sfx": "wind"
+   "sfx": "wind",
+   "scene": "ridge_title"
   },
   {
    "id": "s03",
@@ -50,22 +49,21 @@
    "image": "Narrow lane of ancient Mecca at night, mud-brick houses with closed wooden doors, only one small window glowing with warm oil-lamp light, deep blue shadows, quiet and secretive mood.",
    "camera": "slow lateral pan along the lane toward the glowing window",
    "fx": [
-    "lamp_flicker",
     "dust"
    ],
-   "sfx": "night"
+   "sfx": "night",
+   "scene": "night_lane"
   },
   {
    "id": "s04",
-   "tts": "[ar:عُمَرْ|'Umar] est contre eux. Il est allé jusqu'à attacher son beau-frère, [ar:سَعِيدُ بْنُ زَيْدْ|Sa'id ibn Zayd], et sa propre sœur, qu'Allah les agrée, à cause de leur islam. Rapporté par [ar:الْبُخَارِيّ|al-Bukhari].",
+   "tts": "[ar:عُمَرْ|'Umar] s'oppose à eux. Il est allé jusqu'à attacher son beau-frère, [ar:سَعِيدُ بْنُ زَيْدْ|Sa'id ibn Zayd], et sa propre sœur, qu'Allah les agrée, à cause de leur islam. Rapporté par [ar:الْبُخَارِيّ|al-Bukhari].",
    "on_screen": "Il attache son beau-frère et sa sœur, à cause de leur islam (al-Bukhari 3867)",
    "image": "Interior of a simple 7th-century Arabian house at night: a thick coiled rope lying on a woven mat near a wooden pillar, an oil lamp on the floor casting long dramatic shadows, rough plastered walls, tense dark atmosphere, no people.",
    "camera": "slow push-in on the rope",
-   "fx": [
-    "lamp_flicker"
-   ],
+   "fx": [],
    "sfx": "night",
-   "source": "al-Bukhari 3867"
+   "source": "al-Bukhari 3867",
+   "scene": "rope_room"
   },
   {
    "id": "s05",
@@ -73,10 +71,9 @@
    "on_screen": "",
    "image": "The Kaaba in ancient Mecca at night seen from a distance across an empty courtyard, under a vast starry sky with the Milky Way, soft silver starlight falling on the empty courtyard, serene and sacred mood, no people.",
    "camera": "slow tilt up from the Kaaba to the sky",
-   "fx": [
-    "stars"
-   ],
-   "sfx": "night"
+   "fx": [],
+   "sfx": "night",
+   "scene": "kaaba_night"
   },
   {
    "id": "s06",
@@ -85,11 +82,10 @@
    "on_screen": "« Ô Allah, renforce l'islam par celui de ces deux hommes que Tu aimes le plus » (at-Tirmidhi 3681)",
    "image": "Deep night sky full of stars over silhouetted desert mountains, a faint golden glow on the horizon, large calm empty sky in the upper two thirds for calligraphy.",
    "camera": "very slow drift upward",
-   "fx": [
-    "stars"
-   ],
+   "fx": [],
    "sfx": "night",
-   "source": "at-Tirmidhi 3681"
+   "source": "at-Tirmidhi 3681",
+   "scene": "sky_calligraphy"
   },
   {
    "id": "s07",
@@ -98,10 +94,10 @@
    "image": "Two old brass oil lamps standing side by side on a low stone wall at night, the left lamp's flame small and fading into smoke, the right lamp's flame bright and growing, warm glow on the stones, dark desert behind.",
    "camera": "slow push-in toward the right lamp",
    "fx": [
-    "lamp_flicker",
     "embers"
    ],
-   "sfx": "fire"
+   "sfx": "fire",
+   "scene": "two_lamps"
   },
   {
    "id": "s08",
@@ -110,24 +106,23 @@
    "image": "A heavy wooden door of an ancient Arabian house opening slowly onto bright golden dawn light pouring in, dust floating in the beam, the doorway framed by rough mud-brick walls, hopeful mood, no people.",
    "camera": "slow push-in through the doorway into the light",
    "fx": [
-    "light_rays",
     "dust"
    ],
-   "sfx": "wind"
+   "sfx": "wind",
+   "scene": "door_dawn"
   },
   {
    "id": "s09",
-   "ai_video": true,
    "tts": "Une foule se rassemble devant sa maison. On crie : « [ar:عُمَرْ|'Umar] a changé de religion ! »",
    "on_screen": "« 'Umar a changé de religion ! » (al-Bukhari 3865)",
    "image": "High angle view from a flat rooftop looking down into a dusty lane of ancient Mecca in daylight, a dense agitated crowd of small faceless silhouettes in traditional clothing gathered in front of a mud-brick house door, raised arms, dust in the air, harsh midday light.",
    "camera": "handheld-like slow move along the rooftop edge looking down",
    "fx": [
-    "dust",
-    "heat"
+    "dust"
    ],
    "sfx": "crowd",
-   "source": "al-Bukhari 3865"
+   "source": "al-Bukhari 3865",
+   "scene": "crowd_high"
   },
   {
    "id": "s10",
@@ -139,7 +134,8 @@
     "dust"
    ],
    "sfx": "crowd",
-   "source": "al-Bukhari 3865"
+   "source": "al-Bukhari 3865",
+   "scene": "rooftop_pov"
   },
   {
    "id": "s11",
@@ -151,7 +147,8 @@
     "dust"
    ],
    "sfx": "crowd",
-   "source": "al-Bukhari 3865"
+   "source": "al-Bukhari 3865",
+   "scene": "notable_back"
   },
   {
    "id": "s12",
@@ -162,7 +159,8 @@
    "fx": [
     "dust"
    ],
-   "sfx": "wind"
+   "sfx": "wind",
+   "scene": "lane_empty"
   },
   {
    "id": "s13",
@@ -172,11 +170,14 @@
    "image": "An old parchment scroll unrolled on a wooden desk beside a reed pen, an inkwell and an oil lamp, warm candle-like light, the parchment surface blank and clean for writing, cozy scholarly atmosphere.",
    "camera": "slow top-down push-in on the parchment",
    "fx": [
-    "lamp_flicker",
     "dust"
    ],
    "sfx": "fire",
-   "source": "al-Bukhari 3684"
+   "source": "al-Bukhari 3684",
+   "scene": "parchment_desk",
+   "ar_style": "ink",
+   "ar_y": 760,
+   "no_scrim": true
   },
   {
    "id": "s14",
@@ -185,24 +186,22 @@
    "on_screen": "Al-Faruq : celui qui sépare le vrai du faux",
    "image": "Vast desert at the exact moment of dawn: the sky split sharply into deep night with stars on the left and bright golden sunrise on the right, a clear line of light crossing the dunes, majestic and symbolic.",
    "camera": "slow lateral pan from night to day",
-   "fx": [
-    "stars",
-    "light_rays"
-   ],
-   "sfx": "wind"
+   "fx": [],
+   "sfx": "wind",
+   "scene": "dawn_split",
+   "no_scrim": true
   },
   {
    "id": "s15",
-   "ai_video": true,
    "tts": "Par un seul cœur sincère, Allah peut renforcer toute une communauté. Et le tien ?",
    "on_screen": "Par un seul cœur sincère, Allah peut renforcer toute une communauté",
    "image": "Night scene: one glowing brass oil lamp lighting a row of other unlit lamps one after another on a long stone wall, the flames spreading warm golden light along the wall, stars above, hopeful mood.",
    "camera": "slow lateral track along the lamps as they light up",
    "fx": [
-    "lamp_flicker",
     "embers"
    ],
-   "sfx": "fire"
+   "sfx": "fire",
+   "scene": "lamps_row"
   },
   {
    "id": "s16",
@@ -213,10 +212,10 @@
    "image": "A sandy path in the desert at night splitting into two diverging paths, one lit by moonlight, the other fading into darkness, mysterious wind-blown sand, crescent moon, empty space in the upper half for text.",
    "camera": "slow push-in toward the fork",
    "fx": [
-    "dust",
-    "stars"
+    "dust"
    ],
-   "sfx": "wind"
+   "sfx": "wind",
+   "scene": "fork_paths"
   }
  ]
 }

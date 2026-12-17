@@ -1,0 +1,211 @@
+{
+ "slug": "film_umar2_faruq_ar",
+ "series": "الصَّحَابَةُ",
+ "episode": "'Umar 2/6",
+ "title": "عُمَرُ الفَارُوقُ: الرَّجُلُ الَّذِي أَعَزَّ اللَّهُ بِهِ الإِسْلَامَ",
+ "language": "ar",
+ "style": "Painted storybook illustration, warm gouache and watercolor textures, soft golden light, rich ochre, sand, indigo and deep teal palette, gentle film grain, cinematic composition, vertical 9:16, 7th-century Arabian Peninsula, no text, no letters, no writing, no logos. Any people are tiny distant silhouettes or seen from behind, faceless, no facial features, modest traditional Arabian clothing. No religious figures shown. No statues, no idols, no figurines, no carved figures. No animals with visible faces.",
+ "sources": [
+  "Invocation « اللَّهُمَّ أَعِزَّ الإِسْلَامَ بِأَحَبِّ هَذَيْنِ الرَّجُلَيْنِ إِلَيْكَ » et « وَكَانَ أَحَبَّهُمَا إِلَيْهِ عُمَرُ » : at-Tirmidhi n° 3681 (« hasan sahih gharib » selon at-Tirmidhi ; sahih selon al-Albani, Sahih at-Tirmidhi ; hasan selon Darussalam ; renforcé par ses témoins selon Ibn Hajar) ; Ahmad n° 5696 (« فَكَانَ أَحَبُّهُمَا إِلَى اللهِ عُمَرَ بْنَ الخَطَّابِ »)",
+  "Sa'id ibn Zayd attaché par 'Umar avec la sœur de 'Umar (Fatima bint al-Khattab selon Ibn Hajar) à cause de leur islam : al-Bukhari n° 3867 (et n° 3862)",
+  "La foule devant la maison de 'Umar (« صَبَا عُمَرُ »), 'Abdallah ibn 'Umar enfant sur le toit, protection d'al-'As ibn Wa'il : al-Bukhari n° 3865 (et n° 3864)",
+  "Ibn Mas'ud : « مَا زِلْنَا أَعِزَّةً مُنْذُ أَسْلَمَ عُمَرُ » : al-Bukhari n° 3684 (et n° 3863)",
+  "Surnom al-Faruq : établi ; les rapports divergent sur qui l'a employé en premier (al-Zuhri chez Ibn Sa'd et at-Tabari : les gens du Livre). L'attribution du surnom au Prophète ﷺ n'est pas retenue (chaînes très faibles)",
+  "Récits détaillés de la conversion (sœur, sourate Taha, etc.) : aucune chaîne sûre — non présentés (islamqa n° 327548)"
+ ],
+ "representation": "Jamais le Prophète ﷺ ni les Compagnons à l'image : suggérés par la caméra (point de vue), la lumière ou des objets. Foules = silhouettes lointaines sans visage.",
+ "shots": [
+  {
+   "id": "s01",
+   "tts": "كَانَ خَصْمًا لِلْمُسْلِمِينَ فِي مَكَّةَ. ثُمَّ دَعَا النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ دَعْوَةً… فَتَغَيَّرَ كُلُّ شَيْءٍ.",
+   "image": "Aerial view at dusk over the valley of ancient Mecca in the 7th century: low mud-brick and stone houses with flat roofs, narrow dusty lanes, barren dark mountains all around, the Kaaba as a simple cube covered with dark cloth at the center of a small open courtyard, smoke from a few hearths, first stars appearing.",
+   "camera": "slow aerial glide forward over the rooftops toward the Kaaba",
+   "fx": [
+    "dust"
+   ],
+   "sfx": "wind",
+   "scene": "mecca_aerial"
+  },
+  {
+   "id": "s02",
+   "tts": "عُمَرُ بْنُ الخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ.",
+   "title": true,
+   "on_screen_ar": "عُمَرُ الفَارُوقُ رَضِيَ اللَّهُ عَنْهُ",
+   "pill": "عُمَرُ · الحَلْقَةُ ٢ مِنْ ٦",
+   "image": "Wide painted panorama of a desert mountain ridge above ancient Mecca at twilight, a single path climbing a hill, dramatic sky with golden clouds, large empty space in the upper half of the image for a title.",
+   "camera": "slow push-in",
+   "fx": [
+    "dust"
+   ],
+   "sfx": "wind",
+   "scene": "ridge_title",
+   "title_text": "",
+   "title_sub": "الرَّجُلُ الَّذِي أَعَزَّ اللَّهُ بِهِ الإِسْلَامَ"
+  },
+  {
+   "id": "s03",
+   "tts": "مَكَّةُ، فِي أَوَّلِ الإِسْلَامِ. المُسْلِمُونَ قِلَّةٌ… وَكَثِيرًا مَا يُخْفُونَ إِسْلَامَهُمْ.",
+   "image": "Narrow lane of ancient Mecca at night, mud-brick houses with closed wooden doors, only one small window glowing with warm oil-lamp light, deep blue shadows, quiet and secretive mood.",
+   "camera": "slow lateral pan along the lane toward the glowing window",
+   "fx": [
+    "dust"
+   ],
+   "sfx": "night",
+   "scene": "night_lane"
+  },
+  {
+   "id": "s04",
+   "tts": "وَكَانَ عُمَرُ يُعَارِضُهُمْ، حَتَّى إِنَّهُ أَوْثَقَ صِهْرَهُ سَعِيدَ بْنَ زَيْدٍ وَأُخْتَهُ عَلَى الإِسْلَامِ، رَضِيَ اللَّهُ عَنْهُمَا. رَوَاهُ البُخَارِيُّ.",
+   "image": "Interior of a simple 7th-century Arabian house at night: a thick coiled rope lying on a woven mat near a wooden pillar, an oil lamp on the floor casting long dramatic shadows, rough plastered walls, tense dark atmosphere, no people.",
+   "camera": "slow push-in on the rope",
+   "fx": [],
+   "sfx": "night",
+   "source": "البُخَارِيُّ ٣٨٦٧",
+   "scene": "rope_room"
+  },
+  {
+   "id": "s05",
+   "tts": "لَكِنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ دَعَا فَقَالَ:",
+   "image": "The Kaaba in ancient Mecca at night seen from a distance across an empty courtyard, under a vast starry sky with the Milky Way, soft silver starlight falling on the empty courtyard, serene and sacred mood, no people.",
+   "camera": "slow tilt up from the Kaaba to the sky",
+   "fx": [],
+   "sfx": "night",
+   "scene": "kaaba_night"
+  },
+  {
+   "id": "s06",
+   "tts": "اللَّهُمَّ أَعِزَّ الإِسْلَامَ بِأَحَبِّ هَذَيْنِ الرَّجُلَيْنِ إِلَيْكَ: بِأَبِي جَهْلٍ، أَوْ بِعُمَرَ بْنِ الخَطَّابِ. رَوَاهُ التِّرْمِذِيُّ.",
+   "on_screen_ar": "اللَّهُمَّ أَعِزَّ الْإِسْلَامَ بِأَحَبِّ هَذَيْنِ الرَّجُلَيْنِ إِلَيْكَ",
+   "image": "Deep night sky full of stars over silhouetted desert mountains, a faint golden glow on the horizon, large calm empty sky in the upper two thirds for calligraphy.",
+   "camera": "very slow drift upward",
+   "fx": [],
+   "sfx": "night",
+   "source": "التِّرْمِذِيُّ ٣٦٨١",
+   "scene": "sky_calligraphy",
+   "no_subs": true
+  },
+  {
+   "id": "s07",
+   "tts": "وَكَانَ أَحَبَّهُمَا إِلَى اللَّهِ… عُمَرُ.",
+   "image": "Two old brass oil lamps standing side by side on a low stone wall at night, the left lamp's flame small and fading into smoke, the right lamp's flame bright and growing, warm glow on the stones, dark desert behind.",
+   "camera": "slow push-in toward the right lamp",
+   "fx": [
+    "embers"
+   ],
+   "sfx": "fire",
+   "scene": "two_lamps"
+  },
+  {
+   "id": "s08",
+   "tts": "فَأَسْلَمَ. وَكَيْفَ كَانَ ذَلِكَ بِالتَّفْصِيلِ؟ الرِّوَايَاتُ المُفَصَّلَةُ لَا تَصِحُّ أَسَانِيدُهَا. لَكِنَّ مَا يَلِي صَحِيحٌ.",
+   "image": "A heavy wooden door of an ancient Arabian house opening slowly onto bright golden dawn light pouring in, dust floating in the beam, the doorway framed by rough mud-brick walls, hopeful mood, no people.",
+   "camera": "slow push-in through the doorway into the light",
+   "fx": [
+    "dust"
+   ],
+   "sfx": "wind",
+   "scene": "door_dawn"
+  },
+  {
+   "id": "s09",
+   "tts": "فَاجْتَمَعَ النَّاسُ عِنْدَ دَارِهِ، وَقَالُوا: صَبَا عُمَرُ!",
+   "image": "High angle view from a flat rooftop looking down into a dusty lane of ancient Mecca in daylight, a dense agitated crowd of small faceless silhouettes in traditional clothing gathered in front of a mud-brick house door, raised arms, dust in the air, harsh midday light.",
+   "camera": "handheld-like slow move along the rooftop edge looking down",
+   "fx": [
+    "dust"
+   ],
+   "sfx": "crowd",
+   "source": "البُخَارِيُّ ٣٨٦٥",
+   "scene": "crowd_high"
+  },
+  {
+   "id": "s10",
+   "tts": "وَكَانَ ابْنُهُ عَبْدُ اللَّهِ، رَضِيَ اللَّهُ عَنْهُ، غُلَامًا فَوْقَ ظَهْرِ بَيْتِهِمْ، يَنْظُرُ.",
+   "image": "Point of view from behind a low mud-brick rooftop parapet, looking down at a crowd of tiny faceless silhouettes in a dusty lane below, a small wooden toy and a water jug on the rooftop in the foreground, warm afternoon light, sense of a child watching.",
+   "camera": "slow push-in over the parapet",
+   "fx": [
+    "dust"
+   ],
+   "sfx": "crowd",
+   "source": "البُخَارِيُّ ٣٨٦٥",
+   "scene": "rooftop_pov"
+  },
+  {
+   "id": "s11",
+   "tts": "فَجَاءَ رَجُلٌ عَلَيْهِ قَبَاءٌ مِنْ دِيبَاجٍ: العَاصُ بْنُ وَائِلٍ. فَقَالَ: فَأَنَا لَهُ جَارٌ!",
+   "image": "Seen from behind, a tall man wearing a long sleeved silk brocade robe open at the front, with woven ornamental patterns, one arm raised, standing in a dusty lane of ancient Mecca facing a crowd of tiny faceless silhouettes, plain late-afternoon light, his head covered and his face never visible.",
+   "camera": "slow push-in on the brocade cloak",
+   "fx": [
+    "dust"
+   ],
+   "sfx": "crowd",
+   "source": "البُخَارِيُّ ٣٨٦٥",
+   "scene": "notable_back"
+  },
+  {
+   "id": "s12",
+   "tts": "فَتَصَدَّعَ النَّاسُ عَنْهُ.",
+   "image": "The same dusty lane of ancient Mecca now almost empty, dust slowly settling in golden evening light, footprints in the sand in front of a closed wooden door, a few distant silhouettes walking away at the end of the lane.",
+   "camera": "slow pull-back",
+   "fx": [
+    "dust"
+   ],
+   "sfx": "wind",
+   "scene": "lane_empty"
+  },
+  {
+   "id": "s13",
+   "tts": "وَبَعْدَ سَنَوَاتٍ، قَالَ عَبْدُ اللَّهِ بْنُ مَسْعُودٍ، رَضِيَ اللَّهُ عَنْهُ: مَا زِلْنَا أَعِزَّةً مُنْذُ أَسْلَمَ عُمَرُ. رَوَاهُ البُخَارِيُّ.",
+   "on_screen_ar": "مَا زِلْنَا أَعِزَّةً مُنْذُ أَسْلَمَ عُمَرُ",
+   "image": "An old parchment scroll unrolled on a wooden desk beside a reed pen, an inkwell and an oil lamp, warm candle-like light, the parchment surface blank and clean for writing, cozy scholarly atmosphere.",
+   "camera": "slow top-down push-in on the parchment",
+   "fx": [
+    "dust"
+   ],
+   "sfx": "fire",
+   "source": "البُخَارِيُّ ٣٦٨٤",
+   "scene": "parchment_desk",
+   "ar_style": "ink",
+   "ar_y": 760,
+   "no_scrim": true
+  },
+  {
+   "id": "s14",
+   "tts": "وَلُقِّبَ بِالفَارُوقِ: الَّذِي يُفَرِّقُ بَيْنَ الحَقِّ وَالبَاطِلِ.",
+   "on_screen_ar": "الْفَارُوقُ",
+   "image": "Vast desert at the exact moment of dawn: the sky split sharply into deep night with stars on the left and bright golden sunrise on the right, a clear line of light crossing the dunes, majestic and symbolic.",
+   "camera": "slow lateral pan from night to day",
+   "fx": [],
+   "sfx": "wind",
+   "scene": "dawn_split",
+   "no_scrim": true
+  },
+  {
+   "id": "s15",
+   "tts": "بِقَلْبٍ وَاحِدٍ صَادِقٍ، قَدْ يُعِزُّ اللَّهُ أُمَّةً بِأَكْمَلِهَا. فَمَاذَا عَنْ قَلْبِكَ؟",
+   "image": "Night scene: one glowing brass oil lamp lighting a row of other unlit lamps one after another on a long stone wall, the flames spreading warm golden light along the wall, stars above, hopeful mood.",
+   "camera": "slow lateral track along the lamps as they light up",
+   "fx": [
+    "embers"
+   ],
+   "sfx": "fire",
+   "scene": "lamps_row"
+  },
+  {
+   "id": "s16",
+   "outro": true,
+   "tts": "تَابِعْ قَلْبَ مُسَافِرٍ، لِمَزِيدٍ مِنْ قِصَصِ الصَّحَابَةِ، رَضِيَ اللَّهُ عَنْهُمْ.",
+   "on_screen_ar": "رَضِيَ اللَّهُ عَنْهُمْ",
+   "image": "A sandy path in the desert at night splitting into two diverging paths, one lit by moonlight, the other fading into darkness, mysterious wind-blown sand, crescent moon, empty space in the upper half for text.",
+   "camera": "slow push-in toward the fork",
+   "fx": [
+    "dust"
+   ],
+   "sfx": "wind",
+   "scene": "fork_paths",
+   "outro_label": "تَابِعْنَا",
+   "outro_title": "لِمَزِيدٍ مِنْ قِصَصِ الصَّحَابَةِ",
+   "outro_cta": ""
+  }
+ ]
+}

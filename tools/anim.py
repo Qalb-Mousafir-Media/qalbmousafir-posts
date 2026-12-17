@@ -24,6 +24,7 @@ from scipy import signal
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import render as R          # polices, pastille, calligraphie arabe, ornements (même identité visuelle)
+import scenes as SC         # décors peints et animés dessinés en code
 
 W, H, FPS = 1080, 1920, 30
 SR = 48000
@@ -68,22 +69,41 @@ def plain(tts):
     """Texte des sous-titres : noms en français, formule du Prophète en ﷺ (consigne de Karim)."""
     t = re.sub(r"\[ar:[^|\]]+\|([^\]]+)\]", r"\1", tts)
     t = re.sub(r",? paix et salut sur lui,?", " ﷺ", t)
+    t = re.sub(r"\s*صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ", " ﷺ", t)
     return re.sub(r"\s+", " ", t).replace(" ﷺ :", " ﷺ :").strip()
 
-def chunks(text, maxc=34):
-    """Découpe en morceaux de sous-titre (coupure aux ponctuations, ~2 lignes max)."""
-    words, out, cur = text.split(" "), [], []
-    for w in words:
+_WEAK = {"de", "d'un", "d'une", "du", "des", "le", "la", "les", "l'", "un", "une", "à", "au", "aux", "et", "ou", "qu'", "que", "qui",
+         "son", "sa", "ses", "sur", "par", "pour", "dans", "en", "ce", "cette", "ces", "auprès", "depuis", "plus", "très", "a", "est",
+         "the", "of", "a", "an", "to", "and", "by", "his", "her", "in", "on", "at",
+         "فِي", "مِنْ", "عَلَى", "إِلَى", "عَنْ", "وَ", "بِ", "لِ", "ثُمَّ", "أَوْ", "الَّذِي", "قَدْ", "بَيْنَ"}
+
+def chunks(text, maxc=44):
+    """Découpe en sous-titres naturels : coupure aux ponctuations, jamais après un petit mot (« de », « d'un »…)."""
+    clauses, cur = [], []
+    for w in text.split(" "):
         cur.append(w)
-        s = " ".join(cur)
-        if (re.search(r"[.!?…:»]$", w) and len(s) > 12) or len(s) > maxc:
-            if len(s) > maxc and len(cur) > 1:
-                out.append(" ".join(cur[:-1])); cur = [w]
-            else:
-                out.append(s); cur = []
-    if cur:
-        if out and len(" ".join(cur)) < 10: out[-1] += " " + " ".join(cur)
-        else: out.append(" ".join(cur))
+        if re.search(r"[,;:.!?…»،؛؟]$", w):
+            clauses.append(" ".join(cur)); cur = []
+    if cur: clauses.append(" ".join(cur))
+    pieces = []
+    for cl in clauses:                       # une proposition trop longue est coupée au meilleur endroit
+        words = cl.split(" ")
+        while len(" ".join(words)) > maxc and len(words) > 3:
+            best, score = None, 1e9
+            for i in range(2, len(words) - 1):
+                left = " ".join(words[:i])
+                if len(left) > maxc: break
+                sc = abs(len(left) - len(" ".join(words)) / 2) + (100 if words[i - 1].lower().strip("«") in _WEAK else 0)
+                if sc < score: best, score = i, sc
+            best = best or len(words) // 2
+            pieces.append(" ".join(words[:best])); words = words[best:]
+        pieces.append(" ".join(words))
+    out = []
+    for pc in pieces:                        # on regroupe les morceaux courts
+        if out and len(out[-1]) + 1 + len(pc) <= maxc and (len(out[-1]) < 16 or len(pc) < 12):
+            out[-1] += " " + pc
+        else:
+            out.append(pc)
     return out
 
 # ---------------------------------------------------------------- profondeur (MiDaS small)
@@ -156,6 +176,8 @@ class Shot:
         self.cam = camera(spec.get("camera", ""))
         self.fx = set(spec.get("fx", []))
         self.clip = None
+        self.stars = []
+        self.scene = SC.SCENES[spec["scene"]](dur) if spec.get("scene") in SC.SCENES else None
         self.parts = [Particles(k, 110 if k == "dust" else 45) for k in ("dust", "embers") if k in self.fx]
         if clip_path:
             self.clip = self._load_clip(clip_path)
@@ -214,6 +236,13 @@ class Shot:
         if self.clip is not None:
             return self._clip_frame(t, p)
         c = self.cam
+        if self.scene is not None:
+            z = c["z0"] + (c["z1"] - c["z0"]) * p
+            dx = c["x0"] + (c["x1"] - c["x0"]) * p + math.sin(t * 0.7) * 0.002
+            dy = c["y0"] + (c["y1"] - c["y0"]) * p + math.cos(t * 0.53) * 0.0015
+            if c["shake"]:
+                dx += (math.sin(t * 1.9) + 0.5 * math.sin(t * 3.7)) * 0.004; dy += (math.cos(t * 2.3) + 0.5 * math.sin(t * 4.1)) * 0.003
+            return self._overlay(self.scene.render(t, (z, dx, dy)), t, z, None, None)
         z = c["z0"] + (c["z1"] - c["z0"]) * p
         cx = self.BW / 2 + (c["x0"] + (c["x1"] - c["x0"]) * p) * self.BW
         cy = self.BH / 2 + (c["y0"] + (c["y1"] - c["y0"]) * p) * self.BH
@@ -277,9 +306,11 @@ def sub_font(size, ar=False):
     return R.F(R.AMIRI if ar else R.INTER % "Bold", size)
 
 def subtitle_img(text, size=58, max_w=880):
-    """Sous-titre façon TikTok : blanc, contour noir épais ; mots arabes (ﷺ) en Amiri."""
+    """Sous-titre façon TikTok : blanc, contour noir épais ; mots arabes (ﷺ) en Amiri ; ligne arabe de droite à gauche."""
     words = text.split(" ")
-    fl, fa = sub_font(size), sub_font(int(size * 1.1), True)
+    rtl_text = sum(1 for w in words if R.is_ar(w)) * 2 > len(words)
+    if rtl_text: size = int(size * 1.15)
+    fl, fa = sub_font(size), sub_font(int(size * (1.0 if rtl_text else 1.1)), True)
     def wl(w): return (fa if R.is_ar(w) else fl).getlength(w, direction="rtl" if R.is_ar(w) else None)
     sp = fl.getlength(" ")
     lines, cur, cw = [], [], 0
@@ -293,6 +324,7 @@ def subtitle_img(text, size=58, max_w=880):
     d = ImageDraw.Draw(img)
     for i, (ws, lw) in enumerate(lines):
         x, y = (img.width - lw) / 2, 2 * st + i * lh
+        if rtl_text: ws = ws[::-1]
         for w in ws:
             f = fa if R.is_ar(w) else fl
             dy = -int(size * 0.18) if f is fa else 0
@@ -333,26 +365,33 @@ class Texts:
         kind = "title" if sp.get("title") else "outro" if sp.get("outro") else "story"
         self.kind = kind
         if kind == "title":
-            self.items += [(R.pill(sp["pill"]), 330, 0.2, None), (R.arabic_fit(sp["on_screen_ar"], 150, min_scale=0.6), 470, 0.5, "rtl"),
-                           (R.text_block(sp["on_screen"], R.SERIF % "SemiBold", 112, R.CREAM, max_w=900), 640, 1.2, None),
-                           (R.line_ornament(), 740, 1.6, None),
-                           (R.text_block("L'homme par qui Allah a renforcé l'islam", R.INTER % "Medium", 48, R.MUTED, max_w=860), 810, 1.9, None)]
+            self.items += [(R.pill(sp["pill"]), 330, 0.2, None), (R.arabic_fit(sp["on_screen_ar"], 150, min_scale=0.6), 470, 0.5, "rtl")]
+            tt = sp.get("title_text", sp.get("on_screen", ""))
+            if tt: self.items.append((R.text_block(tt, R.SERIF % "SemiBold", 112, R.CREAM, max_w=900), 640, 1.2, None))
+            self.items.append((R.line_ornament(), 740 if tt else 640, 1.6, None))
+            sub = sp.get("title_sub", "L'homme par qui Allah a renforcé l'islam")
+            self.items.append((R.text_block(sub, R.INTER % "Medium", 48, R.MUTED, max_w=860, ar_size=64), 810 if tt else 720, 1.9, None))
         elif kind == "outro":
-            self.items += [(R.text_block("Prochain épisode", R.INTER % "Medium", 46, R.MUTED), 330, 0.3, None),
-                           (R.text_block("Le chemin que le Shaytan évite", R.SERIF % "SemiBold", 88, R.CREAM, max_w=880), 450, 0.6, None),
+            self.items += [(R.text_block(sp.get("outro_label", "Prochain épisode"), R.INTER % "Medium", 46, R.MUTED, ar_size=60), 330, 0.3, None),
+                           (R.text_block(sp.get("outro_title", "Le chemin que le Shaytan évite"), R.SERIF % "SemiBold", 88, R.CREAM, max_w=880, ar_size=96), 450, 0.6, None),
                            (R.arabic_fit(sp["on_screen_ar"], 120, min_scale=0.6), 590, 1.0, "rtl"),
-                           (R.line_ornament(), 690, 1.4, None),
-                           (R.text_block("Abonne-toi pour ne pas le rater", R.INTER % "SemiBold", 50, R.GOLD), 760, 1.6, None),
+                           (R.line_ornament(), 690, 1.4, None)]
+            cta = sp.get("outro_cta", "Abonne-toi pour ne pas le rater")
+            if cta: self.items.append((R.text_block(cta, R.INTER % "SemiBold", 50, R.GOLD, ar_size=62), 760, 1.6, None))
+            self.items += [
                            (R.arabic("قلب مسافر", 96, color=R.CREAM, glow=False), 880, 2.0, None),
                            (R.text_block("Qalb Mousafir", R.INTER % "Medium", 40, R.MUTED, shadow=False), 950, 2.2, None)]
         else:
             if sp.get("on_screen_ar"):
-                self.items.append((R.arabic_fit(sp["on_screen_ar"], 104, max_w=880, max_lines=2, min_scale=0.7), 520, voice_t0 + 0.2, "rtl"))
+                ink = sp.get("ar_style") == "ink"
+                im = (R.arabic_fit(sp["on_screen_ar"], 96, max_w=760, max_lines=2, min_scale=0.7, color=(58, 36, 22), glow=False) if ink
+                      else R.arabic_fit(sp["on_screen_ar"], 104, max_w=880, max_lines=2, min_scale=0.7))
+                self.items.append((im, sp.get("ar_y", 520), voice_t0 + 0.2, "ink" if ink else "rtl"))
             if sp.get("source"):
                 self.items.append((R.pill(sp["source"], size=28), 300, 0.4, None))
         # sous-titres synchronisés sur la parole
         self.subs = []
-        if kind == "story":
+        if kind == "story" and not sp.get("no_subs"):
             txt = plain(sp["tts"])
             ch = chunks(txt)
             segs = speech_segments(voice) or [speech_span(voice)]
@@ -374,12 +413,12 @@ class Texts:
     def draw(self, fr, t, dur, fade=1.0):
         if self.kind in ("title", "outro"):
             fr = scrim(fr, 200, 1060, 0.45)
-        elif any(r == "rtl" for _, _, _, r in self.items):
+        elif any(r == "rtl" for _, _, _, r in self.items) and not self.sp.get("no_scrim"):
             fr = scrim(fr, 360, 700, 0.35)
         for im, y, t0, mode in self.items:
             a = ease((t - t0) / 0.6) * fade
-            if mode == "rtl":
-                fr = paste(fr, im, R.CX, y, a, reveal=ease((t - t0) / 1.4))
+            if mode in ("rtl", "ink"):
+                fr = paste(fr, im, R.CX, y, a, reveal=ease((t - t0) / (1.4 if mode == "rtl" else 3.0)))
             else:
                 fr = paste(fr, im, R.CX, y + (1 - ease((t - t0) / 0.6)) * 18, a)
         for im, a0, a1 in self.subs:
@@ -396,10 +435,10 @@ def finish(fr, k):
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
         r = np.sqrt(((xx - W / 2) / (W * 0.62)) ** 2 + ((yy - H / 2) / (H * 0.62)) ** 2)
         _vig = np.clip(1 - 0.38 * np.clip(r - 0.55, 0, 1) ** 1.4, 0, 1).astype(np.float32)[..., None]
-        _grain = [cv2.resize(rng.normal(0, 5.5, (H // 2, W // 2)).astype(np.float32), (W, H))[..., None] for _ in range(6)]
+        _grain = [cv2.resize(rng.normal(0, 3.0, (H // 2, W // 2)).astype(np.float32), (W, H))[..., None]]   # grain fixe : léger et compressible
     small = cv2.resize(fr, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
     bloom = cv2.GaussianBlur(np.clip(small.astype(np.int16) - 170, 0, 255).astype(np.uint8), (0, 0), 6)
-    fl = fr.astype(np.float32) * _vig + cv2.resize(bloom, (W, H)).astype(np.float32) * 0.35 + _grain[k % 6]
+    fl = fr.astype(np.float32) * _vig * SC.noise("paper") + cv2.resize(bloom, (W, H)).astype(np.float32) * 0.35 + _grain[0]
     return np.clip(fl, 0, 255).astype(np.uint8)
 
 # ---------------------------------------------------------------- ambiances sonores (synthèse)
@@ -455,6 +494,8 @@ def main():
     ap.add_argument("film"); ap.add_argument("--images", required=True); ap.add_argument("--voix", required=True)
     ap.add_argument("--clips"); ap.add_argument("--out"); ap.add_argument("--preview", action="store_true")
     ap.add_argument("--shots", nargs="*")
+    ap.add_argument("--parts", type=int, default=2, help="processus en parallèle (une tranche du film chacun)")
+    ap.add_argument("--part", type=int, help=argparse.SUPPRESS)
     a = ap.parse_args()
     film = json.load(open(a.film))
     shots = film["shots"]
@@ -472,7 +513,7 @@ def main():
         dur = lead + len(voice) / SR + tail
         img = next(iter(sorted(glob.glob(os.path.join(a.images, sp["id"] + ".*")))), None)
         clip = os.path.join(a.clips, sp["id"] + ".mp4") if a.clips and os.path.exists(os.path.join(a.clips, sp["id"] + ".mp4")) else None
-        if not img and not clip: sys.exit(f"image manquante pour {sp['id']} dans {a.images}")
+        if not img and not clip and sp.get("scene") not in SC.SCENES: sys.exit(f"image manquante pour {sp['id']} dans {a.images}")
         plan.append(dict(sp=sp, k=k, voice=voice, lead=lead, dur=dur, start=T, img=img, clip=clip))
         T += dur - XF
     total = T + XF
@@ -501,15 +542,28 @@ def main():
         if i:
             w = whoosh(); b0 = max(0, a0 - len(w) // 2); amb[b0:b0 + len(w)] += w[: n - b0]
     mix = np.clip(vo + amb, -1, 1)
-    tmpd = tempfile.mkdtemp()
-    wav = os.path.join(tmpd, "a.wav")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", wav],
-                   input=mix.tobytes(), check=True)
-
+    nf = int(total * FPS)
+    if a.part is None and a.parts > 1:
+        wav = out + ".wav"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", wav], input=mix.tobytes(), check=True)
+        procs = [subprocess.Popen([sys.executable, __file__] + sys.argv[1:] + ["--part", str(i)]) for i in range(a.parts)]
+        if any(pr.wait() for pr in procs): sys.exit("un processus de rendu a échoué")
+        lst = out + ".txt"
+        open(lst, "w").write("".join(f"file '{os.path.abspath(out)}.part{i}.mp4'\n" for i in range(a.parts)))
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-i", wav, "-map", "0:v", "-map", "1:a",
+                        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out], check=True)
+        for i in range(a.parts): os.remove(f"{out}.part{i}.mp4")
+        os.remove(lst); os.remove(wav)
+        print("vidéo :", out); return
+    f_from, f_to = 0, nf
+    if a.part is not None:     # coupures au début d'un plan (pas de saut des particules au raccord)
+        starts = [int(round(p["start"] * FPS)) for p in plan]
+        cuts = [0] + [min(starts, key=lambda st: abs(st - nf * k / a.parts)) for k in range(1, a.parts)] + [nf]
+        f_from, f_to = cuts[a.part], cuts[a.part + 1]
     # ---- image
     enc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                            "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p",
-                            "-c:a", "aac", "-b:a", "192k", "-shortest", out], stdin=subprocess.PIPE)
+                            "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p",
+                            f"{out}.part{a.part}.mp4" if a.part is not None else out + ".noaudio.mp4"], stdin=subprocess.PIPE)
     cache = {}
     def get(i):
         if i not in cache:
@@ -518,8 +572,7 @@ def main():
             for j in list(cache):
                 if j < i - 1: del cache[j]
         return cache[i]
-    nf = int(total * FPS)
-    for f in range(nf):
+    for f in range(f_from, f_to):
         t = f / FPS
         act = [i for i, p in enumerate(plan) if p["start"] <= t < p["start"] + p["dur"]]
         frames = []
@@ -528,16 +581,21 @@ def main():
             fade_t = min(1.0, lt / 0.4, (p["dur"] - lt) / 0.4)
             frames.append((tx.draw(sh.frame(lt), lt, p["dur"], fade=max(0.0, fade_t)), lt, p))
         if len(frames) == 2:
-            a = ease((t - frames[1][2]["start"]) / XF)
-            fr = cv2.addWeighted(frames[0][0], 1 - a, frames[1][0], a, 0)
+            mixk = ease((t - frames[1][2]["start"]) / XF)
+            fr = cv2.addWeighted(frames[0][0], 1 - mixk, frames[1][0], mixk, 0)
         else:
             fr = frames[0][0]
         if f < FPS * 0.5: fr = (fr.astype(np.float32) * ease(f / (FPS * 0.5))).astype(np.uint8)
         if f > nf - FPS * 0.8: fr = (fr.astype(np.float32) * ease((nf - f) / (FPS * 0.8))).astype(np.uint8)
         enc.stdin.write(finish(fr, f).tobytes())
-        if f % (FPS * 10) == 0: print(f"  {t:5.1f} s / {total:.1f}", flush=True)
+        if f % (FPS * 10) == 0: print(f"  [{a.part}] {t:5.1f} s / {total:.1f}", flush=True)
     enc.stdin.close(); enc.wait()
-    print("vidéo :", out)
+    if a.part is None:
+        wav = out + ".wav"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", wav], input=mix.tobytes(), check=True)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", out + ".noaudio.mp4", "-i", wav, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out], check=True)
+        os.remove(out + ".noaudio.mp4"); os.remove(wav)
+        print("vidéo :", out)
 
 if __name__ == "__main__":
     main()
