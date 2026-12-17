@@ -1,0 +1,10 @@
+# Voix off - comp_umar1_en - 'Umar ibn al-Khattab before Islam
+# numero|texte ; fichier _ar = tout en arabe ; fichier _en = anglais, [ar:ARABE|anglais] = mot dit en arabe
+01|Before Islam, [ar:عُمَر|'Umar], may Allah be pleased with him, stood by the idols of [ar:مَكَّة|Makkah]. And there, he heard a cry.
+02|[ar:عُمَرُ بْنُ الخَطَّاب|'Umar ibn al-Khattab] was from the clan of [ar:بَنُو عَدِيّ|Banu 'Adi], of [ar:قُرَيْش|Quraysh]. His lineage meets that of the Prophet, peace and blessings be upon him, at one ancestor: [ar:كَعْب|Ka'b].
+03|Before Islam, he vowed to spend one night in retreat at the Sacred Mosque. As a Muslim, he asked the Prophet, peace and blessings be upon him, who said: “Fulfil your vow.” Narrated by [ar:البُخَارِي|al-Bukhari].
+04|One day, by the idols, a man slaughtered a calf. A voice cried out, louder than anything [ar:عُمَر|'Umar] had ever heard:
+05|“A successful matter! An eloquent man says: there is no god but You.” The people jumped up. [ar:عُمَر|'Umar] stayed to understand. Narrated by [ar:البُخَارِي|al-Bukhari].
+06|Soon after, it was announced: “Here is a prophet.” But [ar:عُمَر|'Umar] first became an opponent of Islam.
+07|Don't judge anyone by their past: the man who stood by the idols would become a pillar of Islam.
+08|Follow [ar:قَلْبُ مُسَافِر|Qalb Mousafir] for more stories of the Companions, may Allah be pleased with them.

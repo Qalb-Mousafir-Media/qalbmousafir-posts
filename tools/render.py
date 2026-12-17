@@ -126,6 +126,8 @@ def text_block(text, font_path, size, color, max_w=860, line_gap=1.28, ar_size=N
     d = ImageDraw.Draw(img)
     asc = fl.getmetrics()[0]
     for i, (ws, lwid) in enumerate(lines):
+        if sum(1 for w in ws if is_ar(w)) * 2 > len(ws):
+            ws = ws[::-1]           # ligne surtout en arabe : les mots se lisent de droite à gauche
         x = (bw - lwid) / 2 if align == "center" else 20
         y = i * lh + 10
         for w in ws:
@@ -262,13 +264,17 @@ def progress(k, total=5):
     return img
 
 def pill(text, size=34):
-    f = F(INTER % "SemiBold", size)
-    tw = f.getlength(text)
+    rtl = is_ar(text)
+    f = F(AMIRI, int(size * 1.15)) if rtl else F(INTER % "SemiBold", size)
+    tw = f.getlength(text, direction="rtl" if rtl else None)
     img = Image.new("RGBA", (int(tw) + 70, size + 34), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     d.rounded_rectangle((1, 1, img.width - 2, img.height - 2), radius=img.height // 2,
                         outline=GOLD + (220,), width=2, fill=(20, 28, 55, 150))
-    d.text((35, 15), text, font=f, fill=GOLD + (255,))
+    if rtl:
+        d.text((img.width / 2, img.height / 2), text, font=f, fill=GOLD + (255,), direction="rtl", anchor="mm")
+    else:
+        d.text((35, 15), text, font=f, fill=GOLD + (255,))
     return img
 
 # ---------- background (identique à make.py) ----------
